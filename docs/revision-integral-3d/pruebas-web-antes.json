@@ -1,0 +1,18 @@
+[
+  {
+    "caso": "inicial",
+    "datos": "{\n  \"accion\": \"medir\",\n  \"registro\": 1,\n  \"alturaDato\": 4,\n  \"alturaMalla\": 4,\n  \"pieMalla\": 0.18,\n  \"raiz\": {\n    \"x\": 35.69163352865658,\n    \"y\": 0.18,\n    \"z\": 12.480877294082086\n  },\n  \"mallas\": [\n    {\n      \"nombre\": \"Inventario #1 · Tiguilote\",\n      \"id\": 52,\n      \"vertices\": 1192\n    }\n  ],\n  \"camaraConectada\": true,\n  \"cursor\": \"normal\",\n  \"cambio\": null\n}"
+  },
+  {
+    "caso": "altura 8",
+    "datos": "{\n  \"accion\": \"altura 8\",\n  \"registro\": 1,\n  \"alturaDato\": 8,\n  \"alturaMalla\": 4,\n  \"pieMalla\": 0.18,\n  \"raiz\": {\n    \"x\": 35.69163352865658,\n    \"y\": 0.18,\n    \"z\": 12.480877294082086\n  },\n  \"mallas\": [\n    {\n      \"nombre\": \"Inventario #1 · Tiguilote\",\n      \"id\": 52,\n      \"vertices\": 1192\n    }\n  ],\n  \"camaraConectada\": true,\n  \"cursor\": \"normal\",\n  \"cambio\": null\n}"
+  },
+  {
+    "caso": "cambio de porte",
+    "datos": "{\n  \"accion\": \"Pino\",\n  \"registro\": 1,\n  \"alturaDato\": 8,\n  \"alturaMalla\": 4,\n  \"pieMalla\": 0.18,\n  \"raiz\": {\n    \"x\": 35.69163352865658,\n    \"y\": 0.18,\n    \"z\": 12.480877294082086\n  },\n  \"mallas\": [\n    {\n      \"nombre\": \"Inventario #1 · Tiguilote\",\n      \"id\": 52,\n      \"vertices\": 1192\n    }\n  ],\n  \"camaraConectada\": true,\n  \"cursor\": \"normal\",\n  \"cambio\": null\n}"
+  },
+  {
+    "caso": "G a gizmo",
+    "datos": "{\n  \"accion\": \"mover gizmo\",\n  \"registro\": 1,\n  \"alturaDato\": 8,\n  \"alturaMalla\": 4,\n  \"pieMalla\": 0.18,\n  \"raiz\": {\n    \"x\": 35.69163352865658,\n    \"y\": 0.18,\n    \"z\": 12.480877294082086\n  },\n  \"mallas\": [\n    {\n      \"nombre\": \"Inventario #1 · Tiguilote\",\n      \"id\": 52,\n      \"vertices\": 1192\n    }\n  ],\n  \"camaraConectada\": false,\n  \"cursor\": \"crosshair\",\n  \"cambio\": {\n    \"id\": 1,\n    \"latitud\": 12.10795,\n    \"longitud\": -86.25705,\n    \"nuevo\": false,\n    \"valido\": true,\n    \"cambiado\": false\n  }\n}"
+  }
+]

@@ -1,0 +1,7 @@
+ENTREGA ACTUAL 02/12/2026
+Leer README.md y docs/DISTRIBUCION_PLANO_2026_12_02.md.
+544 ubicaciones propuestas por zonas; identidades pendientes de cotejo.
+Dump actual: data/biocampus_plano_2026-12-02.dump.
+Editable: modelado/BioCampus_UAM.blend.
+Restaurar solo en una base vacía. Los otros dumps son históricos.
+Incluye código y frontend/dist; excluye .env privado, dependencias y archivos temporales.

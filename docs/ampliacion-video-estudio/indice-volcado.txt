@@ -1,0 +1,57 @@
+;
+; Archive created at 2026-12-01 22:22:03
+;     dbname: biocampus_uam
+;     TOC Entries: 46
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.6
+;     Dumped by pg_dump version: 18.6
+;
+;
+; Selected TOC Entries:
+;
+2; 3079 16386 EXTENSION - pgcrypto 
+5135; 0 0 COMMENT - EXTENSION pgcrypto 
+220; 1259 16424 TABLE public arboles biocampus_app
+221; 1259 16439 SEQUENCE public arboles_id_seq biocampus_app
+222; 1259 16440 TABLE public configuracion biocampus_app
+223; 1259 16449 TABLE public especies biocampus_app
+224; 1259 16464 SEQUENCE public especies_id_seq biocampus_app
+225; 1259 16465 TABLE public flyway_schema_history biocampus_app
+226; 1259 16479 TABLE public objetos_3d biocampus_app
+227; 1259 16500 SEQUENCE public objetos_3d_id_seq biocampus_app
+228; 1259 16501 TABLE public solicitudes_adopcion biocampus_app
+229; 1259 16513 SEQUENCE public solicitudes_adopcion_id_seq biocampus_app
+230; 1259 16514 TABLE public usuarios biocampus_app
+231; 1259 16526 SEQUENCE public usuarios_id_seq biocampus_app
+5117; 0 16424 TABLE DATA public arboles biocampus_app
+5119; 0 16440 TABLE DATA public configuracion biocampus_app
+5120; 0 16449 TABLE DATA public especies biocampus_app
+5122; 0 16465 TABLE DATA public flyway_schema_history biocampus_app
+5123; 0 16479 TABLE DATA public objetos_3d biocampus_app
+5125; 0 16501 TABLE DATA public solicitudes_adopcion biocampus_app
+5127; 0 16514 TABLE DATA public usuarios biocampus_app
+5136; 0 0 SEQUENCE SET public arboles_id_seq biocampus_app
+5137; 0 0 SEQUENCE SET public especies_id_seq biocampus_app
+5138; 0 0 SEQUENCE SET public objetos_3d_id_seq biocampus_app
+5139; 0 0 SEQUENCE SET public solicitudes_adopcion_id_seq biocampus_app
+5140; 0 0 SEQUENCE SET public usuarios_id_seq biocampus_app
+4945; 2606 16528 CONSTRAINT public arboles arboles_numero_inventario_key biocampus_app
+4947; 2606 16530 CONSTRAINT public arboles arboles_pkey biocampus_app
+4952; 2606 16532 CONSTRAINT public configuracion configuracion_pkey biocampus_app
+4954; 2606 16534 CONSTRAINT public especies especies_pkey biocampus_app
+4958; 2606 16536 CONSTRAINT public flyway_schema_history flyway_schema_history_pk biocampus_app
+4961; 2606 16538 CONSTRAINT public objetos_3d objetos_3d_pkey biocampus_app
+4963; 2606 16540 CONSTRAINT public solicitudes_adopcion solicitudes_adopcion_pkey biocampus_app
+4956; 2606 16542 CONSTRAINT public especies uq_especie_cientifico biocampus_app
+4965; 2606 16544 CONSTRAINT public usuarios usuarios_pkey biocampus_app
+4967; 2606 16546 CONSTRAINT public usuarios usuarios_username_key biocampus_app
+4959; 1259 16547 INDEX public flyway_schema_history_s_idx biocampus_app
+4948; 1259 16548 INDEX public idx_arboles_dueno biocampus_app
+4949; 1259 16549 INDEX public idx_arboles_especie biocampus_app
+4950; 1259 16550 INDEX public idx_arboles_ubicados biocampus_app
+4968; 2606 16551 FK CONSTRAINT public arboles arboles_especie_id_fkey biocampus_app
+4969; 2606 16556 FK CONSTRAINT public solicitudes_adopcion solicitudes_adopcion_especie_id_fkey biocampus_app

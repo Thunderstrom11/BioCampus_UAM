@@ -1,0 +1,152 @@
+{
+  "fecha": "2026-12-01",
+  "registros": 532,
+  "ubicados": 5,
+  "por_colocar": 527,
+  "numeros_ubicados": [
+    1,
+    2,
+    21,
+    298,
+    363
+  ],
+  "ubicaciones_invalidas_retiradas": [
+    3,
+    8,
+    13,
+    16,
+    30,
+    34,
+    35,
+    37,
+    38,
+    51,
+    61,
+    69,
+    84,
+    86,
+    87,
+    117,
+    118,
+    309,
+    310,
+    320,
+    332,
+    360,
+    374,
+    375,
+    402,
+    436,
+    449,
+    470,
+    479
+  ],
+  "retiradas_en_esta_revision_visual": [
+    69
+  ],
+  "fuera_perimetro": 26,
+  "dentro_edificios": 2,
+  "interseccion_con_galeria": 1,
+  "otros_campos_modificados": [],
+  "prueba_arrastre_cancelada_sin_cambio": true,
+  "api_cache_blender_coinciden_en_id_coordenadas_altura": true,
+  "limites_y_holgura_galerias": [
+    {
+      "numero": 1,
+      "x": 35.69163352865658,
+      "z": 12.480877294082086,
+      "esperado": true,
+      "permitida": true
+    },
+    {
+      "numero": 2,
+      "x": 30.248883530022823,
+      "z": 1.4185772941078678,
+      "esperado": true,
+      "permitida": true
+    },
+    {
+      "numero": 21,
+      "x": 46.57713352901794,
+      "z": -26.23717270582768,
+      "esperado": true,
+      "permitida": true
+    },
+    {
+      "numero": 298,
+      "x": 62.905383529559984,
+      "z": -59.42407270575033,
+      "esperado": true,
+      "permitida": true
+    },
+    {
+      "numero": 363,
+      "x": 3.0351335291194204,
+      "z": -4.112572705879241,
+      "esperado": true,
+      "permitida": true
+    },
+    {
+      "numero": 69,
+      "x": 13.920633529480781,
+      "z": -42.830622705789004,
+      "esperado": false,
+      "permitida": false
+    }
+  ],
+  "salud": {
+    "estado": "ok",
+    "baseDatos": "ok",
+    "hora": "2026-12-01T19:20:55.164605200-06:00"
+  },
+  "modelos": {
+    "campus": {
+      "bytes": 398268,
+      "mallas": 6,
+      "nodos": [
+        "Arquitectura",
+        "Circulacion",
+        "Deportes",
+        "Detalles",
+        "Marquesinas",
+        "Terreno"
+      ],
+      "extensiones": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "42a9e5662e2ccb8ed4c204420c350fffc847ddfa1deb64c23689bf3b71c79fdb"
+    },
+    "portes": {
+      "bytes": 149456,
+      "mallas": 9,
+      "nodos": [
+        "Aparasolada",
+        "Columnar",
+        "FlorDorada",
+        "FlorRosada",
+        "Frondosa",
+        "Frutal",
+        "Palmera",
+        "Pino",
+        "Pionera"
+      ],
+      "extensiones": [
+        "EXT_meshopt_compression"
+      ],
+      "sha256": "6e3f6941a15ce7e3a8ace5b68e9d807024a9f8126ba1c2d828450dff8a883a06"
+    }
+  },
+  "blender": {
+    "archivo": "BioCampus_UAM-revision-visual.blend",
+    "bytes": 766386,
+    "sha256": "496e0d39b7d8cf83aac2e2ebc8f4d258ec7c30f591067a9c149adf07a670fa5e"
+  },
+  "respaldo_base_datos": {
+    "archivo": "data\\biocampus_revision_2026-12-01.dump",
+    "bytes": 34180,
+    "sha256": "c59a56a08079682b3dd4f9c1f56ea5073a2f2b097a3c322191a719115515c505",
+    "indice_pg_restore_verificado": true,
+    "nota": "Se verificó el índice del volcado; no se restauró sobre ninguna base existente."
+  }
+}

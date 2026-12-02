@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --color-bosque-950: #0f2b21;
+  --color-bosque-900: #143829;
+  --color-bosque-700: #1f6b4a;
+  --color-lima-300: #b7e4a8;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: #0f2b21;
+  color: #12261d;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(15, 43, 33, 0.08);
+  box-shadow: 0 24px 60px rgba(8, 32, 22, 0.22);
+}
+
+.glass-dark {
+  background: rgba(15, 43, 33, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(183, 228, 168, 0.18);
+  color: #eef7ec;
+}
+
+.tree-marker {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+  background: var(--tree-color, #2f855a);
+  box-shadow: 0 0 0 4px rgba(47, 133, 90, 0.22), 0 8px 18px rgba(8, 32, 22, 0.35);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+
+.tree-marker span {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.tree-marker:hover {
+  transform: scale(1.18);
+  box-shadow: 0 0 0 6px rgba(183, 228, 168, 0.35), 0 10px 24px rgba(8, 32, 22, 0.4);
+}
+
+.maplibregl-ctrl-group {
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(8, 32, 22, 0.25) !important;
+}
+
+.maplibregl-ctrl-group button {
+  width: 38px !important;
+  height: 38px !important;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px !important;
+  background: rgba(255, 255, 255, 0.8) !important;
+}
+
+.ficha-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.ficha-scroll::-webkit-scrollbar-thumb {
+  background: rgba(31, 107, 74, 0.35);
+  border-radius: 999px;
+}
+
+.fade-in {
+  animation: fadeIn 180ms ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Marcadores de árbol */
+.marker-arbol {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  line-height: 0;
+}
+
+.marker-arbol__pin {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--arbol-color, #2F855A);
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(8, 32, 22, 0.45), 0 0 0 3px rgba(255, 255, 255, 0.22);
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+
+.marker-arbol:hover .marker-arbol__pin {
+  transform: rotate(-45deg) scale(1.12);
+  box-shadow: 0 6px 16px rgba(8, 32, 22, 0.5), 0 0 0 5px rgba(183, 228, 168, 0.35);
+}
+
+.marker-arbol--activo .marker-arbol__pin {
+  box-shadow: 0 0 0 5px rgba(183, 228, 168, 0.7), 0 6px 18px rgba(8, 32, 22, 0.55);
+}
+
+.marker-arbol__icono {
+  display: grid;
+  place-items: center;
+  transform: rotate(45deg);
+  color: #ffffff;
+}
+
+.marker-arbol__icono svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Resumen de 544 ubicaciones: marcadores compactos que no tapan los vecinos. */
+.marker-arbol--compacto{width:18px;height:18px}
+.marker-arbol--compacto .marker-arbol__pin{width:16px;height:16px;border-width:1px;box-shadow:0 1px 3px #102c3550}
+.marker-arbol--compacto .marker-arbol__icono svg{width:9px;height:9px}

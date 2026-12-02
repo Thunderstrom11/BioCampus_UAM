@@ -1,0 +1,146 @@
+[
+  {
+    "observacion": "E-05",
+    "desplazamiento_m": 5.051,
+    "antes": [
+      24.0441,
+      94.0491
+    ],
+    "despues": [
+      19.0368,
+      94.7128
+    ]
+  },
+  {
+    "observacion": "M-05",
+    "desplazamiento_m": 0.74,
+    "antes": [
+      9.0222,
+      39.9544
+    ],
+    "despues": [
+      9.3487,
+      40.6182
+    ]
+  },
+  {
+    "observacion": "M-06",
+    "desplazamiento_m": 1.285,
+    "antes": [
+      40.0458,
+      39.9544
+    ],
+    "despues": [
+      40.699,
+      41.0607
+    ]
+  },
+  {
+    "observacion": "M-07",
+    "desplazamiento_m": 0.74,
+    "antes": [
+      69.0013,
+      39.9544
+    ],
+    "despues": [
+      68.6747,
+      39.2907
+    ]
+  },
+  {
+    "observacion": "N-04",
+    "desplazamiento_m": 5.483,
+    "antes": [
+      -39.9626,
+      69.0483
+    ],
+    "despues": [
+      -45.4053,
+      69.712
+    ]
+  },
+  {
+    "observacion": "N-05",
+    "desplazamiento_m": 3.279,
+    "antes": [
+      -42.0308,
+      81.9912
+    ],
+    "despues": [
+      -45.1876,
+      82.8761
+    ]
+  },
+  {
+    "observacion": "N-06",
+    "desplazamiento_m": 2.036,
+    "antes": [
+      -43.0105,
+      97.0359
+    ],
+    "despues": [
+      -44.9699,
+      97.589
+    ]
+  },
+  {
+    "observacion": "N-08",
+    "desplazamiento_m": 9.797,
+    "antes": [
+      -32.0162,
+      74.0263
+    ],
+    "despues": [
+      -22.2192,
+      74.0263
+    ]
+  },
+  {
+    "observacion": "N-09",
+    "desplazamiento_m": 9.035,
+    "antes": [
+      -31.0365,
+      90.9516
+    ],
+    "despues": [
+      -22.0015,
+      90.9516
+    ]
+  },
+  {
+    "observacion": "N-10",
+    "desplazamiento_m": 7.293,
+    "antes": [
+      -27.9885,
+      112.9656
+    ],
+    "despues": [
+      -21.675,
+      109.315
+    ]
+  },
+  {
+    "observacion": "N-11",
+    "desplazamiento_m": 11.974,
+    "antes": [
+      -20.0421,
+      123.0323
+    ],
+    "despues": [
+      -8.0681,
+      123.0323
+    ]
+  },
+  {
+    "observacion": "PA-09",
+    "desplazamiento_m": 0.74,
+    "antes": [
+      4.9945,
+      39.9544
+    ],
+    "despues": [
+      5.3211,
+      40.6182
+    ]
+  }
+]

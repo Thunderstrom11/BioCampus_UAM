@@ -1,0 +1,77 @@
+[
+  {
+    "archivo": "01-conjunto.png",
+    "centro": [
+      0,
+      25,
+      4
+    ],
+    "direccion": [
+      1,
+      -1,
+      1.1
+    ],
+    "distancia": 470,
+    "bytes": 1740566
+  },
+  {
+    "archivo": "02-lateral-E.png",
+    "centro": [
+      20,
+      100,
+      5
+    ],
+    "direccion": [
+      1,
+      -0.22,
+      0.75
+    ],
+    "distancia": 120,
+    "bytes": 1905607
+  },
+  {
+    "archivo": "03-patio-M.png",
+    "centro": [
+      35,
+      41,
+      4
+    ],
+    "direccion": [
+      0.1,
+      -1,
+      1
+    ],
+    "distancia": 118,
+    "bytes": 1781931
+  },
+  {
+    "archivo": "04-jardin-servicios.png",
+    "centro": [
+      -23,
+      1,
+      4
+    ],
+    "direccion": [
+      -0.5,
+      -1,
+      1
+    ],
+    "distancia": 102,
+    "bytes": 1803303
+  },
+  {
+    "archivo": "05-estacionamiento.png",
+    "centro": [
+      -30,
+      95,
+      4
+    ],
+    "direccion": [
+      -1,
+      0.15,
+      1
+    ],
+    "distancia": 130,
+    "bytes": 1826211
+  }
+]

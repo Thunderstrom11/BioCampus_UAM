@@ -1,0 +1,255 @@
+[
+  {
+    "caso": "inicial",
+    "datos": {
+      "accion": "medir",
+      "registro": 1,
+      "alturaDato": 4,
+      "alturaMalla": 4,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 52,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": null
+    }
+  },
+  {
+    "caso": "altura 8",
+    "datos": {
+      "accion": "altura 8",
+      "registro": 1,
+      "alturaDato": 8,
+      "alturaMalla": 8,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 62,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": null
+    }
+  },
+  {
+    "caso": "cambio de porte",
+    "datos": {
+      "accion": "Pino",
+      "registro": 1,
+      "alturaDato": 8,
+      "alturaMalla": 8,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Pino",
+          "id": 64,
+          "vertices": 155
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": null
+    }
+  },
+  {
+    "caso": "G libre",
+    "datos": {
+      "accion": "mover libre",
+      "registro": 1,
+      "alturaDato": 4,
+      "alturaMalla": 4,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 66,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": false,
+      "cursor": "crosshair",
+      "cambio": {
+        "id": 1,
+        "latitud": 12.10795,
+        "longitud": -86.25705,
+        "nuevo": false,
+        "valido": true,
+        "cambiado": false
+      }
+    }
+  },
+  {
+    "caso": "G a gizmo",
+    "datos": {
+      "accion": "mover gizmo",
+      "registro": 1,
+      "alturaDato": 4,
+      "alturaMalla": 4,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 66,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": {
+        "id": 1,
+        "latitud": 12.10795,
+        "longitud": -86.25705,
+        "nuevo": false,
+        "valido": true,
+        "cambiado": false
+      }
+    }
+  },
+  {
+    "caso": "flecha 0.5 m",
+    "datos": {
+      "accion": "medir",
+      "registro": 1,
+      "alturaDato": 4,
+      "alturaMalla": 4,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 36.19163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 66,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": {
+        "id": 1,
+        "latitud": 12.10795,
+        "longitud": -86.257045,
+        "nuevo": false,
+        "valido": true,
+        "cambiado": true
+      }
+    }
+  },
+  {
+    "caso": "cancelar restaura posición",
+    "datos": {
+      "accion": "cancelar",
+      "registro": 1,
+      "alturaDato": 4,
+      "alturaMalla": 4,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 66,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": null
+    }
+  },
+  {
+    "caso": "altura diferida durante movimiento",
+    "datos": {
+      "accion": "altura 8",
+      "registro": 1,
+      "alturaDato": 8,
+      "alturaMalla": 4,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 66,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": false,
+      "cursor": "crosshair",
+      "cambio": {
+        "id": 1,
+        "latitud": 12.10795,
+        "longitud": -86.25705,
+        "nuevo": false,
+        "valido": true,
+        "cambiado": false
+      }
+    }
+  },
+  {
+    "caso": "altura aplicada al terminar movimiento",
+    "datos": {
+      "accion": "cancelar",
+      "registro": 1,
+      "alturaDato": 8,
+      "alturaMalla": 8,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Tiguilote",
+          "id": 150,
+          "vertices": 1192
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": null
+    }
+  }
+]

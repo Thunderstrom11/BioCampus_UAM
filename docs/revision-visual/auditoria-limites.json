@@ -1,0 +1,44 @@
+[
+  {
+    "numero": 1,
+    "x": 35.69163352865658,
+    "z": 12.480877294082086,
+    "esperado": true,
+    "permitida": true
+  },
+  {
+    "numero": 2,
+    "x": 30.248883530022823,
+    "z": 1.4185772941078678,
+    "esperado": true,
+    "permitida": true
+  },
+  {
+    "numero": 21,
+    "x": 46.57713352901794,
+    "z": -26.23717270582768,
+    "esperado": true,
+    "permitida": true
+  },
+  {
+    "numero": 298,
+    "x": 62.905383529559984,
+    "z": -59.42407270575033,
+    "esperado": true,
+    "permitida": true
+  },
+  {
+    "numero": 363,
+    "x": 3.0351335291194204,
+    "z": -4.112572705879241,
+    "esperado": true,
+    "permitida": true
+  },
+  {
+    "numero": 69,
+    "x": 13.920633529480781,
+    "z": -42.830622705789004,
+    "esperado": false,
+    "permitida": false
+  }
+]

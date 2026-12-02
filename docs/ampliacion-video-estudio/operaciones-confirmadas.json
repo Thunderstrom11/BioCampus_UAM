@@ -1,0 +1,308 @@
+[
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "E-03",
+    "id": 488,
+    "numero": 488,
+    "latitud": 12.109184,
+    "longitud": -86.257167,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "E-04",
+    "id": 251,
+    "numero": 251,
+    "latitud": 12.108994,
+    "longitud": -86.257167,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "E-05",
+    "id": 160,
+    "numero": 160,
+    "latitud": 12.108919,
+    "longitud": -86.257203,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "E-06",
+    "id": 456,
+    "numero": 456,
+    "latitud": 12.108714,
+    "longitud": -86.257157,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "M-05",
+    "id": 96,
+    "numero": 96,
+    "latitud": 12.10843,
+    "longitud": -86.257292,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "M-06",
+    "id": 97,
+    "numero": 97,
+    "latitud": 12.108434,
+    "longitud": -86.257004,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "M-07",
+    "id": 98,
+    "numero": 98,
+    "latitud": 12.108418,
+    "longitud": -86.256747,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "J-05",
+    "id": 457,
+    "numero": 457,
+    "latitud": 12.108171,
+    "longitud": -86.257451,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "J-06",
+    "id": 161,
+    "numero": 161,
+    "latitud": 12.108045,
+    "longitud": -86.257727,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "J-07",
+    "id": 99,
+    "numero": 99,
+    "latitud": 12.108045,
+    "longitud": -86.257626,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "J-08",
+    "id": 100,
+    "numero": 100,
+    "latitud": 12.108045,
+    "longitud": -86.257525,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "J-09",
+    "id": 366,
+    "numero": 366,
+    "latitud": 12.108,
+    "longitud": -86.257461,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "J-10",
+    "id": 320,
+    "numero": 320,
+    "latitud": 12.107991,
+    "longitud": -86.257506,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "J-11",
+    "id": 321,
+    "numero": 321,
+    "latitud": 12.107991,
+    "longitud": -86.25758,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-04",
+    "id": 252,
+    "numero": 252,
+    "latitud": 12.108693,
+    "longitud": -86.257795,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-05",
+    "id": 318,
+    "numero": 318,
+    "latitud": 12.108812,
+    "longitud": -86.257793,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-06",
+    "id": 458,
+    "numero": 458,
+    "latitud": 12.108945,
+    "longitud": -86.257791,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-07",
+    "id": 459,
+    "numero": 459,
+    "latitud": 12.109075,
+    "longitud": -86.257791,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-08",
+    "id": 319,
+    "numero": 319,
+    "latitud": 12.108732,
+    "longitud": -86.257582,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-09",
+    "id": 350,
+    "numero": 350,
+    "latitud": 12.108885,
+    "longitud": -86.25758,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-10",
+    "id": 460,
+    "numero": 460,
+    "latitud": 12.109051,
+    "longitud": -86.257577,
+    "confirmada": true
+  },
+  {
+    "operacion": "UBICACION_CENSO_EXISTENTE",
+    "observacion": "N-11",
+    "id": 351,
+    "numero": 351,
+    "latitud": 12.109175,
+    "longitud": -86.257452,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-01",
+    "id": 533,
+    "numero": 533,
+    "latitud": 12.10865,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-02",
+    "id": 534,
+    "numero": 534,
+    "latitud": 12.108732,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-03",
+    "id": 535,
+    "numero": 535,
+    "latitud": 12.108813,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-04",
+    "id": 536,
+    "numero": 536,
+    "latitud": 12.108894,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-05",
+    "id": 537,
+    "numero": 537,
+    "latitud": 12.108976,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-06",
+    "id": 538,
+    "numero": 538,
+    "latitud": 12.109057,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-07",
+    "id": 539,
+    "numero": 539,
+    "latitud": 12.109139,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-08",
+    "id": 540,
+    "numero": 540,
+    "latitud": 12.10922,
+    "longitud": -86.257213,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-09",
+    "id": 541,
+    "numero": 541,
+    "latitud": 12.10843,
+    "longitud": -86.257329,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-10",
+    "id": 542,
+    "numero": 542,
+    "latitud": 12.108424,
+    "longitud": -86.256698,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-11",
+    "id": 543,
+    "numero": 543,
+    "latitud": 12.10837,
+    "longitud": -86.257672,
+    "confirmada": true
+  },
+  {
+    "operacion": "ALTA_VISUAL_PENDIENTE",
+    "observacion": "PA-12",
+    "id": 544,
+    "numero": 544,
+    "latitud": 12.108479,
+    "longitud": -86.257672,
+    "confirmada": true
+  }
+]

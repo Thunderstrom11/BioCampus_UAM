@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-01",
+  "salud": {
+    "estado": "ok",
+    "baseDatos": "ok"
+  },
+  "inventario": {
+    "total": 532,
+    "ubicados": 5,
+    "por_colocar": 527,
+    "categorias": 33,
+    "ids_ubicados": [
+      1,
+      2,
+      21,
+      298,
+      363
+    ],
+    "registros_con_diferencias_en_cualquier_campo": [],
+    "base_comparada": "work/revision-visual-2/inventario-final-verificado.json",
+    "cache_coincide": true,
+    "escrituras_datos_arboles_en_esta_revision": 0
+  },
+  "blender": {
+    "mallas": 56,
+    "arquitectura_sin_cambios_geometricos": 35,
+    "mallas_con_geometria_modificada": [
+      "Mobiliario · acceso, bancos y referencias de escala",
+      "Pino"
+    ],
+    "arboles_apoyados": 5,
+    "altura_inventario_conservada": true,
+    "prototipos_ocultos": 9,
+    "arboles_decorativos": 0,
+    "vertices_no_finitos": 0,
+    "caras_area_cero": 0,
+    "archivo": "C:\\Users\\jose salgado\\Desktop\\biocampus\\BioCampus_UAM\\modelado\\BioCampus_UAM.blend",
+    "copia": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\BioCampus_UAM-revision-integral.blend",
+    "bytes": 765751,
+    "sha256": "59dec1f7129bcbc25c203c903e71e2efcfd07c948f60615b8a50316bc421bbf1"
+  },
+  "web": {
+    "build": "correcto",
+    "advertencia": "El modulo diferido del visor supera 500 kB minificado.",
+    "qa_temporal_fuera_del_producto": true,
+    "modelos_dist_iguales_a_public": true,
+    "pino_final": {
+      "accion": "Pino",
+      "registro": 1,
+      "alturaDato": 4,
+      "alturaMalla": 4,
+      "pieMalla": 0.0046,
+      "raiz": {
+        "x": 35.69163352865658,
+        "y": 0.004642868496721349,
+        "z": 12.480877294082086
+      },
+      "mallas": [
+        {
+          "nombre": "Inventario #1 · Pino",
+          "id": 62,
+          "vertices": 155
+        }
+      ],
+      "camaraConectada": true,
+      "cursor": "normal",
+      "cambio": null
+    },
+    "pruebas": "pruebas-web-despues.json",
+    "consola_recarga_final": []
+  },
+  "modelos": {
+    "campus.glb": {
+      "bytes": 399428,
+      "mallas": 6,
+      "sha256": "919fc3f810f5efcc1c8eb13e5f3623538e469e12720263aae53cfb8a0e589bba",
+      "extensiones": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "portes.glb": {
+      "bytes": 149560,
+      "mallas": 9,
+      "sha256": "81a05432e0ea4b6c006510aa53f9fa30064b47e1ecea996ffe278c588ac156aa",
+      "extensiones": [
+        "EXT_meshopt_compression"
+      ]
+    }
+  },
+  "fuentes_python_sintaxis_correcta": [
+    "apoyos.py",
+    "construir_campus.py",
+    "acabado.py",
+    "hitos.py",
+    "arbolado.py"
+  ],
+  "capturas_png": 44,
+  "volcado_previo_sin_cambios": true,
+  "limites": [
+    "Las cinco posiciones son heredadas y pendientes de validacion individual en campo.",
+    "Las copas son genericas; los contactos visuales de copas con edificios requieren dimensiones y ubicaciones reales.",
+    "No se distribuyeron los 527 faltantes ni se inventaron correspondencias con el video."
+  ]
+}

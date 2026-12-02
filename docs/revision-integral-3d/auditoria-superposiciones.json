@@ -1,0 +1,131 @@
+{
+  "duplicadas_en_misma_malla": [
+    {
+      "objeto": "Jaguar Center · cubierta de bóveda",
+      "grupos": 4,
+      "caras_extra": 4,
+      "indices": [
+        [
+          357,
+          371
+        ],
+        [
+          393,
+          407
+        ],
+        [
+          423,
+          437
+        ],
+        [
+          459,
+          473
+        ]
+      ]
+    },
+    {
+      "objeto": "Complejo deportivo · canchas, porterías, diamante y piscina",
+      "grupos": 9,
+      "caras_extra": 9,
+      "indices": [
+        [
+          9,
+          17
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          21,
+          29
+        ],
+        [
+          27,
+          35
+        ],
+        [
+          33,
+          41
+        ],
+        [
+          39,
+          47
+        ],
+        [
+          45,
+          53
+        ],
+        [
+          51,
+          59
+        ],
+        [
+          57,
+          65
+        ]
+      ]
+    },
+    {
+      "objeto": "Mesa circular y bancos del M · evidencia 03m43s",
+      "grupos": 33,
+      "caras_extra": 33,
+      "indices": [
+        [
+          44,
+          48
+        ],
+        [
+          50,
+          54
+        ],
+        [
+          56,
+          60
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          68,
+          72
+        ],
+        [
+          74,
+          78
+        ],
+        [
+          80,
+          84
+        ],
+        [
+          86,
+          90
+        ],
+        [
+          92,
+          96
+        ],
+        [
+          98,
+          102
+        ],
+        [
+          104,
+          108
+        ],
+        [
+          134,
+          138
+        ]
+      ]
+    }
+  ],
+  "duplicadas_entre_objetos": [],
+  "grupos_entre_objetos": 0,
+  "prototipos": [
+    "03 · Deportes y mobiliario",
+    "07 · Biblioteca de portes"
+  ]
+}

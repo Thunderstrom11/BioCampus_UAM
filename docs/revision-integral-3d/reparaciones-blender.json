@@ -1,0 +1,86 @@
+{
+  "muro": {
+    "caras_antes": 52,
+    "caras_despues": 106,
+    "pieza_cerrada": true,
+    "caras_ajenas_preservadas": 2275
+  },
+  "arboles": [
+    {
+      "nombre": "001 · Tiguilote",
+      "id": 1,
+      "xy": [
+        35.69163513183594,
+        -12.480876922607422
+      ],
+      "pie_antes": 0.18000000715255737,
+      "altura_antes": 3.9999998211860657,
+      "pie_despues": 0.004999993368983269,
+      "altura_despues": 4.000000121071935,
+      "suelo": 0.0
+    },
+    {
+      "nombre": "002 · Tiguilote",
+      "id": 2,
+      "xy": [
+        30.248884201049805,
+        -1.4185773134231567
+      ],
+      "pie_antes": 0.17999999225139618,
+      "altura_antes": 5.999999836087227,
+      "pie_despues": 0.005000002682209015,
+      "altura_despues": 6.000000111758709,
+      "suelo": 0.0
+    },
+    {
+      "nombre": "021 · Guanacaste blanco",
+      "id": 21,
+      "xy": [
+        46.57713317871094,
+        26.237173080444336
+      ],
+      "pie_antes": 0.17999999225139618,
+      "altura_antes": 23.999998405575752,
+      "pie_despues": 0.004999995231628418,
+      "altura_despues": 23.999999165534973,
+      "suelo": 0.0
+    },
+    {
+      "nombre": "298 · Ceiba",
+      "id": 298,
+      "xy": [
+        62.9053840637207,
+        59.424072265625
+      ],
+      "pie_antes": 0.18000000715255737,
+      "altura_antes": 10.000000298023224,
+      "pie_despues": 0.004999995231628418,
+      "altura_despues": 10.00000011920929,
+      "suelo": 0.0
+    },
+    {
+      "nombre": "363 · Madroño",
+      "id": 363,
+      "xy": [
+        3.0351336002349854,
+        4.11257266998291
+      ],
+      "pie_antes": 0.18000000715255737,
+      "altura_antes": 6.999999821186066,
+      "pie_despues": 0.054000016301870346,
+      "altura_despues": 6.999999884516001,
+      "suelo": 0.04900002479553223
+    }
+  ],
+  "geometria_cambiada": [
+    "Mobiliario · acceso, bancos y referencias de escala"
+  ],
+  "transformaciones_cambiadas": [
+    "001 · Tiguilote",
+    "002 · Tiguilote",
+    "021 · Guanacaste blanco",
+    "298 · Ceiba",
+    "363 · Madroño"
+  ],
+  "archivo": "C:\\Users\\jose salgado\\Desktop\\biocampus\\BioCampus_UAM\\modelado\\BioCampus_UAM.blend"
+}

@@ -1,0 +1,547 @@
+[
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\01-antes-pabellon-apoyo.png",
+    "bytes": 1442807,
+    "aislado": true,
+    "nombre": "01-antes-pabellon-apoyo",
+    "centro": [
+      -12.09,
+      69.4,
+      1.7
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.12
+    ],
+    "distancia": 36,
+    "aislar": [
+      "Pabellón 0734"
+    ]
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\02-antes-arbol-apoyo.png",
+    "bytes": 1439193,
+    "aislado": true,
+    "nombre": "02-antes-arbol-apoyo",
+    "centro": [
+      35.62,
+      -12.53,
+      1.6
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.15
+    ],
+    "distancia": 9,
+    "aislar": [
+      "001 · Tiguilote"
+    ]
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\03-aparcamiento-solar.png",
+    "bytes": 1661337,
+    "aislado": false,
+    "nombre": "03-aparcamiento-solar",
+    "centro": [
+      147,
+      48,
+      2
+    ],
+    "direccion": [
+      0.5,
+      -1,
+      0.8
+    ],
+    "distancia": 95
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\04-acceso-frente.png",
+    "bytes": 1459493,
+    "aislado": false,
+    "nombre": "04-acceso-frente",
+    "centro": [
+      79,
+      166,
+      2
+    ],
+    "direccion": [
+      0.2,
+      -1,
+      0.3
+    ],
+    "distancia": 42
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\05-acceso-reverso.png",
+    "bytes": 1450627,
+    "aislado": false,
+    "nombre": "05-acceso-reverso",
+    "centro": [
+      79,
+      166,
+      2
+    ],
+    "direccion": [
+      -0.2,
+      1,
+      0.3
+    ],
+    "distancia": 42
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\06-pabellones-este.png",
+    "bytes": 1833539,
+    "aislado": false,
+    "nombre": "06-pabellones-este",
+    "centro": [
+      83,
+      20,
+      3
+    ],
+    "direccion": [
+      1,
+      -0.7,
+      0.8
+    ],
+    "distancia": 140
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\07-pabellones-centro-norte.png",
+    "bytes": 1824460,
+    "aislado": false,
+    "nombre": "07-pabellones-centro-norte",
+    "centro": [
+      -8,
+      74,
+      4
+    ],
+    "direccion": [
+      -0.6,
+      1,
+      0.85
+    ],
+    "distancia": 140
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\08-M-y-patio.png",
+    "bytes": 1638652,
+    "aislado": false,
+    "nombre": "08-M-y-patio",
+    "centro": [
+      38,
+      39,
+      6
+    ],
+    "direccion": [
+      -0.15,
+      1,
+      0.7
+    ],
+    "distancia": 105
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\09-senderos-y-terreno-sur.png",
+    "bytes": 1515369,
+    "aislado": false,
+    "nombre": "09-senderos-y-terreno-sur",
+    "centro": [
+      8,
+      -147,
+      0
+    ],
+    "direccion": [
+      0.4,
+      -0.6,
+      1
+    ],
+    "distancia": 165
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\10-beisbol-y-cerramiento.png",
+    "bytes": 1593715,
+    "aislado": false,
+    "nombre": "10-beisbol-y-cerramiento",
+    "centro": [
+      -111,
+      -69,
+      2
+    ],
+    "direccion": [
+      -0.45,
+      -1,
+      0.8
+    ],
+    "distancia": 158
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\11-futbol-y-mobiliario.png",
+    "bytes": 1628833,
+    "aislado": false,
+    "nombre": "11-futbol-y-mobiliario",
+    "centro": [
+      -110,
+      46,
+      2
+    ],
+    "direccion": [
+      -0.5,
+      -1,
+      0.85
+    ],
+    "distancia": 130
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\12-despues-arbol-apoyo.png",
+    "bytes": 1440980,
+    "aislado": true,
+    "nombre": "12-despues-arbol-apoyo",
+    "centro": [
+      35.62,
+      -12.53,
+      1.6
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.15
+    ],
+    "distancia": 9,
+    "aislar": [
+      "001 · Tiguilote"
+    ]
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\13-despues-acceso-frente.png",
+    "bytes": 1459571,
+    "aislado": false,
+    "nombre": "13-despues-acceso-frente",
+    "centro": [
+      79,
+      166,
+      2
+    ],
+    "direccion": [
+      0.2,
+      -1,
+      0.3
+    ],
+    "distancia": 42
+  },
+  {
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\14-despues-acceso-reverso.png",
+    "bytes": 1445970,
+    "aislado": false,
+    "nombre": "14-despues-acceso-reverso",
+    "centro": [
+      79,
+      166,
+      2
+    ],
+    "direccion": [
+      -0.2,
+      1,
+      0.3
+    ],
+    "distancia": 42
+  },
+  {
+    "nombre": "30-porte-Frondosa",
+    "centro": [
+      0.0059500038623809814,
+      0.020549997687339783,
+      0.5041499733924866
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Frondosa"
+    ],
+    "mostrar": [
+      "Frondosa"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\30-porte-Frondosa.png",
+    "bytes": 1364204,
+    "aislado": true
+  },
+  {
+    "nombre": "31-porte-Aparasolada",
+    "centro": [
+      -0.014699995517730713,
+      -0.02980002760887146,
+      0.5037999749183655
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Aparasolada"
+    ],
+    "mostrar": [
+      "Aparasolada"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\31-porte-Aparasolada.png",
+    "bytes": 1378556,
+    "aislado": true
+  },
+  {
+    "nombre": "32-porte-Pino",
+    "centro": [
+      0.010899998247623444,
+      0.0,
+      0.5
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Pino"
+    ],
+    "mostrar": [
+      "Pino"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\32-porte-Pino.png",
+    "bytes": 1344937,
+    "aislado": true
+  },
+  {
+    "nombre": "33-porte-Frutal",
+    "centro": [
+      -0.007049992680549622,
+      0.007750004529953003,
+      0.5040000081062317
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Frutal"
+    ],
+    "mostrar": [
+      "Frutal"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\33-porte-Frutal.png",
+    "bytes": 1367041,
+    "aislado": true
+  },
+  {
+    "nombre": "34-porte-Columnar",
+    "centro": [
+      -0.00599999725818634,
+      0.019050002098083496,
+      0.5041000247001648
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Columnar"
+    ],
+    "mostrar": [
+      "Columnar"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\34-porte-Columnar.png",
+    "bytes": 1355800,
+    "aislado": true
+  },
+  {
+    "nombre": "35-porte-FlorRosada",
+    "centro": [
+      -0.021650001406669617,
+      -0.017549991607666016,
+      0.5041999816894531
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "FlorRosada"
+    ],
+    "mostrar": [
+      "FlorRosada"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\35-porte-FlorRosada.png",
+    "bytes": 1363503,
+    "aislado": true
+  },
+  {
+    "nombre": "36-porte-FlorDorada",
+    "centro": [
+      0.0028499960899353027,
+      0.026300013065338135,
+      0.5041499733924866
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "FlorDorada"
+    ],
+    "mostrar": [
+      "FlorDorada"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\36-porte-FlorDorada.png",
+    "bytes": 1360477,
+    "aislado": true
+  },
+  {
+    "nombre": "37-porte-Pionera",
+    "centro": [
+      -0.0033999979496002197,
+      0.0001499950885772705,
+      0.5042499899864197
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Pionera"
+    ],
+    "mostrar": [
+      "Pionera"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\37-porte-Pionera.png",
+    "bytes": 1359534,
+    "aislado": true
+  },
+  {
+    "nombre": "38-porte-Palmera",
+    "centro": [
+      0.030550003051757812,
+      -0.019799992442131042,
+      0.49445000290870667
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Palmera"
+    ],
+    "mostrar": [
+      "Palmera"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\38-porte-Palmera.png",
+    "bytes": 1353983,
+    "aislado": true
+  },
+  {
+    "nombre": "39-porte-Pino-corregido",
+    "centro": [
+      0.0109,
+      0,
+      0.5
+    ],
+    "direccion": [
+      1,
+      -1,
+      0.6
+    ],
+    "distancia": 2.4,
+    "aislar": [
+      "Pino"
+    ],
+    "mostrar": [
+      "Pino"
+    ],
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\39-porte-Pino-corregido.png",
+    "bytes": 1344674,
+    "aislado": true
+  },
+  {
+    "nombre": "40-complejo-noroeste",
+    "centro": [
+      -120,
+      125,
+      4
+    ],
+    "direccion": [
+      -0.8,
+      1,
+      0.9
+    ],
+    "distancia": 162,
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\40-complejo-noroeste.png",
+    "bytes": 1645951,
+    "aislado": false
+  },
+  {
+    "nombre": "41-copernico-reverso",
+    "centro": [
+      33,
+      -78,
+      8
+    ],
+    "direccion": [
+      0.5,
+      1,
+      0.7
+    ],
+    "distancia": 140,
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\41-copernico-reverso.png",
+    "bytes": 1710668,
+    "aislado": false
+  },
+  {
+    "nombre": "42-pabellones-perimetro-noroeste",
+    "centro": [
+      -164,
+      151,
+      2
+    ],
+    "direccion": [
+      0.1,
+      0,
+      1
+    ],
+    "distancia": 92,
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\42-pabellones-perimetro-noroeste.png",
+    "bytes": 1399728,
+    "aislado": false
+  },
+  {
+    "nombre": "43-campus-final-blender",
+    "centro": [
+      0,
+      -10,
+      4
+    ],
+    "direccion": [
+      0.8,
+      -1,
+      1
+    ],
+    "distancia": 470,
+    "archivo": "C:\\Users\\jose salgado\\Documents\\Codex\\2026-12-01\\trnego-x20\\outputs\\revision-integral-3d\\43-campus-final-blender.png",
+    "bytes": 1590004,
+    "aislado": false
+  }
+]

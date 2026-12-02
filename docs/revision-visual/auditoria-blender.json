@@ -1,0 +1,133 @@
+{
+  "fecha": "2026-12-01",
+  "archivo_blender": "C:\\Users\\jose salgado\\Desktop\\biocampus\\BioCampus_UAM\\modelado\\BioCampus_UAM.blend",
+  "arboles": [
+    {
+      "id": 1,
+      "numero": 1,
+      "nombre": "001 · Tiguilote",
+      "latitud": 12.10795,
+      "longitud": -86.25705,
+      "altura_registro_m": 4.0,
+      "altura_malla_m": 4.0,
+      "error_posicion_m": 2e-06,
+      "eje_del_tronco_interseca_arquitectura": false
+    },
+    {
+      "id": 2,
+      "numero": 2,
+      "nombre": "002 · Tiguilote",
+      "latitud": 12.10805,
+      "longitud": -86.2571,
+      "altura_registro_m": 6.0,
+      "altura_malla_m": 6.0,
+      "error_posicion_m": 1e-06,
+      "eje_del_tronco_interseca_arquitectura": false
+    },
+    {
+      "id": 21,
+      "numero": 21,
+      "nombre": "021 · Guanacaste blanco",
+      "latitud": 12.1083,
+      "longitud": -86.25695,
+      "altura_registro_m": 24.0,
+      "altura_malla_m": 23.999998,
+      "error_posicion_m": 1e-06,
+      "eje_del_tronco_interseca_arquitectura": false
+    },
+    {
+      "id": 298,
+      "numero": 298,
+      "nombre": "298 · Ceiba",
+      "latitud": 12.1086,
+      "longitud": -86.2568,
+      "altura_registro_m": 10.0,
+      "altura_malla_m": 10.0,
+      "error_posicion_m": 1e-06,
+      "eje_del_tronco_interseca_arquitectura": false
+    },
+    {
+      "id": 363,
+      "numero": 363,
+      "nombre": "363 · Madroño",
+      "latitud": 12.1081,
+      "longitud": -86.25735,
+      "altura_registro_m": 7.0,
+      "altura_malla_m": 7.0,
+      "error_posicion_m": 0.0,
+      "eje_del_tronco_interseca_arquitectura": false
+    }
+  ],
+  "edificios": [
+    {
+      "id_cartografico": "730964041",
+      "nombre": "Edificio M · tres niveles y galerías",
+      "niveles": 3
+    },
+    {
+      "id_cartografico": "527270724",
+      "nombre": "Pabellón 0724",
+      "niveles": 2
+    },
+    {
+      "id_cartografico": "527270732",
+      "nombre": "Edificio I · pabellón longitudinal de un nivel",
+      "niveles": 1
+    },
+    {
+      "id_cartografico": "1333922793",
+      "nombre": "Pabellón deportivo 2793 · un nivel",
+      "niveles": 1
+    }
+  ],
+  "mallas_arquitectura_comprobadas": 35,
+  "arboles_decorativos": 0,
+  "prototipos_ocultos": [
+    {
+      "nombre": "Frondosa",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "Aparasolada",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "Frutal",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "Columnar",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "Pino",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "FlorRosada",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "FlorDorada",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "Pionera",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    },
+    {
+      "nombre": "Palmera",
+      "visible_en_visor": false,
+      "oculto_en_render": true
+    }
+  ],
+  "limite_de_la_prueba": "Se comprueba el eje vertical del tronco contra la arquitectura. No certifica la ubicación individual en campo ni excluye contacto de ramas con fachadas."
+}

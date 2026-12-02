@@ -1,0 +1,15 @@
+{
+  "total": 544,
+  "ubicados": 544,
+  "originales": 532,
+  "altas_visuales_preexistentes": 12,
+  "altas_nuevas": 0,
+  "operaciones_confirmadas": 544,
+  "campos_no_espaciales_conservados": true,
+  "grupos": {
+    "rosa": 12,
+    "azul": 13,
+    "morado": 12,
+    "naranja": 507
+  }
+}

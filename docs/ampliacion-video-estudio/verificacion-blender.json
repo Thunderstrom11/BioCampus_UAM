@@ -1,0 +1,561 @@
+{
+  "ubicados_blender_api": 55,
+  "agregados_esta_ronda": 34,
+  "palmeras_alta_visual": 12,
+  "observaciones_video_totales": 50,
+  "arquitectura_sin_cambios": 35,
+  "ubicaciones_anteriores_conservadas": 21,
+  "mediciones": [
+    {
+      "id": 1,
+      "numero": 1,
+      "x": 35.69163513183594,
+      "y": -12.480876922607422,
+      "altura": 4.000000121071935,
+      "separacion_suelo": 0.004999993368983269,
+      "observacion": null,
+      "alta_visual": false
+    },
+    {
+      "id": 2,
+      "numero": 2,
+      "x": 30.248884201049805,
+      "y": -1.4185773134231567,
+      "altura": 6.000000111758709,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": null,
+      "alta_visual": false
+    },
+    {
+      "id": 21,
+      "numero": 21,
+      "x": 46.57713317871094,
+      "y": 26.237173080444336,
+      "altura": 23.999999165534973,
+      "separacion_suelo": 0.004999995231628418,
+      "observacion": null,
+      "alta_visual": false
+    },
+    {
+      "id": 298,
+      "numero": 298,
+      "x": 62.9053840637207,
+      "y": 59.424072265625,
+      "altura": 10.00000011920929,
+      "separacion_suelo": 0.004999995231628418,
+      "observacion": null,
+      "alta_visual": false
+    },
+    {
+      "id": 363,
+      "numero": 363,
+      "x": 3.0351336002349854,
+      "y": 4.11257266998291,
+      "altura": 6.999999884516001,
+      "separacion_suelo": 0.0049999915063381195,
+      "observacion": null,
+      "alta_visual": false
+    },
+    {
+      "id": 201,
+      "numero": 201,
+      "x": 22.520200729370117,
+      "y": 112.9655990600586,
+      "altura": 10.000000111758709,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "E-01",
+      "alta_visual": false
+    },
+    {
+      "id": 325,
+      "numero": 325,
+      "x": 24.044099807739258,
+      "y": 83.9823989868164,
+      "altura": 12.000000052154064,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "E-02",
+      "alta_visual": false
+    },
+    {
+      "id": 16,
+      "numero": 16,
+      "x": 17.948299407958984,
+      "y": 41.72439956665039,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "M-01",
+      "alta_visual": false
+    },
+    {
+      "id": 17,
+      "numero": 17,
+      "x": 31.9906005859375,
+      "y": 41.50310134887695,
+      "altura": 6.000000115483999,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "M-02",
+      "alta_visual": false
+    },
+    {
+      "id": 18,
+      "numero": 18,
+      "x": 53.97930145263672,
+      "y": 41.281898498535156,
+      "altura": 7.0000000558793545,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "M-03",
+      "alta_visual": false
+    },
+    {
+      "id": 475,
+      "numero": 475,
+      "x": 65.95332336425781,
+      "y": 41.72439193725586,
+      "altura": 6.000000108033419,
+      "separacion_suelo": 0.005000006407499313,
+      "observacion": "M-04",
+      "alta_visual": false
+    },
+    {
+      "id": 309,
+      "numero": 309,
+      "x": -4.04040002822876,
+      "y": 30.993999481201172,
+      "altura": 7.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "P-01",
+      "alta_visual": false
+    },
+    {
+      "id": 445,
+      "numero": 445,
+      "x": -5.020100116729736,
+      "y": 41.50310134887695,
+      "altura": 5.000000115483999,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "P-02",
+      "alta_visual": false
+    },
+    {
+      "id": 501,
+      "numero": 501,
+      "x": -5.020100116729736,
+      "y": 56.99039840698242,
+      "altura": 12.000000111758709,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "P-03",
+      "alta_visual": false
+    },
+    {
+      "id": 94,
+      "numero": 94,
+      "x": -38.00320053100586,
+      "y": 6.988800048828125,
+      "altura": 5.999999817460775,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-01",
+      "alta_visual": false
+    },
+    {
+      "id": 95,
+      "numero": 95,
+      "x": -27.008800506591797,
+      "y": 5.993199825286865,
+      "altura": 5.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-02",
+      "alta_visual": false
+    },
+    {
+      "id": 159,
+      "numero": 159,
+      "x": -16.01449966430664,
+      "y": 6.988800048828125,
+      "altura": 6.999999936670065,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-03",
+      "alta_visual": false
+    },
+    {
+      "id": 245,
+      "numero": 245,
+      "x": -6.979499816894531,
+      "y": 3.0062999725341797,
+      "altura": 7.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-04",
+      "alta_visual": false
+    },
+    {
+      "id": 202,
+      "numero": 202,
+      "x": -38.00320053100586,
+      "y": 55.99475860595703,
+      "altura": 10.00000011920929,
+      "separacion_suelo": 0.004999995231628418,
+      "observacion": "N-01",
+      "alta_visual": false
+    },
+    {
+      "id": 248,
+      "numero": 248,
+      "x": -22.001516342163086,
+      "y": 61.96840286254883,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "N-02",
+      "alta_visual": false
+    },
+    {
+      "id": 506,
+      "numero": 506,
+      "x": -11.007200241088867,
+      "y": 56.99039840698242,
+      "altura": 12.000000111758709,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "N-03",
+      "alta_visual": false
+    },
+    {
+      "id": 488,
+      "numero": 488,
+      "x": 22.95560073852539,
+      "y": 124.02790069580078,
+      "altura": 10.000000052154064,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "E-03",
+      "alta_visual": false
+    },
+    {
+      "id": 251,
+      "numero": 251,
+      "x": 22.95560073852539,
+      "y": 103.0094985961914,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "E-04",
+      "alta_visual": false
+    },
+    {
+      "id": 160,
+      "numero": 160,
+      "x": 19.036800384521484,
+      "y": 94.71279907226562,
+      "altura": 6.999999638646841,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "E-05",
+      "alta_visual": false
+    },
+    {
+      "id": 456,
+      "numero": 456,
+      "x": 24.044099807739258,
+      "y": 72.03510284423828,
+      "altura": 9.000000111758709,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "E-06",
+      "alta_visual": false
+    },
+    {
+      "id": 96,
+      "numero": 96,
+      "x": 9.348699569702148,
+      "y": 40.61819839477539,
+      "altura": 6.000000115483999,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "M-05",
+      "alta_visual": false
+    },
+    {
+      "id": 97,
+      "numero": 97,
+      "x": 40.69900131225586,
+      "y": 41.060699462890625,
+      "altura": 6.000000175088644,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "M-06",
+      "alta_visual": false
+    },
+    {
+      "id": 98,
+      "numero": 98,
+      "x": 68.67469787597656,
+      "y": 39.29069900512695,
+      "altura": 6.000000115483999,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "M-07",
+      "alta_visual": false
+    },
+    {
+      "id": 457,
+      "numero": 457,
+      "x": -7.959199905395508,
+      "y": 11.96679973602295,
+      "altura": 9.000000052154064,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "J-05",
+      "alta_visual": false
+    },
+    {
+      "id": 161,
+      "numero": 161,
+      "x": -38.00320053100586,
+      "y": -1.9716999530792236,
+      "altura": 6.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-06",
+      "alta_visual": false
+    },
+    {
+      "id": 99,
+      "numero": 99,
+      "x": -27.008800506591797,
+      "y": -1.9716999530792236,
+      "altura": 5.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-07",
+      "alta_visual": false
+    },
+    {
+      "id": 100,
+      "numero": 100,
+      "x": -16.01449966430664,
+      "y": -1.9716999530792236,
+      "altura": 5.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-08",
+      "alta_visual": false
+    },
+    {
+      "id": 366,
+      "numero": 366,
+      "x": -9.047800064086914,
+      "y": -6.949699878692627,
+      "altura": 2.99999987334013,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "J-09",
+      "alta_visual": false
+    },
+    {
+      "id": 320,
+      "numero": 320,
+      "x": -13.946200370788574,
+      "y": -7.945300102233887,
+      "altura": 7.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-10",
+      "alta_visual": false
+    },
+    {
+      "id": 321,
+      "numero": 321,
+      "x": -22.00149917602539,
+      "y": -7.945300102233887,
+      "altura": 7.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "J-11",
+      "alta_visual": false
+    },
+    {
+      "id": 252,
+      "numero": 252,
+      "x": -45.40530014038086,
+      "y": 69.71199798583984,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "N-04",
+      "alta_visual": false
+    },
+    {
+      "id": 318,
+      "numero": 318,
+      "x": -45.187599182128906,
+      "y": 82.8760986328125,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "N-05",
+      "alta_visual": false
+    },
+    {
+      "id": 458,
+      "numero": 458,
+      "x": -44.96989822387695,
+      "y": 97.58899688720703,
+      "altura": 9.000000111758709,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "N-06",
+      "alta_visual": false
+    },
+    {
+      "id": 459,
+      "numero": 459,
+      "x": -44.96989822387695,
+      "y": 111.97000122070312,
+      "altura": 9.000000171363354,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "N-07",
+      "alta_visual": false
+    },
+    {
+      "id": 319,
+      "numero": 319,
+      "x": -22.219200134277344,
+      "y": 74.02629852294922,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "N-08",
+      "alta_visual": false
+    },
+    {
+      "id": 350,
+      "numero": 350,
+      "x": -22.00149917602539,
+      "y": 90.95159912109375,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "N-09",
+      "alta_visual": false
+    },
+    {
+      "id": 460,
+      "numero": 460,
+      "x": -21.674999237060547,
+      "y": 109.31500244140625,
+      "altura": 9.000000052154064,
+      "separacion_suelo": 0.005000002682209015,
+      "observacion": "N-10",
+      "alta_visual": false
+    },
+    {
+      "id": 351,
+      "numero": 351,
+      "x": -8.068099975585938,
+      "y": 123.03230285644531,
+      "altura": 8.000000115484,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "N-11",
+      "alta_visual": false
+    },
+    {
+      "id": 533,
+      "numero": 533,
+      "x": 17.948299407958984,
+      "y": 64.9552001953125,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-01",
+      "alta_visual": true
+    },
+    {
+      "id": 534,
+      "numero": 534,
+      "x": 17.948299407958984,
+      "y": 74.02629852294922,
+      "altura": 7.000000054482371,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-02",
+      "alta_visual": true
+    },
+    {
+      "id": 535,
+      "numero": 535,
+      "x": 17.948299407958984,
+      "y": 82.98680114746094,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-03",
+      "alta_visual": true
+    },
+    {
+      "id": 536,
+      "numero": 536,
+      "x": 17.948299407958984,
+      "y": 91.94719696044922,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-04",
+      "alta_visual": true
+    },
+    {
+      "id": 537,
+      "numero": 537,
+      "x": 17.948299407958984,
+      "y": 101.01830291748047,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-05",
+      "alta_visual": true
+    },
+    {
+      "id": 538,
+      "numero": 538,
+      "x": 17.948299407958984,
+      "y": 109.97879791259766,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-06",
+      "alta_visual": true
+    },
+    {
+      "id": 539,
+      "numero": 539,
+      "x": 17.948299407958984,
+      "y": 119.04989624023438,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-07",
+      "alta_visual": true
+    },
+    {
+      "id": 540,
+      "numero": 540,
+      "x": 17.948299407958984,
+      "y": 128.0102996826172,
+      "altura": 7.000000054482371,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-08",
+      "alta_visual": true
+    },
+    {
+      "id": 541,
+      "numero": 541,
+      "x": 5.321100234985352,
+      "y": 40.61819839477539,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-09",
+      "alta_visual": true
+    },
+    {
+      "id": 542,
+      "numero": 542,
+      "x": 74.00859832763672,
+      "y": 39.95439910888672,
+      "altura": 7.000000114087015,
+      "separacion_suelo": 0.005000000353902578,
+      "observacion": "PA-10",
+      "alta_visual": true
+    },
+    {
+      "id": 543,
+      "numero": 543,
+      "x": -32.01620101928711,
+      "y": 33.98080062866211,
+      "altura": 6.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "PA-11",
+      "alta_visual": true
+    },
+    {
+      "id": 544,
+      "numero": 544,
+      "x": -32.01620101928711,
+      "y": 46.038700103759766,
+      "altura": 6.99999987706542,
+      "separacion_suelo": 0.004999998956918716,
+      "observacion": "PA-12",
+      "alta_visual": true
+    }
+  ],
+  "archivo": "C:\\Users\\jose salgado\\Desktop\\biocampus\\BioCampus_UAM\\modelado\\BioCampus_UAM.blend"
+}

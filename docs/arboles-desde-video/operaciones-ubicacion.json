@@ -1,0 +1,210 @@
+[
+  {
+    "id": 201,
+    "observacion": "E-01",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.109084,
+      "longitud": -86.257171
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 325,
+    "observacion": "E-02",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108822,
+      "longitud": -86.257157
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 16,
+    "observacion": "M-01",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.10844,
+      "longitud": -86.257213
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 17,
+    "observacion": "M-02",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108438,
+      "longitud": -86.257084
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 18,
+    "observacion": "M-03",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108436,
+      "longitud": -86.256882
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 475,
+    "observacion": "M-04",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.10844,
+      "longitud": -86.256772
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 309,
+    "observacion": "P-01",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108343,
+      "longitud": -86.257415
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 445,
+    "observacion": "P-02",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108438,
+      "longitud": -86.257424
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 501,
+    "observacion": "P-03",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108578,
+      "longitud": -86.257424
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 94,
+    "observacion": "J-01",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108126,
+      "longitud": -86.257727
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 95,
+    "observacion": "J-02",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108117,
+      "longitud": -86.257626
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 159,
+    "observacion": "J-03",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108126,
+      "longitud": -86.257525
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 245,
+    "observacion": "J-04",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.10809,
+      "longitud": -86.257442
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 202,
+    "observacion": "N-01",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108569,
+      "longitud": -86.257727
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 248,
+    "observacion": "N-02",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108623,
+      "longitud": -86.25758
+    },
+    "resultado": "confirmado_por_api"
+  },
+  {
+    "id": 506,
+    "observacion": "N-03",
+    "antes": {
+      "latitud": null,
+      "longitud": null
+    },
+    "despues": {
+      "latitud": 12.108578,
+      "longitud": -86.257479
+    },
+    "resultado": "confirmado_por_api"
+  }
+]

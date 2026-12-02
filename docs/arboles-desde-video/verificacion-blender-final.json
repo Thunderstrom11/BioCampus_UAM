@@ -1,0 +1,180 @@
+{
+  "inventario_en_blender_y_api": 21,
+  "nuevos_desde_video": 16,
+  "asociaciones": "provisionales",
+  "arquitectura_sin_cambios": 35,
+  "alturas_conservadas": true,
+  "apoyos_verificados": true,
+  "mediciones": [
+    {
+      "id": 1,
+      "altura": 4.0,
+      "latitud": 12.10795,
+      "longitud": -86.25705,
+      "observacion": null,
+      "apoyo": 0.0
+    },
+    {
+      "id": 2,
+      "altura": 6.0,
+      "latitud": 12.10805,
+      "longitud": -86.2571,
+      "observacion": null,
+      "apoyo": 0.0
+    },
+    {
+      "id": 21,
+      "altura": 24.0,
+      "latitud": 12.1083,
+      "longitud": -86.25695,
+      "observacion": null,
+      "apoyo": 0.0
+    },
+    {
+      "id": 298,
+      "altura": 10.0,
+      "latitud": 12.1086,
+      "longitud": -86.2568,
+      "observacion": null,
+      "apoyo": 0.0
+    },
+    {
+      "id": 363,
+      "altura": 7.0,
+      "latitud": 12.1081,
+      "longitud": -86.25735,
+      "observacion": null,
+      "apoyo": 0.04900002479553223
+    },
+    {
+      "id": 201,
+      "altura": 10.0,
+      "latitud": 12.109084,
+      "longitud": -86.257171,
+      "observacion": "E-01",
+      "apoyo": 0.0
+    },
+    {
+      "id": 325,
+      "altura": 12.0,
+      "latitud": 12.108822,
+      "longitud": -86.257157,
+      "observacion": "E-02",
+      "apoyo": 5.960464477539063e-08
+    },
+    {
+      "id": 16,
+      "altura": 8.0,
+      "latitud": 12.10844,
+      "longitud": -86.257213,
+      "observacion": "M-01",
+      "apoyo": 0.0
+    },
+    {
+      "id": 17,
+      "altura": 6.0,
+      "latitud": 12.108438,
+      "longitud": -86.257084,
+      "observacion": "M-02",
+      "apoyo": 0.0
+    },
+    {
+      "id": 18,
+      "altura": 7.0,
+      "latitud": 12.108436,
+      "longitud": -86.256882,
+      "observacion": "M-03",
+      "apoyo": 5.960464477539063e-08
+    },
+    {
+      "id": 475,
+      "altura": 6.0,
+      "latitud": 12.10844,
+      "longitud": -86.256772,
+      "observacion": "M-04",
+      "apoyo": 0.0
+    },
+    {
+      "id": 309,
+      "altura": 8.0,
+      "latitud": 12.108343,
+      "longitud": -86.257415,
+      "observacion": "P-01",
+      "apoyo": 0.04900002479553223
+    },
+    {
+      "id": 445,
+      "altura": 5.0,
+      "latitud": 12.108438,
+      "longitud": -86.257424,
+      "observacion": "P-02",
+      "apoyo": 0.0
+    },
+    {
+      "id": 501,
+      "altura": 12.0,
+      "latitud": 12.108578,
+      "longitud": -86.257424,
+      "observacion": "P-03",
+      "apoyo": 0.0
+    },
+    {
+      "id": 94,
+      "altura": 6.0,
+      "latitud": 12.108126,
+      "longitud": -86.257727,
+      "observacion": "J-01",
+      "apoyo": 0.049000084400177
+    },
+    {
+      "id": 95,
+      "altura": 6.0,
+      "latitud": 12.108117,
+      "longitud": -86.257626,
+      "observacion": "J-02",
+      "apoyo": 0.04900002479553223
+    },
+    {
+      "id": 159,
+      "altura": 7.0,
+      "latitud": 12.108126,
+      "longitud": -86.257525,
+      "observacion": "J-03",
+      "apoyo": 0.04899996519088745
+    },
+    {
+      "id": 245,
+      "altura": 8.0,
+      "latitud": 12.10809,
+      "longitud": -86.257442,
+      "observacion": "J-04",
+      "apoyo": 0.04900002479553223
+    },
+    {
+      "id": 202,
+      "altura": 10.0,
+      "latitud": 12.108569,
+      "longitud": -86.257727,
+      "observacion": "N-01",
+      "apoyo": 0.0
+    },
+    {
+      "id": 248,
+      "altura": 8.0,
+      "latitud": 12.108623,
+      "longitud": -86.25758,
+      "observacion": "N-02",
+      "apoyo": 0.0
+    },
+    {
+      "id": 506,
+      "altura": 12.0,
+      "latitud": 12.108578,
+      "longitud": -86.257479,
+      "observacion": "N-03",
+      "apoyo": 0.0
+    }
+  ],
+  "archivo": "C:\\Users\\jose salgado\\Desktop\\biocampus\\BioCampus_UAM\\modelado\\BioCampus_UAM.blend",
+  "bytes": 768565
+}

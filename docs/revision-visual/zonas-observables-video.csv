@@ -1,0 +1,4 @@
+﻿zona,inicio,fin,fotograma_inicio,fotograma_fin,anclas_visuales,alcance,estado
+Tramo inicial del recorrido,00:04.89,00:29.99,147,900,"Acera, fachada, franja plantada y área de estancia",Alineaciones y posiciones relativas; confirmar encaje en planta y asociación con registros,Sin coordenadas ni ID individuales asignados
+Sendero del patio entre alas,02:20.524300,02:20.524300,4199,4199,Adoquín y relación entre alas paralelas,Referencia para alinear el recorrido; este fotograma solo no permite identificar ni contar árboles,Sin coordenadas ni ID individuales asignados
+Frente y lateral del edificio M,03:20.30,03:55.88,5992,7060,"Rótulo, galerías, mesa, arriates y tronco junto a fachada",Posiciones relativas de troncos visibles; falta correspondencia de inventario,Sin coordenadas ni ID individuales asignados

@@ -1,0 +1,792 @@
+{
+  "objetos_malla": 56,
+  "arquitectura": 35,
+  "comparacion_sha_compatible": true,
+  "mallas_cambiadas_desde_inicio": [
+    "Mobiliario · acceso, bancos y referencias de escala",
+    "Pino"
+  ],
+  "objetos": [
+    {
+      "nombre": "Terreno · estratos y perímetro",
+      "vertices": 276,
+      "caras": 192,
+      "sha_geometria": "7d467e340ab09af2a653fc30cd8985479973da51a07de470f7dc57463924482c",
+      "sha_inicial": "7d467e340ab09af2a653fc30cd8985479973da51a07de470f7dc57463924482c",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Calles, franjas peatonales y estacionamientos",
+      "vertices": 2468,
+      "caras": 2004,
+      "sha_geometria": "52149e5a8780c3c04b7e3c110f877f9523bf1b9259f5326672321d612308bc6e",
+      "sha_inicial": "52149e5a8780c3c04b7e3c110f877f9523bf1b9259f5326672321d612308bc6e",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Sendero interior del M · evidencia 02m20s",
+      "vertices": 4414,
+      "caras": 2942,
+      "sha_geometria": "1d4cdb24acf47232a94174f2588c9047b12437051ea2a85c711875f096dfdba2",
+      "sha_inicial": "1d4cdb24acf47232a94174f2588c9047b12437051ea2a85c711875f096dfdba2",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0723",
+      "vertices": 588,
+      "caras": 314,
+      "sha_geometria": "570d9bfcd35d46bfedb861e42bf4a62787f2fbb11896e4abfa83ca7f78515967",
+      "sha_inicial": "570d9bfcd35d46bfedb861e42bf4a62787f2fbb11896e4abfa83ca7f78515967",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0726",
+      "vertices": 104,
+      "caras": 48,
+      "sha_geometria": "d7db01ed703360b2e8580e4dd4be3d7fbdca1f9db578eb6d47a058e39bf1240b",
+      "sha_inicial": "d7db01ed703360b2e8580e4dd4be3d7fbdca1f9db578eb6d47a058e39bf1240b",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0727",
+      "vertices": 140,
+      "caras": 70,
+      "sha_geometria": "c3fa448eccf338aadead456a2adf61a3bf27f7561e7b05a2e628ac0bfd769ea9",
+      "sha_inicial": "c3fa448eccf338aadead456a2adf61a3bf27f7561e7b05a2e628ac0bfd769ea9",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0728",
+      "vertices": 192,
+      "caras": 100,
+      "sha_geometria": "bf55c965b5563b372f0dc67eba004bd7a2a04eb646c257728b414b0c6392662e",
+      "sha_inicial": "bf55c965b5563b372f0dc67eba004bd7a2a04eb646c257728b414b0c6392662e",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0729",
+      "vertices": 1342,
+      "caras": 690,
+      "sha_geometria": "feef54ca77433a81c04b50f219bc4abff386d66566b412598888042c82d16749",
+      "sha_inicial": "feef54ca77433a81c04b50f219bc4abff386d66566b412598888042c82d16749",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0730",
+      "vertices": 104,
+      "caras": 48,
+      "sha_geometria": "4d1dcde8fb94f2871f812f0cce47a65d542d0d1e27b31d5738b05ee7abe3e6eb",
+      "sha_inicial": "4d1dcde8fb94f2871f812f0cce47a65d542d0d1e27b31d5738b05ee7abe3e6eb",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0731",
+      "vertices": 504,
+      "caras": 264,
+      "sha_geometria": "d35a7f5b8563fd352e5833a1667409902c426cbc5615ef9467bdc415bd109f00",
+      "sha_inicial": "d35a7f5b8563fd352e5833a1667409902c426cbc5615ef9467bdc415bd109f00",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0733",
+      "vertices": 316,
+      "caras": 176,
+      "sha_geometria": "bad51f2a049badcc0ab8fdf4e208be7299d48d0c514864479b27560d76656145",
+      "sha_inicial": "bad51f2a049badcc0ab8fdf4e208be7299d48d0c514864479b27560d76656145",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0734",
+      "vertices": 316,
+      "caras": 176,
+      "sha_geometria": "1664f53f73d23cfe0abd9f6e3261e8254b7cbbe0f6c325f27e49f113fbc2cdcb",
+      "sha_inicial": "1664f53f73d23cfe0abd9f6e3261e8254b7cbbe0f6c325f27e49f113fbc2cdcb",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0735",
+      "vertices": 648,
+      "caras": 360,
+      "sha_geometria": "072f9613f8f752776ea5d6bbbfcf29938cac1bc8ab30b1ea21f4f1830cbfe891",
+      "sha_inicial": "072f9613f8f752776ea5d6bbbfcf29938cac1bc8ab30b1ea21f4f1830cbfe891",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 6088",
+      "vertices": 104,
+      "caras": 48,
+      "sha_geometria": "5a7cf974d3c7435867ab4943c20fe7786950ace51cc5b9a082d0555a53c5cef7",
+      "sha_inicial": "5a7cf974d3c7435867ab4943c20fe7786950ace51cc5b9a082d0555a53c5cef7",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 6089",
+      "vertices": 112,
+      "caras": 50,
+      "sha_geometria": "902671e4fc241c64f5c395624a42d15cb830e0eda5ebcf69b61b563001f8fb81",
+      "sha_inicial": "902671e4fc241c64f5c395624a42d15cb830e0eda5ebcf69b61b563001f8fb81",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 4037",
+      "vertices": 104,
+      "caras": 48,
+      "sha_geometria": "fe4456e6391d7dc3b7fd7a0f13c264cd3c64b305e2517f63e5439e571d7aee61",
+      "sha_inicial": "fe4456e6391d7dc3b7fd7a0f13c264cd3c64b305e2517f63e5439e571d7aee61",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Jaguar Center · cubierta de bóveda",
+      "vertices": 1102,
+      "caras": 692,
+      "sha_geometria": "31c41e2b431fa7328c4b479458a1d46dd9427e434d64492933ae2b6b2e5d2a7f",
+      "sha_inicial": "31c41e2b431fa7328c4b479458a1d46dd9427e434d64492933ae2b6b2e5d2a7f",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Edificio A",
+      "vertices": 1096,
+      "caras": 1424,
+      "sha_geometria": "d1635ac43e6a2fb50aca97a0392732f830d6223cdf8252a30d4ab1cbf0fd17c8",
+      "sha_inicial": "d1635ac43e6a2fb50aca97a0392732f830d6223cdf8252a30d4ab1cbf0fd17c8",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Edificio E",
+      "vertices": 856,
+      "caras": 450,
+      "sha_geometria": "79978e9bfa81818e85e9217a4cfb629e12fb607526998279386d66ed711aeda0",
+      "sha_inicial": "79978e9bfa81818e85e9217a4cfb629e12fb607526998279386d66ed711aeda0",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Paso cubierto 4043",
+      "vertices": 60,
+      "caras": 42,
+      "sha_geometria": "5878fa272712330e7dae986f287a1ddfc338517c6384ceb69c645e1fc9ec986a",
+      "sha_inicial": "5878fa272712330e7dae986f287a1ddfc338517c6384ceb69c645e1fc9ec986a",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 2788",
+      "vertices": 660,
+      "caras": 335,
+      "sha_geometria": "bf842be61a414312b878ac9f0e39cdf95ad5ca1f67083a90b424b8fbf88e9151",
+      "sha_inicial": "bf842be61a414312b878ac9f0e39cdf95ad5ca1f67083a90b424b8fbf88e9151",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 2789",
+      "vertices": 88,
+      "caras": 44,
+      "sha_geometria": "b78fcc70204c99b707ed084e4eb7ac76e81e8c9549fdc6b421d41afb8ba42dc0",
+      "sha_inicial": "b78fcc70204c99b707ed084e4eb7ac76e81e8c9549fdc6b421d41afb8ba42dc0",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 2790",
+      "vertices": 160,
+      "caras": 92,
+      "sha_geometria": "ebd7cea341af90ada3f58d0a8d495b8eb8338fefc5f58c37584c4bd8a36b698c",
+      "sha_inicial": "ebd7cea341af90ada3f58d0a8d495b8eb8338fefc5f58c37584c4bd8a36b698c",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 2791",
+      "vertices": 88,
+      "caras": 44,
+      "sha_geometria": "ea6071056c9ae88ef43c8660a79d80636c8ce4baefd79fc90a6e5bc13f098013",
+      "sha_inicial": "ea6071056c9ae88ef43c8660a79d80636c8ce4baefd79fc90a6e5bc13f098013",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 2792",
+      "vertices": 176,
+      "caras": 96,
+      "sha_geometria": "fa47ce2f629b2f9b602b36940b997917a082d145c64b33b12c505b74e7e1b30e",
+      "sha_inicial": "fa47ce2f629b2f9b602b36940b997917a082d145c64b33b12c505b74e7e1b30e",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Marquesina solar 2230",
+      "vertices": 164,
+      "caras": 68,
+      "sha_geometria": "d120762409992f728648e8cf9d47424dfd3321bb963f0c562c4b3977337467bc",
+      "sha_inicial": "d120762409992f728648e8cf9d47424dfd3321bb963f0c562c4b3977337467bc",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Marquesina solar 2231",
+      "vertices": 68,
+      "caras": 44,
+      "sha_geometria": "af92fc928291d5a88784ece7dba04563d91aaff33bbe37d36093db4afc5c83bc",
+      "sha_inicial": "af92fc928291d5a88784ece7dba04563d91aaff33bbe37d36093db4afc5c83bc",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Marquesina solar 2232",
+      "vertices": 88,
+      "caras": 49,
+      "sha_geometria": "4927b01a079a230b456f3b474074505be63aa5c112f27cbfe6cf0d417f1a33eb",
+      "sha_inicial": "4927b01a079a230b456f3b474074505be63aa5c112f27cbfe6cf0d417f1a33eb",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Marquesina solar 2233",
+      "vertices": 216,
+      "caras": 81,
+      "sha_geometria": "9bf339067824c5ec235c535affff339436894cc2b0e0aa76bef71646d4b1830c",
+      "sha_inicial": "9bf339067824c5ec235c535affff339436894cc2b0e0aa76bef71646d4b1830c",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Marquesina solar 2234",
+      "vertices": 216,
+      "caras": 81,
+      "sha_geometria": "8f8bc1a951014065044cdd3f0101fa767be7b1930b97da22bbd98cf91bbbaaee",
+      "sha_inicial": "8f8bc1a951014065044cdd3f0101fa767be7b1930b97da22bbd98cf91bbbaaee",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 2235",
+      "vertices": 88,
+      "caras": 44,
+      "sha_geometria": "b48a281a7a32f8e160641db5c6ceb86b529092d9cb186650c41abd9988ca6e0d",
+      "sha_inicial": "b48a281a7a32f8e160641db5c6ceb86b529092d9cb186650c41abd9988ca6e0d",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Edificio Copérnico · galerías, torre y fotovoltaica",
+      "vertices": 3860,
+      "caras": 3381,
+      "sha_geometria": "77cd604f7902952ac2704c8106693bc8da20ff5f9a47036dea78bfd9ebfdd4d4",
+      "sha_inicial": "77cd604f7902952ac2704c8106693bc8da20ff5f9a47036dea78bfd9ebfdd4d4",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0156",
+      "vertices": 282,
+      "caras": 152,
+      "sha_geometria": "1436a6bdada45f6617e487d48de8492c986511fc70ff88a4e36f7c159f0e12ce",
+      "sha_inicial": "1436a6bdada45f6617e487d48de8492c986511fc70ff88a4e36f7c159f0e12ce",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0162",
+      "vertices": 574,
+      "caras": 302,
+      "sha_geometria": "2d62cf3e66f34131759b39f50c890fd890e571769c1197bf968d610529b49716",
+      "sha_inicial": "2d62cf3e66f34131759b39f50c890fd890e571769c1197bf968d610529b49716",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Edificio I · pabellón longitudinal de un nivel",
+      "vertices": 620,
+      "caras": 318,
+      "sha_geometria": "d5eacd5c43398d26091f1611821aa49b8f81ffd23c709614d80d1dcf791add05",
+      "sha_inicial": "d5eacd5c43398d26091f1611821aa49b8f81ffd23c709614d80d1dcf791add05",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón deportivo 2793 · un nivel",
+      "vertices": 506,
+      "caras": 280,
+      "sha_geometria": "ec95c35f8057fb6db88eaceb3eb3172111d99f4b55edf34c91dd225f15a232aa",
+      "sha_inicial": "ec95c35f8057fb6db88eaceb3eb3172111d99f4b55edf34c91dd225f15a232aa",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Pabellón 0724",
+      "vertices": 892,
+      "caras": 454,
+      "sha_geometria": "371a5d02ce821ababe435c9762af441fcf2a6c9e7e042fb526351508fea27130",
+      "sha_inicial": "371a5d02ce821ababe435c9762af441fcf2a6c9e7e042fb526351508fea27130",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Edificio M · tres niveles y galerías",
+      "vertices": 2014,
+      "caras": 1448,
+      "sha_geometria": "610fceb8feb63929a7a874ad473b67e16efe7212c90ce5922a47b52ba752874d",
+      "sha_inicial": "610fceb8feb63929a7a874ad473b67e16efe7212c90ce5922a47b52ba752874d",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Complejo deportivo · canchas, porterías, diamante y piscina",
+      "vertices": 4402,
+      "caras": 4162,
+      "sha_geometria": "3b43bcf842c9ada8cb91dc73b9513c4bc8666c3db71435f7d4624e7e0ec2351c",
+      "sha_inicial": "3b43bcf842c9ada8cb91dc73b9513c4bc8666c3db71435f7d4624e7e0ec2351c",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Mesa circular y bancos del M · evidencia 03m43s",
+      "vertices": 406,
+      "caras": 310,
+      "sha_geometria": "b65b52e5274274ce6fb44357e27431ea30935879d119baba3feb9034c4a00678",
+      "sha_inicial": "b65b52e5274274ce6fb44357e27431ea30935879d119baba3feb9034c4a00678",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Mobiliario · acceso, bancos y referencias de escala",
+      "vertices": 3168,
+      "caras": 2381,
+      "sha_geometria": "05bc49506110f4a3a16d5cfc51dcad4e14e231e456ab213025048fba8f665d51",
+      "sha_inicial": "c06e61e06740a36ca52799424a24e6e01fcdee4d2968742ba98164f8439c7dca",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "001 · Tiguilote",
+      "vertices": 1003,
+      "caras": 382,
+      "sha_geometria": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "sha_inicial": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "002 · Tiguilote",
+      "vertices": 1003,
+      "caras": 382,
+      "sha_geometria": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "sha_inicial": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "021 · Guanacaste blanco",
+      "vertices": 1187,
+      "caras": 449,
+      "sha_geometria": "61e25cdcf0ed6c59228c7ed98798cf43dd5fa43f0365d0d1869da3c4b606933c",
+      "sha_inicial": "61e25cdcf0ed6c59228c7ed98798cf43dd5fa43f0365d0d1869da3c4b606933c",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "298 · Ceiba",
+      "vertices": 1187,
+      "caras": 449,
+      "sha_geometria": "61e25cdcf0ed6c59228c7ed98798cf43dd5fa43f0365d0d1869da3c4b606933c",
+      "sha_inicial": "61e25cdcf0ed6c59228c7ed98798cf43dd5fa43f0365d0d1869da3c4b606933c",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "363 · Madroño",
+      "vertices": 1003,
+      "caras": 382,
+      "sha_geometria": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "sha_inicial": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Fondo de la lámina",
+      "vertices": 4,
+      "caras": 1,
+      "sha_geometria": "5f7ef96f726cd87ffd016c48d2afd0c792e3c7ed2a3ed950669e92d7e27b34a0",
+      "sha_inicial": "5f7ef96f726cd87ffd016c48d2afd0c792e3c7ed2a3ed950669e92d7e27b34a0",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": false
+    },
+    {
+      "nombre": "Frondosa",
+      "vertices": 1003,
+      "caras": 382,
+      "sha_geometria": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "sha_inicial": "ff9f936215b9fa6e7231150b22ab21dc9496b0c6703b946aae2880e8478a9232",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "Aparasolada",
+      "vertices": 1187,
+      "caras": 449,
+      "sha_geometria": "61e25cdcf0ed6c59228c7ed98798cf43dd5fa43f0365d0d1869da3c4b606933c",
+      "sha_inicial": "61e25cdcf0ed6c59228c7ed98798cf43dd5fa43f0365d0d1869da3c4b606933c",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "Frutal",
+      "vertices": 999,
+      "caras": 382,
+      "sha_geometria": "1a6680ea2705c8fb23a444fdf304e188e3e5dd19bbdd4fc567cc467f11ef9fbd",
+      "sha_inicial": "1a6680ea2705c8fb23a444fdf304e188e3e5dd19bbdd4fc567cc467f11ef9fbd",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "Columnar",
+      "vertices": 1001,
+      "caras": 382,
+      "sha_geometria": "a257b397cda16f9738f0a90ff060eb476935152b4a3d422fc70fef757deec497",
+      "sha_inicial": "a257b397cda16f9738f0a90ff060eb476935152b4a3d422fc70fef757deec497",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "Pino",
+      "vertices": 134,
+      "caras": 48,
+      "sha_geometria": "4af3f178e4365a7b6ebac7d71aa713074dc2b383128a35a6069b1d1b1d2e37ac",
+      "sha_inicial": "f682548c66942a43f0002ea2e016c42924315b4af074c8c8b919b83d4e7c3b54",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "FlorRosada",
+      "vertices": 1011,
+      "caras": 382,
+      "sha_geometria": "a0ad42d27311e4344f5695ff213d8c06bf0f2445f715eeb2e4d8f01d3c096094",
+      "sha_inicial": "a0ad42d27311e4344f5695ff213d8c06bf0f2445f715eeb2e4d8f01d3c096094",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "FlorDorada",
+      "vertices": 1008,
+      "caras": 382,
+      "sha_geometria": "aba34c977823362647e0cad24d0afe901bfb2f855b1e3c4cb37ba301945193e6",
+      "sha_inicial": "aba34c977823362647e0cad24d0afe901bfb2f855b1e3c4cb37ba301945193e6",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "Pionera",
+      "vertices": 1009,
+      "caras": 382,
+      "sha_geometria": "8a146350adda54d5328b358f8c10035f45d95a1838d549e28ed0886c13e0b5f7",
+      "sha_inicial": "8a146350adda54d5328b358f8c10035f45d95a1838d549e28ed0886c13e0b5f7",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    },
+    {
+      "nombre": "Palmera",
+      "vertices": 76,
+      "caras": 28,
+      "sha_geometria": "5848b7a43cb11d2654e3dac08b92c3140db6b137f271753a10a9b3c252e37418",
+      "sha_inicial": "5848b7a43cb11d2654e3dac08b92c3140db6b137f271753a10a9b3c252e37418",
+      "no_finitos": 0,
+      "caras_area_cero": 0,
+      "oculto": true
+    }
+  ],
+  "arboles": [
+    {
+      "nombre": "001 · Tiguilote",
+      "id": 1,
+      "altura": 4.000000121071935,
+      "pie": 0.004999993368983269,
+      "suelo": 0.0,
+      "separacion": 0.004999993368983269
+    },
+    {
+      "nombre": "002 · Tiguilote",
+      "id": 2,
+      "altura": 6.000000111758709,
+      "pie": 0.005000002682209015,
+      "suelo": 0.0,
+      "separacion": 0.005000002682209015
+    },
+    {
+      "nombre": "021 · Guanacaste blanco",
+      "id": 21,
+      "altura": 23.999999165534973,
+      "pie": 0.004999995231628418,
+      "suelo": 0.0,
+      "separacion": 0.004999995231628418
+    },
+    {
+      "nombre": "298 · Ceiba",
+      "id": 298,
+      "altura": 10.00000011920929,
+      "pie": 0.004999995231628418,
+      "suelo": 0.0,
+      "separacion": 0.004999995231628418
+    },
+    {
+      "nombre": "363 · Madroño",
+      "id": 363,
+      "altura": 6.999999884516001,
+      "pie": 0.054000016301870346,
+      "suelo": 0.04900002479553223,
+      "separacion": 0.0049999915063381195
+    }
+  ],
+  "niveles": [
+    {
+      "nombre": "Pabellón 0723",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0726",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0727",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0728",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0729",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0730",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0731",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0733",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0734",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0735",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 6088",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 6089",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 4037",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Jaguar Center · cubierta de bóveda",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Edificio A",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Edificio E",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Paso cubierto 4043",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 2788",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 2789",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 2790",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 2791",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 2792",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Marquesina solar 2230",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Marquesina solar 2231",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Marquesina solar 2232",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Marquesina solar 2233",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Marquesina solar 2234",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 2235",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Edificio Copérnico · galerías, torre y fotovoltaica",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0156",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Pabellón 0162",
+      "id": null,
+      "niveles": null
+    },
+    {
+      "nombre": "Edificio I · pabellón longitudinal de un nivel",
+      "id": "527270732",
+      "niveles": 1
+    },
+    {
+      "nombre": "Pabellón deportivo 2793 · un nivel",
+      "id": "1333922793",
+      "niveles": 1
+    },
+    {
+      "nombre": "Pabellón 0724",
+      "id": "527270724",
+      "niveles": 2
+    },
+    {
+      "nombre": "Edificio M · tres niveles y galerías",
+      "id": "730964041",
+      "niveles": 3
+    }
+  ],
+  "prototipos_ocultos": 9,
+  "decorativos": 0
+}

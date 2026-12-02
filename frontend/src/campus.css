@@ -1,0 +1,99 @@
+:root{--tinta:#143c31;--linea:#dae2d8;--papel:#f7f8f2;--acento:#317653}
+:where(button,a,input,select,textarea,canvas):focus-visible{outline:3px solid #338661;outline-offset:3px}
+.ceja{font-size:10px;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:#517462}
+.dialogo-bio{margin:auto;width:min(430px,calc(100% - 24px));max-height:calc(100dvh - 36px);overflow:auto;border:1px solid #d8e1d6;border-radius:20px;padding:23px;background:#fafbf6;color:var(--tinta);box-shadow:0 25px 80px #0c2b2854}
+.dialogo-bio::backdrop{background:#102f25a3;backdrop-filter:blur(3px)}
+.dialogo-cab,.atlas-cab,.atlas-marca,.atlas-volver,.cuenta-bio,.atlas-lugar,.atlas-herramientas,.boton-primario,.adoptar-bio,.ver-ficha-atlas{display:flex;align-items:center;gap:8px}
+.dialogo-cab,.atlas-cab{justify-content:space-between}.dialogo-cab h2,.recibo-bio h3,.objetos-bio h2{font-family:var(--font-display);font-size:21px;font-weight:700}
+.boton-icono,.atlas-herramientas button{display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:50%}
+.boton-icono:hover,.atlas-herramientas button:hover{background:#e3eadf}
+.formulario-bio{display:grid;gap:12px;margin-top:15px}.formulario-bio>p,.recibo-bio p,.nota-atlas,.objetos-bio>div>p{font-size:13px;line-height:1.55;color:#55665d}
+.formulario-bio>p svg{display:inline-block;margin-right:4px}.formulario-bio label{display:block;font-size:12px;font-weight:650}
+.formulario-bio small{font-size:11px;font-weight:450;color:#626f65}.formulario-bio label small{float:right}
+.formulario-bio input,.formulario-bio textarea,.formulario-bio select,.atlas-guia select{display:block;width:100%;margin-top:4px;border:1px solid #becdc0;border-radius:9px;background:white;padding:10px 12px;min-height:44px;font:inherit;color:var(--tinta)}
+.formulario-bio .casilla-bio{display:flex;align-items:center;gap:7px}.casilla-bio input{width:18px;height:18px;min-height:18px}
+.boton-primario,.adoptar-bio{min-height:44px;background:#234c3d;color:white;justify-content:center;font-weight:650;border-radius:11px;padding:0 14px}.boton-primario:hover,.adoptar-bio:hover{background:#32654c}
+.boton-primario:disabled,button:disabled{opacity:.65;cursor:default}.adoptar-bio,.cuenta-bio{font-size:12px}.cuenta-bio{min-height:44px;padding:0 9px}.acciones-publicas>button{min-height:44px}
+.error-bio{padding:9px;border-radius:8px;color:#8a352a!important;background:#fce8df}.recibo-bio{display:grid;gap:13px;margin-top:18px}
+.ficha-publica{z-index:55}.objetos-bio{display:grid;grid-template-columns:minmax(250px,380px) 1fr;gap:18px}.objetos-bio>div,.objetos-bio>form{background:white;border-radius:16px;padding:18px;margin:0}
+.campos-dobles{display:grid;grid-template-columns:1fr 1fr;gap:8px}.objetos-bio article{font-size:13px;border-bottom:1px solid var(--linea);padding:8px 0}.objetos-bio article button{padding:0 8px;min-height:44px;text-decoration:underline}
+.atlas-bio,.atlas-espera{position:absolute;inset:0;z-index:35;background:var(--papel);color:var(--tinta)}.atlas-bio{display:flex;flex-direction:column}.atlas-espera{display:grid;place-items:center}
+.atlas-nota-visual{flex:none;border-top:1px solid var(--linea);background:var(--papel);color:#4b6053;padding:5px 14px max(5px,env(safe-area-inset-bottom));text-align:center}
+.atlas-nota-visual small{display:block;font-size:.75rem;line-height:1.4;text-wrap:pretty}
+.atlas-cab{height:68px;flex:none;padding:0 24px;border-bottom:1px solid var(--linea);background:#fcfdf8}.atlas-marca{gap:11px}.atlas-marca>span{display:grid;place-items:center;width:37px;height:37px;border-radius:12px;background:#214b39;color:#d0e9a6}
+.atlas-marca b{font:650 16px var(--font-display)}.atlas-marca .ceja{font-size:9px}.atlas-volver{min-height:44px;border:1px solid #c8d4c8;border-radius:10px;padding:0 13px;font-size:12px;font-weight:650;background:white}
+.atlas-cuerpo{display:grid;grid-template-columns:254px minmax(0,1fr);min-height:0;flex:1}.atlas-guia{overflow:auto;padding:25px 18px 18px;border-right:1px solid var(--linea);background:#f7f8f2;color:#1b4032}
+.atlas-guia h1{font:700 29px/1.2 var(--font-display);letter-spacing:-.045em;margin:8px 0}.atlas-lugar{color:#526b5d;font-size:12px}.atlas-texto{font-size:12px;color:#596c60;line-height:1.6;margin:15px 0 20px}
+.atlas-seccion{display:block;border-top:1px solid var(--linea);padding-top:16px;margin:15px 0 9px}.atlas-guia nav{display:grid;gap:2px}.atlas-guia nav button{width:100%;display:flex;align-items:center;gap:9px;padding:0 9px;border-radius:8px;min-height:44px;text-align:left;font-size:12px}.atlas-guia nav button[aria-pressed=true]{background:#e1ebdc;font-weight:650}.atlas-guia nav small{margin-left:auto;color:#728374;font-size:10px}.atlas-guia select{font-size:12px}
+.nota-atlas{border-left:2px solid #adc491;padding-left:9px;margin-top:18px;font-size:11px!important}.nota-atlas svg{display:inline;margin-right:4px}.ver-ficha-atlas{min-height:44px;font-size:12px;font-weight:650}.guia-movil{display:none}
+.atlas-escenario,.plano-bio{position:relative;min-width:0;min-height:0;background:radial-gradient(ellipse at 53% 45%,#e9eee2 0,#dce5d8 62%,#cbd8ca 100%);overflow:hidden}
+.atlas-escenario canvas{width:100%;height:100%;display:block;touch-action:none}.atlas-folio{pointer-events:none;position:absolute;top:20px;left:22px;display:flex;gap:8px;align-items:center;font-size:9px;font-weight:700;letter-spacing:.17em;color:#3a594b}
+.atlas-folio span{width:19px;height:2px;background:#779274}.atlas-herramientas{position:absolute;right:17px;bottom:49px;gap:0;border-radius:30px;background:#f9fcf2e8;border:1px solid #becdbc;box-shadow:0 3px 12px #23482c12}.atlas-pie{position:absolute;bottom:10px;left:20px;right:20px;display:flex;justify-content:space-between;gap:10px;font-size:10px;color:#486150;pointer-events:none}
+.atlas-estado,.aviso-atlas{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border:1px solid #cfdbcf;background:#fcfdf7f5;padding:10px 15px;border-radius:12px;font-size:13px;max-width:85%;text-align:center}.atlas-escenario:has(.plano-bio) .atlas-estado{top:auto;bottom:35px;transform:translateX(-50%);width:max-content}.aviso-atlas{top:77px;transform:translateX(-50%)}
+.plano-bio{position:absolute;inset:0;display:grid;place-items:center}.plano-bio svg{width:100%;height:100%}.punto-plano{cursor:pointer}
+@media(max-width:1050px){.cabecera-publica{left:10px;top:10px;padding:8px 12px}.acciones-publicas{right:10px;top:10px;gap:4px}.acciones-publicas>button{padding:0 9px}}
+@media(max-width:800px){.acciones-publicas{top:73px;left:10px;right:10px;flex-wrap:wrap;pointer-events:none}.acciones-publicas>button{pointer-events:auto;font-size:11px}.cabecera-publica{max-height:55px}.ficha-publica{top:12px;bottom:12px;right:12px}.pestanas-privadas{overflow:auto}.pestanas-privadas button{white-space:nowrap;min-height:44px}.cabecera-privada{flex-wrap:wrap;gap:5px;padding:9px}.objetos-bio{grid-template-columns:1fr}
+.atlas-cab{height:59px;padding:0 12px}
+.atlas-cuerpo{--alto-boton-guia:44px;display:flex;flex-direction:column;position:relative}
+.atlas-escenario{flex:1}.atlas-guia{padding:0;border:0;overflow:visible;z-index:2}
+.guia-movil{display:flex;width:100%;min-height:var(--alto-boton-guia);align-items:center;gap:9px;border-bottom:1px solid var(--linea);padding:0 16px;font-size:13px;font-weight:650}
+.guia-movil svg:last-child{margin-left:auto}.atlas-contenido{display:none}
+.atlas-guia.abierta .atlas-contenido{display:block;position:absolute;left:0;right:0;top:var(--alto-boton-guia);max-height:calc(100% - var(--alto-boton-guia));overflow:auto;padding:14px 16px;background:#f8f9f3;box-shadow:0 10px 18px #23473033}
+.atlas-folio{left:14px;top:15px}.atlas-pie{left:12px;right:12px;font-size:9px}.atlas-pie span:first-child{max-width:65%}.atlas-texto{margin:7px 0}.atlas-seccion{margin:8px 0;padding-top:8px}}
+@media(prefers-reduced-motion:reduce){.fade-in{animation:none}}
+
+/* Consulta anclada al ejemplar y edición espacial del inventario. */
+.editor-campus-completo{position:fixed;z-index:80}
+.atlas-acciones-cab{display:flex;align-items:center;gap:8px}
+.ficha-arbol-3d{position:absolute;z-index:5;width:246px;max-width:calc(100% - 24px);padding:13px;border:1px solid #d7c269;border-radius:13px;background:#fffffaf5;box-shadow:0 7px 24px #253b2f29;color:#173e31;backdrop-filter:blur(7px);font-size:11px;line-height:1.45}
+.ficha-arbol-3d[hidden]{display:none}
+.ficha-arbol-3d{max-height:calc(100% - 24px);overflow-y:auto}
+.ficha-arbol-3d{padding:10px}
+.ficha-arbol-3d header{display:flex;align-items:flex-start;justify-content:space-between;gap:6px}
+.ficha-arbol-3d h2{font:700 15px/1.2 var(--font-display);margin:3px 0}
+.ficha-arbol-3d .ceja{font-size:8px;letter-spacing:.10em;color:#7b682b}
+.nombre-cientifico-3d{font-size:11px;font-style:italic;color:#637263}
+.cerrar-ficha-3d{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:#f0f1e6;color:#4a6052}
+.ficha-resumen-3d{display:flex;gap:10px;margin:11px 0 7px}
+.ficha-resumen-3d img{width:42px;height:48px;border-radius:7px;object-fit:cover;flex:none}
+.ficha-resumen-3d dl{display:grid;grid-template-columns:1fr 1fr;gap:6px 13px;flex:1}
+.ficha-resumen-3d dl>div:last-child:nth-child(3){grid-column:1/-1}
+.ficha-resumen-3d dt{font-size:9px;color:#73806e}.ficha-resumen-3d dd{font-size:12px;font-weight:700}
+.ficha-arbol-3d summary{padding:6px 0;cursor:pointer;font-size:10px;font-weight:650;color:#47664c}
+.ficha-datos-3d{max-height:145px;overflow:auto;font-size:10px;color:#526455}
+.ficha-datos-3d p{margin-bottom:5px}.ficha-datos-3d small{font-size:9px}
+.ficha-arbol-3d footer{display:flex;gap:6px;border-top:1px solid #e0e5d5;padding-top:8px;margin-top:6px}
+.ficha-arbol-3d footer button{display:flex;align-items:center;justify-content:center;gap:5px;min-height:34px;flex:1;border:1px solid #cbd7c4;border-radius:7px;font-size:10px;font-weight:650;background:#f1f5e9}
+.ficha-arbol-3d kbd{font:10px monospace;padding:0 3px;border:1px solid #b9c9af;border-radius:3px}
+.ficha-conector-3d{position:absolute;inset:0;z-index:4;width:100%;height:100%;pointer-events:none}
+.caja-arboles-3d{margin-top:18px;border-top:1px solid var(--linea);padding-top:13px}
+.caja-titulo-3d,.caja-titulo-3d h2,.buscar-caja-3d{display:flex;align-items:center;gap:7px}
+.caja-titulo-3d{justify-content:space-between}.caja-titulo-3d h2{font-size:13px;font-weight:700}
+.caja-titulo-3d h2>span{padding:1px 5px;border-radius:5px;background:#e2ead9;font-size:10px}
+.caja-titulo-3d>button{display:grid;place-items:center;width:30px;height:30px;border:1px solid #cbd7c4;border-radius:7px;background:white}
+.buscar-caja-3d{margin:8px 0;background:white;border:1px solid #c2d0c0;padding:0 9px;border-radius:8px}
+.buscar-caja-3d input{width:100%;min-width:0;height:37px;font-size:11px;background:transparent;outline:none}
+.ayuda-caja-3d{font-size:10px;line-height:1.5;color:#677864;margin:5px 0 8px}
+.caja-arboles-3d ul{display:grid;gap:5px;max-height:310px;overflow:auto;padding-right:3px}
+.caja-arboles-3d li>button{display:flex;align-items:center;gap:7px;width:100%;padding:8px 7px;text-align:left;border:1px solid #d2ddcc;background:#fdfef8;border-radius:8px;cursor:grab}
+.caja-arboles-3d li>button:hover{border-color:#749868;background:#eef4e6}.caja-arboles-3d li>button:active{cursor:grabbing}
+.caja-arboles-3d li>button>svg:first-child{color:#557d48;flex:none}
+.caja-arboles-3d li>button>span{flex:1;min-width:0}.caja-arboles-3d b,.caja-arboles-3d em,.caja-arboles-3d small{display:block}
+.caja-arboles-3d b{font-size:10px}.caja-arboles-3d em{font-size:9px;line-height:1.4;color:#63705e}.caja-arboles-3d small{font-size:9px;color:#7b856f;margin-top:2px}
+.caja-mas-3d{font-size:11px;text-decoration:underline;min-height:34px}
+.guia-estudio-3d{font-size:10px;margin:8px 0;color:#526b4d}.guia-estudio-3d summary{cursor:pointer;padding:5px 0}.guia-estudio-3d img{width:100%;height:auto;border:1px solid #d2ddcc;border-radius:6px;margin:5px 0}.guia-estudio-3d a>span{font-weight:650;text-decoration:underline}.guia-estudio-3d small{display:block;font-size:9px;line-height:1.5;margin:5px 0}
+.herramientas-editor-3d{position:absolute;top:48px;left:20px;display:flex;gap:6px;z-index:3}
+.herramientas-editor-3d>button,.herramientas-editor-3d>label{display:flex;gap:6px;align-items:center;border:1px solid #c2d0bc;background:#fcfef7ed;border-radius:8px;padding:5px 8px;min-height:36px;font-size:11px}
+.herramientas-editor-3d select{background:white;border:1px solid #d0dbc8;border-radius:4px;padding:2px}
+.confirmar-ubicacion-3d{position:absolute;z-index:6;left:50%;bottom:48px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 36px);display:flex;align-items:center;gap:10px;border:1px solid #a9be98;background:#fcfff6f5;box-shadow:0 7px 22px #223c2633;border-radius:12px;padding:11px 13px}
+.confirmar-ubicacion-3d>div{display:grid;gap:2px}.confirmar-ubicacion-3d b{font-size:12px}.confirmar-ubicacion-3d span{font:11px monospace;color:#586c4e}.confirmar-ubicacion-3d small{font-size:9px;color:#74816a}
+.confirmar-ubicacion-3d>button{display:flex;align-items:center;gap:5px;min-height:37px;white-space:nowrap;font-size:11px;padding:6px 10px;border-radius:8px;border:1px solid #c4d1b8}
+.confirmar-ubicacion-3d .guardar-ubicacion-3d{background:#28563e;color:white;border-color:#28563e;font-weight:650}
+.ubicacion-invalida{border-color:#cc9b67}.ubicacion-invalida span{color:#9b5528}
+.aviso-cerrable-3d{z-index:10;display:flex;align-items:center;gap:10px;width:max-content;max-width:min(640px,90%);font-size:12px;top:76px}
+.aviso-cerrable-3d button{display:grid;place-items:center;min-width:30px;min-height:30px}
+.entrada-editor-3d{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:18px;border:1px solid #d6dfd0;border-radius:14px;background:white;margin-bottom:15px}
+.entrada-editor-3d>div{flex:1;min-width:220px}.entrada-editor-3d h2{font-size:18px;font-weight:700}.entrada-editor-3d p{font-size:12px;color:#687660;margin-top:3px}
+@media(max-width:800px){.atlas-acciones-cab{gap:4px}.atlas-acciones-cab .atlas-volver{padding:0 7px;font-size:10px}.atlas-marca b{font-size:13px}.atlas-marca>span{width:30px;height:30px}.atlas-marca .ceja{font-size:8px}.caja-arboles-3d ul{max-height:36vh}.confirmar-ubicacion-3d{flex-wrap:wrap;gap:6px;bottom:48px;width:calc(100% - 24px);max-width:none}.confirmar-ubicacion-3d>div{width:100%}.confirmar-ubicacion-3d>button{flex:1;justify-content:center}.confirmar-ubicacion-3d small{font-size:8px}.herramientas-editor-3d{left:12px;top:38px}}
+
+.procedencia-video-3d{margin:6px 0;padding:6px 7px;border-left:2px solid #b28d34;background:#f5efd9;color:#655323;font-size:9px;line-height:1.35}.procedencia-video-3d b,.procedencia-video-3d span{display:block}

@@ -1,0 +1,11 @@
+{
+  "reanudacion": "El primer cierre se detuvo al verificar formatos de captura, después de completar las comprobaciones previas.",
+  "api_comparada_con_baseline": true,
+  "registros_completos_sin_diferencias": 532,
+  "salud_api_y_base": "ok",
+  "categorias": 33,
+  "auditoria_nativa_comprobada": true,
+  "cache_comprobada": true,
+  "build_correcto": true,
+  "no_se_repiten_estas_fases_en_la_reanudacion": true
+}

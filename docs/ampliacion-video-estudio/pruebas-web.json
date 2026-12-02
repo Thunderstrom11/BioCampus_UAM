@@ -1,0 +1,244 @@
+{
+  "total": 34,
+  "todasCorrectas": true,
+  "pruebas": [
+    {
+      "id": 488,
+      "numero": 488,
+      "observacion": "E-03",
+      "texto": "ÁRBOL #488 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 00:04.892\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n10 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 251,
+      "numero": 251,
+      "observacion": "E-04",
+      "texto": "ÁRBOL #251 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 00:06.024\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n8 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 160,
+      "numero": 160,
+      "observacion": "E-05",
+      "texto": "ÁRBOL #160 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 00:28.329\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 456,
+      "numero": 456,
+      "observacion": "E-06",
+      "texto": "ÁRBOL #456 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 01:19.572\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n9 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 96,
+      "numero": 96,
+      "observacion": "M-05",
+      "texto": "ÁRBOL #96 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 02:20.524\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n6 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 97,
+      "numero": 97,
+      "observacion": "M-06",
+      "texto": "ÁRBOL #97 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 02:22.022\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n6 m\nDAP\n36 cm\nCO₂ / año\n37 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 98,
+      "numero": 98,
+      "observacion": "M-07",
+      "texto": "ÁRBOL #98 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 02:26.489\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n6 m\nDAP\n37 cm\nCO₂ / año\n38.6 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 457,
+      "numero": 457,
+      "observacion": "J-05",
+      "texto": "ÁRBOL #457 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 05:51.112\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n9 m\nDAP\n13 cm\nCO₂ / año\n10.8 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 161,
+      "numero": 161,
+      "observacion": "J-06",
+      "texto": "ÁRBOL #161 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 05:54.008\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 99,
+      "numero": 99,
+      "observacion": "J-07",
+      "texto": "ÁRBOL #99 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 05:55.905\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n6 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 100,
+      "numero": 100,
+      "observacion": "J-08",
+      "texto": "ÁRBOL #100 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 06:09.971\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n6 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 366,
+      "numero": 366,
+      "observacion": "J-09",
+      "texto": "ÁRBOL #366 · INVENTARIO\n\nLaurel de la India\n\nFicus benjamina\n\nPosición estimada · video 06:29.130\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n3 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 320,
+      "numero": 320,
+      "observacion": "J-10",
+      "texto": "ÁRBOL #320 · INVENTARIO\n\nLaurel de la India\n\nFicus benjamina\n\nPosición estimada · video 06:29.130\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n8 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 321,
+      "numero": 321,
+      "observacion": "J-11",
+      "texto": "ÁRBOL #321 · INVENTARIO\n\nLaurel de la India\n\nFicus benjamina\n\nPosición estimada · video 06:29.130\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n8 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 252,
+      "numero": 252,
+      "observacion": "N-04",
+      "texto": "ÁRBOL #252 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 07:31.441\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n8 m\nDAP\n25 cm\nCO₂ / año\n24 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 318,
+      "numero": 318,
+      "observacion": "N-05",
+      "texto": "Árbol #318 · inventarioNeemAzadirachta indicaPosición estimada · video 07:41.136Registro asociado provisionalmente. Especie sin confirmar en video.Altura8 mDAP— cmMás datos del registroCargando los datos complementarios…",
+      "correcto": true
+    },
+    {
+      "id": 458,
+      "numero": 458,
+      "observacion": "N-06",
+      "texto": "ÁRBOL #458 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 07:41.136\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n9 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 459,
+      "numero": 459,
+      "observacion": "N-07",
+      "texto": "ÁRBOL #459 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 07:42.836\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n9 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 319,
+      "numero": 319,
+      "observacion": "N-08",
+      "texto": "ÁRBOL #319 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 07:57.079\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n8 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 350,
+      "numero": 350,
+      "observacion": "N-09",
+      "texto": "ÁRBOL #350 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 07:57.079\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n8 m\nDAP\n40 cm\nCO₂ / año\n48.2 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 460,
+      "numero": 460,
+      "observacion": "N-10",
+      "texto": "ÁRBOL #460 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 08:08.507\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n9 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 351,
+      "numero": 351,
+      "observacion": "N-11",
+      "texto": "ÁRBOL #351 · INVENTARIO\n\nNeem\n\nAzadirachta indica\n\nPosición estimada · video 07:28.576\nRegistro asociado provisionalmente. Especie sin confirmar en video.\n\nAltura\n8 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 533,
+      "numero": 533,
+      "observacion": "PA-01",
+      "texto": "ÁRBOL #533 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:55.973\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nCO₂ / año\n0 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 534,
+      "numero": 534,
+      "observacion": "PA-02",
+      "texto": "ÁRBOL #534 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:55.973\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 535,
+      "numero": 535,
+      "observacion": "PA-03",
+      "texto": "ÁRBOL #535 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:51.856\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 536,
+      "numero": 536,
+      "observacion": "PA-04",
+      "texto": "ÁRBOL #536 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:55.973\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 537,
+      "numero": 537,
+      "observacion": "PA-05",
+      "texto": "ÁRBOL #537 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:55.973\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 538,
+      "numero": 538,
+      "observacion": "PA-06",
+      "texto": "ÁRBOL #538 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:55.973\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 539,
+      "numero": 539,
+      "observacion": "PA-07",
+      "texto": "ÁRBOL #539 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:55.973\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 540,
+      "numero": 540,
+      "observacion": "PA-08",
+      "texto": "ÁRBOL #540 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 00:55.973\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 541,
+      "numero": 541,
+      "observacion": "PA-09",
+      "texto": "ÁRBOL #541 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 02:20.524\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nCO₂ / año\n0 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 542,
+      "numero": 542,
+      "observacion": "PA-10",
+      "texto": "ÁRBOL #542 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 02:22.022\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nCO₂ / año\n0 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 543,
+      "numero": 543,
+      "observacion": "PA-11",
+      "texto": "ÁRBOL #543 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 07:45.434\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nCO₂ / año\n0 kg\nMás datos del registro",
+      "correcto": true
+    },
+    {
+      "id": 544,
+      "numero": 544,
+      "observacion": "PA-12",
+      "texto": "ÁRBOL #544 · INVENTARIO\n\nPalmera por identificar\n\nEspecie por identificar\n\nPosición estimada · video 07:50.413\nAlta visual fuera del censo 2024. Especie y altura por confirmar.\n\nAltura estimada\n7 m\nDAP\n— cm\nMás datos del registro",
+      "correcto": true
+    }
+  ]
+}

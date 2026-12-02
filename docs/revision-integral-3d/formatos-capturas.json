@@ -1,0 +1,310 @@
+[
+  {
+    "archivo": "01-antes-pabellon-apoyo.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "02-antes-arbol-apoyo.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "03-aparcamiento-solar.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "04-acceso-frente.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "05-acceso-reverso.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "06-pabellones-este.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "07-pabellones-centro-norte.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "08-M-y-patio.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "09-senderos-y-terreno-sur.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "10-beisbol-y-cerramiento.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "11-futbol-y-mobiliario.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "12-despues-arbol-apoyo.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "13-despues-acceso-frente.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "14-despues-acceso-reverso.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "15-web-campus-general.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "16-web-arboretum.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "17-web-copernico.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "18-web-edificio-M.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "19-web-deportes.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "20-web-acceso.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "21-web-click-arbol-1.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "22-web-arbol-2.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "23-web-arbol-21.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "24-web-arbol-298.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "25-web-arbol-363.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "26-web-movil-390.png",
+    "ancho": 390,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "27-web-editor-gizmo.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "28-web-colocacion-preview.png",
+    "ancho": 1280,
+    "alto": 780,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "29-web-final.png",
+    "ancho": 499,
+    "alto": 461,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "30-porte-Frondosa.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "31-porte-Aparasolada.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "32-porte-Pino.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "33-porte-Frutal.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "34-porte-Columnar.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "35-porte-FlorRosada.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "36-porte-FlorDorada.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "37-porte-Pionera.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "38-porte-Palmera.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "39-porte-Pino-corregido.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "40-complejo-noroeste.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "41-copernico-reverso.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "42-pabellones-perimetro-noroeste.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "43-campus-final-blender.png",
+    "ancho": 1500,
+    "alto": 950,
+    "formato_capturado": "PNG",
+    "formato_entrega": "PNG"
+  },
+  {
+    "archivo": "44-web-pino-corregido.png",
+    "ancho": 484,
+    "alto": 447,
+    "formato_capturado": "JPEG",
+    "formato_entrega": "PNG"
+  }
+]

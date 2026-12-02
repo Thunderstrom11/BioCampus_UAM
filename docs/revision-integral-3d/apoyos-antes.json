@@ -1,0 +1,66 @@
+[
+  {
+    "numero": 1,
+    "pie": 0.18,
+    "suelo": 0.0,
+    "hueco_m": 0.18,
+    "capas": [
+      [
+        "Terreno · estratos y perímetro",
+        1.1920928955078125e-07
+      ]
+    ]
+  },
+  {
+    "numero": 2,
+    "pie": 0.18,
+    "suelo": 0.0,
+    "hueco_m": 0.18,
+    "capas": [
+      [
+        "Terreno · estratos y perímetro",
+        0.0
+      ]
+    ]
+  },
+  {
+    "numero": 21,
+    "pie": 0.18,
+    "suelo": 0.0,
+    "hueco_m": 0.18,
+    "capas": [
+      [
+        "Terreno · estratos y perímetro",
+        1.1920928955078125e-07
+      ]
+    ]
+  },
+  {
+    "numero": 298,
+    "pie": 0.18,
+    "suelo": 0.0,
+    "hueco_m": 0.18,
+    "capas": [
+      [
+        "Terreno · estratos y perímetro",
+        0.0
+      ]
+    ]
+  },
+  {
+    "numero": 363,
+    "pie": 0.18,
+    "suelo": 0.049,
+    "hueco_m": 0.131,
+    "capas": [
+      [
+        "Terreno · estratos y perímetro",
+        1.1920928955078125e-07
+      ],
+      [
+        "Calles, franjas peatonales y estacionamientos",
+        0.04900014400482178
+      ]
+    ]
+  }
+]

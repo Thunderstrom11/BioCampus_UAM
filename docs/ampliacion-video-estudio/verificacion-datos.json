@@ -1,0 +1,26 @@
+{
+  "censo_original_preservado": 532,
+  "registros_originales_nuevamente_ubicados": 22,
+  "altas_visuales_palmeras_por_clasificar": 12,
+  "inventario_total": 544,
+  "ubicados": 55,
+  "pendientes_censo": 489,
+  "observaciones_video_totales": 50,
+  "ids_nuevos": [
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    544
+  ],
+  "fichas_originales_sin_cambios_no_espaciales": true,
+  "operaciones_confirmadas": 34,
+  "especies_confirmadas_por_video": 0
+}

@@ -1,0 +1,22 @@
+{
+  "accion": "Pino",
+  "registro": 1,
+  "alturaDato": 4,
+  "alturaMalla": 4,
+  "pieMalla": 0.0046,
+  "raiz": {
+    "x": 35.69163352865658,
+    "y": 0.004642868496721349,
+    "z": 12.480877294082086
+  },
+  "mallas": [
+    {
+      "nombre": "Inventario #1 · Pino",
+      "id": 62,
+      "vertices": 155
+    }
+  ],
+  "camaraConectada": true,
+  "cursor": "normal",
+  "cambio": null
+}

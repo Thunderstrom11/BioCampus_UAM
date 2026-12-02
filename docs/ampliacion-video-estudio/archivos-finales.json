@@ -1,0 +1,33 @@
+{
+  "inventario": {
+    "originales": 532,
+    "altas_visuales": 12,
+    "total": 544,
+    "ubicados": 55,
+    "pendientes_originales": 489,
+    "observaciones_video": 50
+  },
+  "blender": {
+    "archivo": "modelado/BioCampus_UAM.blend",
+    "bytes": 789478,
+    "sha256": "fff8ec8fd9052270179e8ccb2d4028efec446a212255438be662782e9f73e6a1"
+  },
+  "base": {
+    "archivo": "data/biocampus_video_estudio_2026-12-01.dump",
+    "bytes": 35407,
+    "sha256": "5d30daceaab9f95edff1ec4ac4369295e40ffbb0be8d92358bc2e32bc71bc53c",
+    "exportacion_correcta": true,
+    "indice_legible": true,
+    "restauracion_nueva_probada": false
+  },
+  "csv_original": {
+    "filas": 532,
+    "sha256": "ef377fe292fe8ede895b3fb64e6bd5879e0f17a6a80d2ecacebf1bddd1745dbe",
+    "modificado": false
+  },
+  "web": {
+    "fichas_nuevas_verificadas": 34,
+    "errores_consola": 0,
+    "build_correcto": true
+  }
+}
