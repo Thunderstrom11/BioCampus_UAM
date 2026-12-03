@@ -1,0 +1,45 @@
+{
+  "archivo": "C:\\Users\\jose salgado\\Desktop\\biocampus\\BioCampus_UAM\\frontend\\public\\modelos\\campus.glb",
+  "bytes_sin_optimizar": 2544856,
+  "lotes": [
+    {
+      "lote": "Terreno",
+      "originales": 1,
+      "vertices": 276,
+      "limpieza_copia": false
+    },
+    {
+      "lote": "Circulacion",
+      "originales": 2,
+      "vertices": 6882,
+      "limpieza_copia": false
+    },
+    {
+      "lote": "Arquitectura",
+      "originales": 27,
+      "vertices": 16136,
+      "limpieza_copia": false
+    },
+    {
+      "lote": "Marquesinas",
+      "originales": 7,
+      "vertices": 1914,
+      "limpieza_copia": true
+    },
+    {
+      "lote": "Deportes",
+      "originales": 1,
+      "vertices": 4402,
+      "limpieza_copia": false
+    },
+    {
+      "lote": "Detalles",
+      "originales": 2,
+      "vertices": 3574,
+      "limpieza_copia": true
+    }
+  ],
+  "arboles_incrustados_en_campus": 0,
+  "arboles_registrados_en_blender": 553,
+  "decorativos": 0
+}

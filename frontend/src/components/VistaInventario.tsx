@@ -4,6 +4,7 @@ import type {ArbolAdmin,ArbolDetalle,ArbolMapa,ObjetoCampus} from '../types'
 import {api,ApiError} from '../api/client'
 import {cerrarSesion,usuarioActual} from '../auth'
 import {referencias} from '../map/geografia'
+import {nombreEnPlano,referenciaPlano} from '../map/ubicacionesPlano'
 import PlanoCampus from './PlanoCampus'
 import FichaArbol3D from './FichaArbol3D'
 import type {Anclaje3D,Cambio3D,iniciarVisor} from '../map/visor'
@@ -37,7 +38,7 @@ export default function VistaInventario({arboles,ficha,cerrar,editable=false,onS
  const todosSinUbicar=inventario.filter(a=>!ubicado(a))
  const sinUbicar=todosSinUbicar.filter(a=>{
    const t=busqueda.trim().toLocaleLowerCase('es')
-   return !t||String(a.numero).includes(t)||(a.nombreComun+' '+a.nombreCientifico+' '+(a.nombrePersonalizado??'')).toLocaleLowerCase('es').includes(t)
+   return !t||String(a.numero).includes(t)||(nombreEnPlano(a)+' '+a.nombreComun+' '+a.nombreCientifico+' '+(a.nombrePersonalizado??'')).toLocaleLowerCase('es').includes(t)
  })
  function error(e:unknown){
    if(e instanceof ApiError&&e.status===401){cerrarSesion();if(onSesionExpirada)onSesionExpirada();else window.location.assign('/login');return}
@@ -144,7 +145,7 @@ export default function VistaInventario({arboles,ficha,cerrar,editable=false,onS
         {paradas.map(({id:k,nombre,icono:Icono},i)=><button key={k} disabled={estado!=='listo'} aria-pressed={parada===k} onClick={()=>visitar(k)}><Icono size={16}/><span>{nombre}</span><small>0{i+1}</small></button>)}</nav>
       <label className="ceja atlas-seccion" htmlFor="explorar-arbol">Inventario · {lista.length} ubicados{editar&&cargado?' de '+inventario.length:''}</label>
       <select id="explorar-arbol" value={id??''} disabled={estado!=='listo'||guardando||!!cambio} onChange={e=>{const a=lista.find(t=>t.id===Number(e.target.value));if(a){visor.current?.enfocar(a);abrir(false)}else visor.current?.seleccionar(null)}}>
-        <option value="">Elegir un árbol ubicado…</option>{[...lista].sort((a,b)=>a.nombreComun.localeCompare(b.nombreComun,'es')||a.numero-b.numero).map(a=><option key={a.id} value={a.id}>{a.nombreComun} · #{a.numero}</option>)}</select>
+        <option value="">Elegir un árbol ubicado…</option>{[...lista].sort((a,b)=>nombreEnPlano(a).localeCompare(nombreEnPlano(b),'es')||a.numero-b.numero).map(a=><option key={a.id} value={a.id}>{nombreEnPlano(a)} · #{a.numero}</option>)}</select>
       {editar&&<section className="caja-arboles-3d" aria-label="Caja de árboles registrados sin ubicación">
         <div className="caja-titulo-3d"><h2><Trees size={17}/> Por colocar <span>{todosSinUbicar.length}</span></h2><button aria-label="Recargar inventario" title="Recargar inventario" disabled={guardando||!!cambio} onClick={()=>{visor.current?.seleccionar(null);void cargarInventario()}}><RotateCcw size={14}/></button></div>
         <label className="buscar-caja-3d"><Search size={15}/><input aria-label="Buscar árbol por número o especie" value={busqueda} onChange={e=>buscar(e.target.value)} placeholder="Número o especie"/></label>
@@ -160,11 +161,11 @@ export default function VistaInventario({arboles,ficha,cerrar,editable=false,onS
         {sinUbicar.length>limite&&<button className="caja-mas-3d" onClick={()=>ampliar(limite+60)}>Mostrar más ({sinUbicar.length-limite})</button>}
         {cargado&&!sinUbicar.length&&<p className="ayuda-caja-3d">{busqueda?'No hay registros con ese filtro.':'Todos los registros tienen ubicación.'}</p>}
       </section>}
-      <p className="nota-atlas"><Trees size={15}/> Solo se muestran árboles del inventario. No hay árboles decorativos añadidos.</p>
+      <p className="nota-atlas"><Trees size={15}/> Cada árbol tiene un registro seleccionable. Las hileras propuestas se indican en su ficha; quedan fuera del censo de 2024.</p>
     </div></aside>
     <div className="atlas-escenario" onDragOver={e=>{if(editar&&e.dataTransfer.types.includes('application/x-biocampus-arbol')){e.preventDefault();e.dataTransfer.dropEffect='copy'}}}
       onDrop={e=>{e.preventDefault();if(!editar)return;const a=inventario.find(a=>a.id===Number(e.dataTransfer.getData('application/x-biocampus-arbol'))&&!ubicado(a));if(a)colocar(a,e.clientX,e.clientY)}}>
-      <div className="atlas-folio"><span/>{editar?'EDICIÓN DE UBICACIONES':'INVENTARIO INTERACTIVO'} · {lista.length} ÁRBOLES</div>
+      <div className="atlas-folio"><span/>{editar?'EDICIÓN DE UBICACIONES':'INVENTARIO INTERACTIVO'} · {lista.length} REGISTROS · {lista.filter(a=>referenciaPlano(a.id)?.esPropuesta).length} PROPUESTAS</div>
       {estado==='plano'?<><PlanoCampus arboles={lista} ficha={ficha}/><p className="atlas-estado" role="status">El modo 3D no está disponible. La edición requiere WebGL; el plano permite consultar las fichas.</p></>:
         <><canvas ref={lienzo} tabIndex={0} aria-label={editar?'Modelo 3D editable. Selecciona un árbol; usa G para moverlo y Escape para cancelar.':'Maqueta del campus. Selecciona un árbol; arrastra para girar; usa las flechas para desplazarte.'}/>
           {estado==='carga'&&<p className="atlas-estado" role="status">Abriendo la maqueta…</p>}

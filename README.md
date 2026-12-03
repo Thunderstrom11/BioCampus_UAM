@@ -1,8 +1,8 @@
 # BioCampus UAM · Managua
 
-Atlas universitario del arbolado de la Universidad Americana. **544 registros ubicados en la propuesta actual por zonas del usuario: 13 Monje en azul, 12 grandes en rosa, 12 palmeras en morado y 507 en naranja.** Conserva los 532 registros originales y doce observaciones visuales previas, sin altas nuevas. Separación mínima de 5,994 m entre troncos. Las posiciones y asociaciones al censo son provisionales.
+Atlas universitario del arbolado de la Universidad Americana. **553 registros representados: 532 originales, 12 observaciones previas y 9 palmeras de una hilera propuesta, pendientes de cotejo.** Incluye fichas botánicas de referencia, 13 Monjes con porte propio y altura visual de 10,7 m, Administración A con tres pisos y el chilamate mayor en la zona marcada por el usuario. Coordenadas e identidades provisionales; los 553 registros no equivalen a un censo confirmado de 553 árboles.
 
-**Revisión ACTUAL:** [distribución por el plano del 2 de diciembre](docs/DISTRIBUCION_PLANO_2026_12_02.md). Las revisiones siguientes son históricas.
+**Revisión ACTUAL:** [ajustes de Monjes, palmeras y Administración](docs/AJUSTES_MONJES_PALMERAS_2026_12_02.md). La [distribución anterior por el plano](docs/DISTRIBUCION_PLANO_2026_12_02.md) y las revisiones siguientes son históricas.
 
 **Historial:** [34 emplazamientos adicionales, cotejo con el estudio, fotogramas y límites](docs/AMPLIACION_VIDEO_ESTUDIO_2026_12_01.md). [Fase anterior de 16 colocaciones](docs/ARBOLES_DESDE_VIDEO_2026_12_01.md). [Revisión integral previa del 3D](docs/REVISION_INTEGRAL_3D_2026_12_01.md). El ala M paralela indicada por el usuario tiene tres pisos; el pabellón 0724 volvió a dos. Para editar la maqueta abre [BioCampus_UAM.blend](modelado/BioCampus_UAM.blend) en Blender 5.3. El sitio funciona sin instalar Blender. CAMBIOS.md y las capturas anteriores conservan el historial de la entrega inicial.
 
@@ -14,7 +14,7 @@ Requisitos: PostgreSQL 18 con sus herramientas de línea de comandos, JDK 21 y N
 
    ```powershell
    createdb -U postgres biocampus_uam
-   pg_restore -U postgres -d biocampus_uam --no-owner --no-privileges --exit-on-error .\data\biocampus_plano_2026-12-02.dump
+   pg_restore -U postgres -d biocampus_uam --no-owner --no-privileges --exit-on-error .\data\biocampus_ajustes_2026-12-02.dump
    ```
 
 2. Si aún no existe, copia `.env.example` a `.env` en la raíz. Completa `DB_URL`, `DB_USER` y `DB_PASSWORD` con datos de tu instalación. La URL suele ser `jdbc:postgresql://localhost:5432/biocampus_uam`. El archivo privado no se distribuye.
@@ -39,7 +39,7 @@ Requisitos: PostgreSQL 18 con sus herramientas de línea de comandos, JDK 21 y N
 
    Abre [el sitio local](http://localhost:5173). Para generar la web estática, ejecuta `npm run build`. Solo el mapa satelital, la capa de calles, el componente cartográfico 2D por CDN y los enlaces de consulta dependen de servicios externos. La maqueta, su decodificador, el plano alternativo y las fotografías del inventario se sirven con el proyecto; las fuentes tipográficas externas tienen alternativas locales.
 
-**Instalación existente:** conserva tu base y tus archivos subidos. No restaures ningún volcado sobre ella. La base local activa ya contiene las 544 ubicaciones de la propuesta por zonas. El volcado **actual** `data/biocampus_plano_2026-12-02.dump` contiene los 544 registros para instalaciones nuevas; todos los otros volcados son históricos. El CSV `data/observaciones_video_adicionales.csv` separa las doce palmeras del CSV original de 532 registros. El CSV de ubicaciones orientativas y su utilidad de transferencia son una propuesta anterior, no posiciones individuales verificadas. No se aplicaron para distribuir árboles al azar. Las nuevas áreas se colocan desde el editor 3D cuando el responsable las indique.
+**Instalación existente:** conserva tu base y tus archivos subidos. No restaures ningún volcado sobre ella. La base local activa contiene 553 posiciones, incluidas nueve propuestas sin censar. La separación mínima actual entre ejes es de 3,773 m entre las hileras estrechas. El volcado **actual** `data/biocampus_ajustes_2026-12-02.dump` contiene los 553 registros representados para instalaciones nuevas, incluidas las nueve propuestas sin censar; todos los otros volcados son históricos. El CSV `data/observaciones_video_adicionales.csv` separa las doce palmeras del CSV original de 532 registros. El CSV de ubicaciones orientativas y su utilidad de transferencia son una propuesta anterior, no posiciones individuales verificadas. No se aplicaron para distribuir árboles al azar. Las nuevas áreas se colocan desde el editor 3D cuando el responsable las indique.
 
 ## Uso y permisos
 

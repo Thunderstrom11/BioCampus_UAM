@@ -46,13 +46,16 @@ ruta_plano=MOD/'ubicaciones_plano.json'
 procedencias_plano={v['id']:v for v in json.loads(ruta_plano.read_text(encoding='utf-8'))} if ruta_plano.exists() else {}
 for a in geo['arboles']:
     tipo=procedencias_plano.get(a['id'],{}).get('porteObservado') or procedencias_video.get(a['id'],{}).get('porteObservado') or tipo_arbol(a['nombre']);ob=bpy.data.objects.new(f"{a['numero']:03} · {a['nombre']}",protos[tipo].data);ci.objects.link(ob)
-    x,y=plano(a['punto']);h=float(a['altura'] or 7)
+    referencia=procedencias_plano.get(a['id'],{})
+    x,y=plano(a['punto']);h=float(referencia.get('alturaRepresentacionM') or a['altura'] or 7)
     zs=[v.co.z for v in ob.data.vertices];s=h/max(.001,max(zs)-min(zs));ob.location=(x,y,.18-min(zs)*s)
-    ob.scale=(s,s,s);ob.rotation_euler.z=(a['numero']*2.39996)%(2*pi)
+    horizontal=float(referencia.get('escalaHorizontal',1))
+    ob.scale=(s*horizontal,s*horizontal,s);ob.rotation_euler.z=(a['numero']*2.39996)%(2*pi)
     ob['numero_inventario']=a['numero'];ob['ubicacion']='Orientativa';ob['sector']=a['zona']
     ob['id_inventario']=a['id']
     ob['latitud']=a['latitud'];ob['longitud']=a['longitud']
-    ob['altura_inventario_m']=h
+    ob['altura_inventario_m']=float(a['altura'] or 0)
+    ob['altura_representacion_m']=h
     suelo_campus.apoyar(ob)
     referencia_video=procedencias_video.get(a['id'])
     if referencia_video and ((a['latitud']-referencia_video['latitud'])*110623)**2+((a['longitud']-referencia_video['longitud'])*108855)**2<=.8**2:

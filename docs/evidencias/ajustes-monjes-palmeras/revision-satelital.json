@@ -1,0 +1,3266 @@
+[
+  {
+    "id": 400,
+    "fraccion_textura_verde": 0.955,
+    "fraccion_verde": 0.955,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 452,
+    "fraccion_textura_verde": 0.215,
+    "fraccion_verde": 0.215,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 340,
+    "fraccion_textura_verde": 0.92,
+    "fraccion_verde": 0.92,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 341,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 448,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 496,
+    "fraccion_textura_verde": 0.993,
+    "fraccion_verde": 0.993,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 13,
+    "fraccion_textura_verde": 0.986,
+    "fraccion_verde": 0.986,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 22,
+    "fraccion_textura_verde": 0.457,
+    "fraccion_verde": 0.457,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 31,
+    "fraccion_textura_verde": 0.457,
+    "fraccion_verde": 0.457,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 56,
+    "fraccion_textura_verde": 0.855,
+    "fraccion_verde": 0.855,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 21,
+    "fraccion_textura_verde": 0.74,
+    "fraccion_verde": 0.74,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 491,
+    "fraccion_textura_verde": 0.986,
+    "fraccion_verde": 0.986,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 16,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 17,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 18,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 309,
+    "fraccion_textura_verde": 0.01,
+    "fraccion_verde": 0.01,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 332,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 334,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 336,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 346,
+    "fraccion_textura_verde": 0.007,
+    "fraccion_verde": 0.007,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 347,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 443,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 445,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 475,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 501,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 533,
+    "fraccion_textura_verde": 0.163,
+    "fraccion_verde": 0.163,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 534,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 535,
+    "fraccion_textura_verde": 0.021,
+    "fraccion_verde": 0.021,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 536,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 537,
+    "fraccion_textura_verde": 0.045,
+    "fraccion_verde": 0.045,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 538,
+    "fraccion_textura_verde": 0.256,
+    "fraccion_verde": 0.256,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 539,
+    "fraccion_textura_verde": 0.304,
+    "fraccion_verde": 0.304,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 540,
+    "fraccion_textura_verde": 0.048,
+    "fraccion_verde": 0.048,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 541,
+    "fraccion_textura_verde": 0.263,
+    "fraccion_verde": 0.263,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 542,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 543,
+    "fraccion_textura_verde": 0.028,
+    "fraccion_verde": 0.028,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 544,
+    "fraccion_textura_verde": 0.567,
+    "fraccion_verde": 0.567,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 54,
+    "fraccion_textura_verde": 0.761,
+    "fraccion_verde": 0.761,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 487,
+    "fraccion_textura_verde": 0.104,
+    "fraccion_verde": 0.104,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 24,
+    "fraccion_textura_verde": 0.938,
+    "fraccion_verde": 0.938,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 29,
+    "fraccion_textura_verde": 0.599,
+    "fraccion_verde": 0.599,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 42,
+    "fraccion_textura_verde": 0.889,
+    "fraccion_verde": 0.889,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 48,
+    "fraccion_textura_verde": 0.9,
+    "fraccion_verde": 0.9,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 58,
+    "fraccion_textura_verde": 0.125,
+    "fraccion_verde": 0.125,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 60,
+    "fraccion_textura_verde": 0.014,
+    "fraccion_verde": 0.014,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 62,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 312,
+    "fraccion_textura_verde": 0.903,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 328,
+    "fraccion_textura_verde": 0.948,
+    "fraccion_verde": 0.948,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 344,
+    "fraccion_textura_verde": 0.502,
+    "fraccion_verde": 0.502,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 67,
+    "fraccion_textura_verde": 0.965,
+    "fraccion_verde": 0.965,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 504,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 444,
+    "fraccion_textura_verde": 0.972,
+    "fraccion_verde": 0.972,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 451,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.972,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 68,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 316,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 342,
+    "fraccion_textura_verde": 0.948,
+    "fraccion_verde": 0.948,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 32,
+    "fraccion_textura_verde": 0.952,
+    "fraccion_verde": 0.952,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 33,
+    "fraccion_textura_verde": 0.862,
+    "fraccion_verde": 0.862,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 43,
+    "fraccion_textura_verde": 0.055,
+    "fraccion_verde": 0.055,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 47,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 49,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 55,
+    "fraccion_textura_verde": 0.986,
+    "fraccion_verde": 0.986,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 57,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 61,
+    "fraccion_textura_verde": 0.038,
+    "fraccion_verde": 0.945,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 63,
+    "fraccion_textura_verde": 0.284,
+    "fraccion_verde": 0.284,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 83,
+    "fraccion_textura_verde": 0.315,
+    "fraccion_verde": 0.315,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 91,
+    "fraccion_textura_verde": 0.561,
+    "fraccion_verde": 0.561,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 117,
+    "fraccion_textura_verde": 0.689,
+    "fraccion_verde": 0.72,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 172,
+    "fraccion_textura_verde": 0.197,
+    "fraccion_verde": 0.197,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 173,
+    "fraccion_textura_verde": 0.159,
+    "fraccion_verde": 0.159,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 484,
+    "fraccion_textura_verde": 0.671,
+    "fraccion_verde": 0.986,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 485,
+    "fraccion_textura_verde": 0.46,
+    "fraccion_verde": 0.99,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 308,
+    "fraccion_textura_verde": 0.699,
+    "fraccion_verde": 0.716,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 313,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 314,
+    "fraccion_textura_verde": 0.505,
+    "fraccion_verde": 0.505,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 315,
+    "fraccion_textura_verde": 0.837,
+    "fraccion_verde": 0.837,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 323,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 326,
+    "fraccion_textura_verde": 0.021,
+    "fraccion_verde": 0.021,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 327,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 454,
+    "fraccion_textura_verde": 0.689,
+    "fraccion_verde": 0.689,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 473,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 474,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 476,
+    "fraccion_textura_verde": 0.536,
+    "fraccion_verde": 0.536,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 477,
+    "fraccion_textura_verde": 0.01,
+    "fraccion_verde": 0.01,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 30,
+    "fraccion_textura_verde": 0.837,
+    "fraccion_verde": 0.837,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 302,
+    "fraccion_textura_verde": 0.841,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 306,
+    "fraccion_textura_verde": 0.142,
+    "fraccion_verde": 0.142,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 497,
+    "fraccion_textura_verde": 0.578,
+    "fraccion_verde": 0.578,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 500,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 20,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 28,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 36,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 44,
+    "fraccion_textura_verde": 0.439,
+    "fraccion_verde": 0.439,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 45,
+    "fraccion_textura_verde": 0.976,
+    "fraccion_verde": 0.976,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 46,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 50,
+    "fraccion_textura_verde": 0.481,
+    "fraccion_verde": 0.481,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 59,
+    "fraccion_textura_verde": 0.547,
+    "fraccion_verde": 0.547,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 65,
+    "fraccion_textura_verde": 0.059,
+    "fraccion_verde": 0.059,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 81,
+    "fraccion_textura_verde": 0.837,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 92,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 296,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 305,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 324,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 325,
+    "fraccion_textura_verde": 0.388,
+    "fraccion_verde": 0.388,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 374,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 494,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 498,
+    "fraccion_textura_verde": 0.024,
+    "fraccion_verde": 0.024,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 499,
+    "fraccion_textura_verde": 0.028,
+    "fraccion_verde": 0.031,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 503,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 506,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 19,
+    "fraccion_textura_verde": 0.637,
+    "fraccion_verde": 0.637,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 368,
+    "fraccion_textura_verde": 0.325,
+    "fraccion_verde": 0.325,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 369,
+    "fraccion_textura_verde": 0.765,
+    "fraccion_verde": 0.765,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 441,
+    "fraccion_textura_verde": 0.626,
+    "fraccion_verde": 0.626,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 442,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 453,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 471,
+    "fraccion_textura_verde": 0.73,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 3,
+    "fraccion_textura_verde": 0.723,
+    "fraccion_verde": 0.723,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 64,
+    "fraccion_textura_verde": 0.875,
+    "fraccion_verde": 0.875,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 66,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 70,
+    "fraccion_textura_verde": 0.426,
+    "fraccion_verde": 0.426,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 77,
+    "fraccion_textura_verde": 0.526,
+    "fraccion_verde": 0.526,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 78,
+    "fraccion_textura_verde": 0.339,
+    "fraccion_verde": 0.938,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 118,
+    "fraccion_textura_verde": 0.82,
+    "fraccion_verde": 0.82,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 170,
+    "fraccion_textura_verde": 0.467,
+    "fraccion_verde": 0.467,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 171,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 201,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.014,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 202,
+    "fraccion_textura_verde": 0.533,
+    "fraccion_verde": 0.533,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 291,
+    "fraccion_textura_verde": 0.931,
+    "fraccion_verde": 0.931,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 298,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 310,
+    "fraccion_textura_verde": 0.183,
+    "fraccion_verde": 0.183,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 311,
+    "fraccion_textura_verde": 0.031,
+    "fraccion_verde": 0.031,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 322,
+    "fraccion_textura_verde": 0.633,
+    "fraccion_verde": 0.633,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 329,
+    "fraccion_textura_verde": 0.623,
+    "fraccion_verde": 0.623,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 337,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 349,
+    "fraccion_textura_verde": 0.446,
+    "fraccion_verde": 0.446,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 371,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 372,
+    "fraccion_textura_verde": 0.713,
+    "fraccion_verde": 0.713,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 373,
+    "fraccion_textura_verde": 0.239,
+    "fraccion_verde": 0.239,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 403,
+    "fraccion_textura_verde": 0.18,
+    "fraccion_verde": 0.18,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 469,
+    "fraccion_textura_verde": 0.965,
+    "fraccion_verde": 0.965,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 472,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 486,
+    "fraccion_textura_verde": 0.879,
+    "fraccion_verde": 0.879,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 488,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 6,
+    "fraccion_textura_verde": 0.031,
+    "fraccion_verde": 0.031,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 12,
+    "fraccion_textura_verde": 0.502,
+    "fraccion_verde": 0.502,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 80,
+    "fraccion_textura_verde": 0.74,
+    "fraccion_verde": 0.775,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 93,
+    "fraccion_textura_verde": 0.578,
+    "fraccion_verde": 0.578,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 292,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 293,
+    "fraccion_textura_verde": 0.699,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 294,
+    "fraccion_textura_verde": 0.083,
+    "fraccion_verde": 0.083,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 295,
+    "fraccion_textura_verde": 0.893,
+    "fraccion_verde": 0.893,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 297,
+    "fraccion_textura_verde": 0.772,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 301,
+    "fraccion_textura_verde": 0.145,
+    "fraccion_verde": 0.145,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 375,
+    "fraccion_textura_verde": 0.087,
+    "fraccion_verde": 0.097,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 440,
+    "fraccion_textura_verde": 0.204,
+    "fraccion_verde": 0.204,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 456,
+    "fraccion_textura_verde": 0.339,
+    "fraccion_verde": 0.339,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 457,
+    "fraccion_textura_verde": 0.142,
+    "fraccion_verde": 0.142,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 458,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 459,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 460,
+    "fraccion_textura_verde": 0.754,
+    "fraccion_verde": 0.754,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 461,
+    "fraccion_textura_verde": 0.495,
+    "fraccion_verde": 0.495,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 462,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 463,
+    "fraccion_textura_verde": 0.163,
+    "fraccion_verde": 0.163,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 464,
+    "fraccion_textura_verde": 0.657,
+    "fraccion_verde": 0.657,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 465,
+    "fraccion_textura_verde": 0.069,
+    "fraccion_verde": 0.069,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 466,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 467,
+    "fraccion_textura_verde": 0.824,
+    "fraccion_verde": 0.824,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 71,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 72,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 73,
+    "fraccion_textura_verde": 0.042,
+    "fraccion_verde": 0.042,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 74,
+    "fraccion_textura_verde": 0.356,
+    "fraccion_verde": 0.356,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 75,
+    "fraccion_textura_verde": 0.896,
+    "fraccion_verde": 0.896,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 82,
+    "fraccion_textura_verde": 0.516,
+    "fraccion_verde": 0.516,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 245,
+    "fraccion_textura_verde": 0.17,
+    "fraccion_verde": 0.17,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 248,
+    "fraccion_textura_verde": 0.955,
+    "fraccion_verde": 0.955,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 251,
+    "fraccion_textura_verde": 0.903,
+    "fraccion_verde": 0.903,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 252,
+    "fraccion_textura_verde": 0.962,
+    "fraccion_verde": 0.962,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 299,
+    "fraccion_textura_verde": 0.318,
+    "fraccion_verde": 0.318,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 307,
+    "fraccion_textura_verde": 0.979,
+    "fraccion_verde": 0.979,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 318,
+    "fraccion_textura_verde": 0.003,
+    "fraccion_verde": 0.003,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 319,
+    "fraccion_textura_verde": 0.792,
+    "fraccion_verde": 0.792,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 320,
+    "fraccion_textura_verde": 0.145,
+    "fraccion_verde": 0.145,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 321,
+    "fraccion_textura_verde": 0.021,
+    "fraccion_verde": 0.021,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 345,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 348,
+    "fraccion_textura_verde": 0.886,
+    "fraccion_verde": 0.886,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 350,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 351,
+    "fraccion_textura_verde": 0.062,
+    "fraccion_verde": 0.062,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 352,
+    "fraccion_textura_verde": 0.021,
+    "fraccion_verde": 0.021,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 353,
+    "fraccion_textura_verde": 0.059,
+    "fraccion_verde": 0.059,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 354,
+    "fraccion_textura_verde": 0.837,
+    "fraccion_verde": 0.837,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 355,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 356,
+    "fraccion_textura_verde": 0.775,
+    "fraccion_verde": 0.775,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 361,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 362,
+    "fraccion_textura_verde": 0.803,
+    "fraccion_verde": 0.803,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 404,
+    "fraccion_textura_verde": 0.578,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 447,
+    "fraccion_textura_verde": 0.696,
+    "fraccion_verde": 0.696,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 450,
+    "fraccion_textura_verde": 0.983,
+    "fraccion_verde": 0.983,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 470,
+    "fraccion_textura_verde": 0.841,
+    "fraccion_verde": 0.841,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 490,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 505,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 508,
+    "fraccion_textura_verde": 0.128,
+    "fraccion_verde": 0.128,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 511,
+    "fraccion_textura_verde": 0.599,
+    "fraccion_verde": 0.599,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 532,
+    "fraccion_textura_verde": 0.467,
+    "fraccion_verde": 0.467,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 5,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 14,
+    "fraccion_textura_verde": 0.298,
+    "fraccion_verde": 0.298,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 23,
+    "fraccion_textura_verde": 0.997,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 159,
+    "fraccion_textura_verde": 0.017,
+    "fraccion_verde": 0.017,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 160,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 161,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 162,
+    "fraccion_textura_verde": 0.339,
+    "fraccion_verde": 0.346,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 163,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 164,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 165,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 166,
+    "fraccion_textura_verde": 0.087,
+    "fraccion_verde": 0.087,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 167,
+    "fraccion_textura_verde": 0.651,
+    "fraccion_verde": 0.651,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 168,
+    "fraccion_textura_verde": 0.484,
+    "fraccion_verde": 0.484,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 169,
+    "fraccion_textura_verde": 0.986,
+    "fraccion_verde": 0.986,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 174,
+    "fraccion_textura_verde": 0.72,
+    "fraccion_verde": 0.72,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 175,
+    "fraccion_textura_verde": 0.616,
+    "fraccion_verde": 0.616,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 176,
+    "fraccion_textura_verde": 0.412,
+    "fraccion_verde": 0.412,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 177,
+    "fraccion_textura_verde": 0.208,
+    "fraccion_verde": 0.291,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 178,
+    "fraccion_textura_verde": 0.062,
+    "fraccion_verde": 0.062,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 179,
+    "fraccion_textura_verde": 0.83,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 180,
+    "fraccion_textura_verde": 0.623,
+    "fraccion_verde": 0.623,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 181,
+    "fraccion_textura_verde": 0.021,
+    "fraccion_verde": 0.021,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 182,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 183,
+    "fraccion_textura_verde": 0.671,
+    "fraccion_verde": 0.671,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 184,
+    "fraccion_textura_verde": 0.896,
+    "fraccion_verde": 0.896,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 185,
+    "fraccion_textura_verde": 0.1,
+    "fraccion_verde": 0.1,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 186,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 187,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 188,
+    "fraccion_textura_verde": 0.308,
+    "fraccion_verde": 0.931,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 189,
+    "fraccion_textura_verde": 0.201,
+    "fraccion_verde": 0.201,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 190,
+    "fraccion_textura_verde": 0.045,
+    "fraccion_verde": 0.045,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 191,
+    "fraccion_textura_verde": 0.834,
+    "fraccion_verde": 0.834,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 192,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 193,
+    "fraccion_textura_verde": 0.99,
+    "fraccion_verde": 0.99,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 194,
+    "fraccion_textura_verde": 0.972,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 195,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 196,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 197,
+    "fraccion_textura_verde": 0.934,
+    "fraccion_verde": 0.934,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 198,
+    "fraccion_textura_verde": 0.145,
+    "fraccion_verde": 0.145,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 199,
+    "fraccion_textura_verde": 0.578,
+    "fraccion_verde": 0.578,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 200,
+    "fraccion_textura_verde": 0.955,
+    "fraccion_verde": 0.955,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 246,
+    "fraccion_textura_verde": 0.913,
+    "fraccion_verde": 0.913,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 249,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 250,
+    "fraccion_textura_verde": 0.183,
+    "fraccion_verde": 0.183,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 253,
+    "fraccion_textura_verde": 0.699,
+    "fraccion_verde": 0.699,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 261,
+    "fraccion_textura_verde": 0.82,
+    "fraccion_verde": 0.82,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 262,
+    "fraccion_textura_verde": 0.076,
+    "fraccion_verde": 0.076,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 264,
+    "fraccion_textura_verde": 0.637,
+    "fraccion_verde": 0.637,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 265,
+    "fraccion_textura_verde": 0.689,
+    "fraccion_verde": 0.689,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 266,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 268,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 269,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 300,
+    "fraccion_textura_verde": 0.09,
+    "fraccion_verde": 0.09,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 303,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 304,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 331,
+    "fraccion_textura_verde": 0.121,
+    "fraccion_verde": 0.142,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 339,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 343,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 363,
+    "fraccion_textura_verde": 0.27,
+    "fraccion_verde": 0.27,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 370,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.74,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 446,
+    "fraccion_textura_verde": 0.824,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 468,
+    "fraccion_textura_verde": 0.038,
+    "fraccion_verde": 0.038,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 478,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 480,
+    "fraccion_textura_verde": 0.377,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 481,
+    "fraccion_textura_verde": 0.097,
+    "fraccion_verde": 0.097,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 482,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 483,
+    "fraccion_textura_verde": 0.536,
+    "fraccion_verde": 0.536,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 489,
+    "fraccion_textura_verde": 0.91,
+    "fraccion_verde": 0.91,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 492,
+    "fraccion_textura_verde": 0.076,
+    "fraccion_verde": 1.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 493,
+    "fraccion_textura_verde": 0.325,
+    "fraccion_verde": 0.325,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 495,
+    "fraccion_textura_verde": 0.062,
+    "fraccion_verde": 0.062,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 502,
+    "fraccion_textura_verde": 0.99,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 2,
+    "fraccion_textura_verde": 0.412,
+    "fraccion_verde": 0.412,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 15,
+    "fraccion_textura_verde": 0.491,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 25,
+    "fraccion_textura_verde": 0.436,
+    "fraccion_verde": 0.436,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 26,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 34,
+    "fraccion_textura_verde": 0.997,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 76,
+    "fraccion_textura_verde": 0.958,
+    "fraccion_verde": 0.958,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 84,
+    "fraccion_textura_verde": 0.208,
+    "fraccion_verde": 0.208,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 88,
+    "fraccion_textura_verde": 0.131,
+    "fraccion_verde": 0.253,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 94,
+    "fraccion_textura_verde": 0.599,
+    "fraccion_verde": 0.599,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 95,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 96,
+    "fraccion_textura_verde": 0.003,
+    "fraccion_verde": 0.003,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 97,
+    "fraccion_textura_verde": 0.152,
+    "fraccion_verde": 0.152,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 98,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 99,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 100,
+    "fraccion_textura_verde": 0.993,
+    "fraccion_verde": 0.993,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 101,
+    "fraccion_textura_verde": 0.976,
+    "fraccion_verde": 0.976,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 102,
+    "fraccion_textura_verde": 0.844,
+    "fraccion_verde": 0.844,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 103,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 104,
+    "fraccion_textura_verde": 0.218,
+    "fraccion_verde": 0.218,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 105,
+    "fraccion_textura_verde": 0.965,
+    "fraccion_verde": 0.965,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 106,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 107,
+    "fraccion_textura_verde": 0.931,
+    "fraccion_verde": 0.931,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 108,
+    "fraccion_textura_verde": 0.543,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 109,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 110,
+    "fraccion_textura_verde": 0.751,
+    "fraccion_verde": 0.751,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 111,
+    "fraccion_textura_verde": 0.01,
+    "fraccion_verde": 0.01,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 112,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 113,
+    "fraccion_textura_verde": 0.976,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 114,
+    "fraccion_textura_verde": 0.73,
+    "fraccion_verde": 0.73,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 115,
+    "fraccion_textura_verde": 0.142,
+    "fraccion_verde": 0.142,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 116,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 119,
+    "fraccion_textura_verde": 0.197,
+    "fraccion_verde": 1.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 120,
+    "fraccion_textura_verde": 0.042,
+    "fraccion_verde": 0.042,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 121,
+    "fraccion_textura_verde": 0.343,
+    "fraccion_verde": 0.343,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 122,
+    "fraccion_textura_verde": 0.99,
+    "fraccion_verde": 0.99,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 123,
+    "fraccion_textura_verde": 0.003,
+    "fraccion_verde": 0.003,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 124,
+    "fraccion_textura_verde": 0.028,
+    "fraccion_verde": 0.028,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 125,
+    "fraccion_textura_verde": 0.031,
+    "fraccion_verde": 0.031,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 126,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 127,
+    "fraccion_textura_verde": 0.218,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 128,
+    "fraccion_textura_verde": 0.055,
+    "fraccion_verde": 0.055,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 129,
+    "fraccion_textura_verde": 0.204,
+    "fraccion_verde": 0.204,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 130,
+    "fraccion_textura_verde": 0.723,
+    "fraccion_verde": 0.723,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 131,
+    "fraccion_textura_verde": 0.91,
+    "fraccion_verde": 0.91,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 132,
+    "fraccion_textura_verde": 0.01,
+    "fraccion_verde": 0.01,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 133,
+    "fraccion_textura_verde": 0.083,
+    "fraccion_verde": 0.083,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 134,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 135,
+    "fraccion_textura_verde": 0.626,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 136,
+    "fraccion_textura_verde": 0.228,
+    "fraccion_verde": 0.228,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 137,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 138,
+    "fraccion_textura_verde": 0.138,
+    "fraccion_verde": 0.142,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 139,
+    "fraccion_textura_verde": 0.561,
+    "fraccion_verde": 0.561,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 140,
+    "fraccion_textura_verde": 0.208,
+    "fraccion_verde": 0.208,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 141,
+    "fraccion_textura_verde": 0.706,
+    "fraccion_verde": 0.706,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 142,
+    "fraccion_textura_verde": 0.99,
+    "fraccion_verde": 0.99,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 143,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 144,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 145,
+    "fraccion_textura_verde": 0.716,
+    "fraccion_verde": 0.806,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 146,
+    "fraccion_textura_verde": 0.817,
+    "fraccion_verde": 0.817,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 147,
+    "fraccion_textura_verde": 0.498,
+    "fraccion_verde": 0.498,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 148,
+    "fraccion_textura_verde": 0.765,
+    "fraccion_verde": 0.765,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 149,
+    "fraccion_textura_verde": 0.751,
+    "fraccion_verde": 0.751,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 150,
+    "fraccion_textura_verde": 0.152,
+    "fraccion_verde": 0.152,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 151,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 152,
+    "fraccion_textura_verde": 0.332,
+    "fraccion_verde": 0.419,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 153,
+    "fraccion_textura_verde": 0.976,
+    "fraccion_verde": 0.976,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 154,
+    "fraccion_textura_verde": 0.01,
+    "fraccion_verde": 0.01,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 155,
+    "fraccion_textura_verde": 0.024,
+    "fraccion_verde": 0.024,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 156,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 157,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 158,
+    "fraccion_textura_verde": 0.28,
+    "fraccion_verde": 0.28,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 247,
+    "fraccion_textura_verde": 0.9,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 254,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 255,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 256,
+    "fraccion_textura_verde": 0.644,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 259,
+    "fraccion_textura_verde": 0.716,
+    "fraccion_verde": 0.716,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 263,
+    "fraccion_textura_verde": 0.021,
+    "fraccion_verde": 0.021,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 267,
+    "fraccion_textura_verde": 0.277,
+    "fraccion_verde": 0.277,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 270,
+    "fraccion_textura_verde": 0.578,
+    "fraccion_verde": 0.578,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 271,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 274,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 317,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 330,
+    "fraccion_textura_verde": 0.215,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 333,
+    "fraccion_textura_verde": 0.997,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 335,
+    "fraccion_textura_verde": 0.747,
+    "fraccion_verde": 0.747,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 357,
+    "fraccion_textura_verde": 0.301,
+    "fraccion_verde": 0.301,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 358,
+    "fraccion_textura_verde": 0.014,
+    "fraccion_verde": 0.014,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 359,
+    "fraccion_textura_verde": 0.048,
+    "fraccion_verde": 0.048,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 360,
+    "fraccion_textura_verde": 0.003,
+    "fraccion_verde": 0.003,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 364,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 365,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 367,
+    "fraccion_textura_verde": 0.941,
+    "fraccion_verde": 0.941,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 376,
+    "fraccion_textura_verde": 0.54,
+    "fraccion_verde": 0.54,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 377,
+    "fraccion_textura_verde": 0.436,
+    "fraccion_verde": 0.436,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 378,
+    "fraccion_textura_verde": 0.706,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 379,
+    "fraccion_textura_verde": 0.097,
+    "fraccion_verde": 0.097,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 380,
+    "fraccion_textura_verde": 0.806,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 381,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 382,
+    "fraccion_textura_verde": 0.862,
+    "fraccion_verde": 0.862,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 383,
+    "fraccion_textura_verde": 0.287,
+    "fraccion_verde": 0.287,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 384,
+    "fraccion_textura_verde": 0.083,
+    "fraccion_verde": 0.083,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 385,
+    "fraccion_textura_verde": 0.426,
+    "fraccion_verde": 0.426,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 386,
+    "fraccion_textura_verde": 0.443,
+    "fraccion_verde": 0.443,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 387,
+    "fraccion_textura_verde": 0.045,
+    "fraccion_verde": 0.045,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 388,
+    "fraccion_textura_verde": 0.052,
+    "fraccion_verde": 0.052,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 389,
+    "fraccion_textura_verde": 0.955,
+    "fraccion_verde": 0.983,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 390,
+    "fraccion_textura_verde": 0.426,
+    "fraccion_verde": 0.426,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 391,
+    "fraccion_textura_verde": 0.298,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 392,
+    "fraccion_textura_verde": 0.561,
+    "fraccion_verde": 0.561,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 393,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 394,
+    "fraccion_textura_verde": 0.997,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 395,
+    "fraccion_textura_verde": 0.509,
+    "fraccion_verde": 0.509,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 396,
+    "fraccion_textura_verde": 0.471,
+    "fraccion_verde": 0.471,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 397,
+    "fraccion_textura_verde": 0.035,
+    "fraccion_verde": 0.035,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 398,
+    "fraccion_textura_verde": 0.145,
+    "fraccion_verde": 0.145,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 399,
+    "fraccion_textura_verde": 0.007,
+    "fraccion_verde": 0.007,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 401,
+    "fraccion_textura_verde": 0.779,
+    "fraccion_verde": 0.779,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 402,
+    "fraccion_textura_verde": 0.837,
+    "fraccion_verde": 0.837,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 455,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 507,
+    "fraccion_textura_verde": 0.82,
+    "fraccion_verde": 0.82,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 509,
+    "fraccion_textura_verde": 0.595,
+    "fraccion_verde": 0.595,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 510,
+    "fraccion_textura_verde": 0.727,
+    "fraccion_verde": 0.754,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 7,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 10,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 37,
+    "fraccion_textura_verde": 0.934,
+    "fraccion_verde": 0.934,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 38,
+    "fraccion_textura_verde": 0.415,
+    "fraccion_verde": 0.415,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 39,
+    "fraccion_textura_verde": 0.017,
+    "fraccion_verde": 0.017,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 51,
+    "fraccion_textura_verde": 0.872,
+    "fraccion_verde": 0.872,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 52,
+    "fraccion_textura_verde": 0.543,
+    "fraccion_verde": 0.543,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 69,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 79,
+    "fraccion_textura_verde": 0.131,
+    "fraccion_verde": 0.131,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 86,
+    "fraccion_textura_verde": 0.882,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 87,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 90,
+    "fraccion_textura_verde": 0.173,
+    "fraccion_verde": 0.173,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 207,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 208,
+    "fraccion_textura_verde": 0.633,
+    "fraccion_verde": 0.983,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 209,
+    "fraccion_textura_verde": 0.578,
+    "fraccion_verde": 0.578,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 210,
+    "fraccion_textura_verde": 0.972,
+    "fraccion_verde": 0.972,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 211,
+    "fraccion_textura_verde": 0.564,
+    "fraccion_verde": 0.564,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 212,
+    "fraccion_textura_verde": 0.266,
+    "fraccion_verde": 0.266,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 213,
+    "fraccion_textura_verde": 0.419,
+    "fraccion_verde": 0.419,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 214,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 215,
+    "fraccion_textura_verde": 0.73,
+    "fraccion_verde": 0.73,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 216,
+    "fraccion_textura_verde": 0.63,
+    "fraccion_verde": 0.63,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 217,
+    "fraccion_textura_verde": 0.097,
+    "fraccion_verde": 0.097,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 218,
+    "fraccion_textura_verde": 0.308,
+    "fraccion_verde": 0.308,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 219,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 220,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 221,
+    "fraccion_textura_verde": 0.526,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 222,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 223,
+    "fraccion_textura_verde": 0.692,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 224,
+    "fraccion_textura_verde": 0.644,
+    "fraccion_verde": 0.644,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 225,
+    "fraccion_textura_verde": 0.772,
+    "fraccion_verde": 0.772,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 226,
+    "fraccion_textura_verde": 0.993,
+    "fraccion_verde": 0.993,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 227,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 228,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 229,
+    "fraccion_textura_verde": 0.339,
+    "fraccion_verde": 0.367,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 230,
+    "fraccion_textura_verde": 0.927,
+    "fraccion_verde": 0.927,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 231,
+    "fraccion_textura_verde": 0.211,
+    "fraccion_verde": 0.215,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 232,
+    "fraccion_textura_verde": 0.938,
+    "fraccion_verde": 0.938,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 233,
+    "fraccion_textura_verde": 0.26,
+    "fraccion_verde": 0.26,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 234,
+    "fraccion_textura_verde": 0.273,
+    "fraccion_verde": 0.273,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 235,
+    "fraccion_textura_verde": 0.896,
+    "fraccion_verde": 0.896,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 236,
+    "fraccion_textura_verde": 0.484,
+    "fraccion_verde": 0.484,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 237,
+    "fraccion_textura_verde": 0.886,
+    "fraccion_verde": 0.886,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 238,
+    "fraccion_textura_verde": 0.457,
+    "fraccion_verde": 0.457,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 239,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 240,
+    "fraccion_textura_verde": 0.997,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 241,
+    "fraccion_textura_verde": 0.993,
+    "fraccion_verde": 0.993,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 242,
+    "fraccion_textura_verde": 0.612,
+    "fraccion_verde": 0.612,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 243,
+    "fraccion_textura_verde": 0.827,
+    "fraccion_verde": 0.917,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 244,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 272,
+    "fraccion_textura_verde": 0.869,
+    "fraccion_verde": 0.869,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 275,
+    "fraccion_textura_verde": 0.664,
+    "fraccion_verde": 0.664,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 449,
+    "fraccion_textura_verde": 0.1,
+    "fraccion_verde": 0.1,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 1,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 8,
+    "fraccion_textura_verde": 0.983,
+    "fraccion_verde": 0.983,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 11,
+    "fraccion_textura_verde": 0.024,
+    "fraccion_verde": 0.024,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 40,
+    "fraccion_textura_verde": 0.059,
+    "fraccion_verde": 0.059,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 41,
+    "fraccion_textura_verde": 0.806,
+    "fraccion_verde": 0.806,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 53,
+    "fraccion_textura_verde": 0.585,
+    "fraccion_verde": 0.585,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 85,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 89,
+    "fraccion_textura_verde": 0.035,
+    "fraccion_verde": 0.035,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 203,
+    "fraccion_textura_verde": 0.076,
+    "fraccion_verde": 0.076,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 204,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 205,
+    "fraccion_textura_verde": 0.467,
+    "fraccion_verde": 0.467,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 206,
+    "fraccion_textura_verde": 0.976,
+    "fraccion_verde": 0.976,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 260,
+    "fraccion_textura_verde": 0.997,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 273,
+    "fraccion_textura_verde": 0.993,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 276,
+    "fraccion_textura_verde": 0.751,
+    "fraccion_verde": 0.785,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 277,
+    "fraccion_textura_verde": 0.692,
+    "fraccion_verde": 0.692,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 278,
+    "fraccion_textura_verde": 0.014,
+    "fraccion_verde": 0.014,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 279,
+    "fraccion_textura_verde": 0.913,
+    "fraccion_verde": 0.913,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 280,
+    "fraccion_textura_verde": 0.997,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 281,
+    "fraccion_textura_verde": 0.969,
+    "fraccion_verde": 0.969,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 282,
+    "fraccion_textura_verde": 0.81,
+    "fraccion_verde": 0.81,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 283,
+    "fraccion_textura_verde": 0.471,
+    "fraccion_verde": 0.474,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 284,
+    "fraccion_textura_verde": 0.163,
+    "fraccion_verde": 0.163,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 285,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 286,
+    "fraccion_textura_verde": 0.972,
+    "fraccion_verde": 0.972,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 290,
+    "fraccion_textura_verde": 0.913,
+    "fraccion_verde": 0.997,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 338,
+    "fraccion_textura_verde": 0.204,
+    "fraccion_verde": 0.204,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 434,
+    "fraccion_textura_verde": 0.038,
+    "fraccion_verde": 0.038,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 435,
+    "fraccion_textura_verde": 0.903,
+    "fraccion_verde": 0.903,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 436,
+    "fraccion_textura_verde": 0.118,
+    "fraccion_verde": 0.118,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 437,
+    "fraccion_textura_verde": 0.554,
+    "fraccion_verde": 0.554,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 438,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 439,
+    "fraccion_textura_verde": 0.761,
+    "fraccion_verde": 0.761,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 479,
+    "fraccion_textura_verde": 0.72,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 512,
+    "fraccion_textura_verde": 0.699,
+    "fraccion_verde": 0.699,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 513,
+    "fraccion_textura_verde": 0.294,
+    "fraccion_verde": 0.294,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 514,
+    "fraccion_textura_verde": 0.986,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 515,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 516,
+    "fraccion_textura_verde": 0.159,
+    "fraccion_verde": 0.159,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 517,
+    "fraccion_textura_verde": 0.024,
+    "fraccion_verde": 0.024,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 518,
+    "fraccion_textura_verde": 0.637,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 519,
+    "fraccion_textura_verde": 0.163,
+    "fraccion_verde": 0.163,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 520,
+    "fraccion_textura_verde": 0.945,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 521,
+    "fraccion_textura_verde": 0.522,
+    "fraccion_verde": 0.522,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 522,
+    "fraccion_textura_verde": 0.606,
+    "fraccion_verde": 0.606,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 523,
+    "fraccion_textura_verde": 0.533,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 524,
+    "fraccion_textura_verde": 0.118,
+    "fraccion_verde": 0.118,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 525,
+    "fraccion_textura_verde": 0.187,
+    "fraccion_verde": 0.187,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 526,
+    "fraccion_textura_verde": 0.014,
+    "fraccion_verde": 0.014,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 527,
+    "fraccion_textura_verde": 0.955,
+    "fraccion_verde": 0.955,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 528,
+    "fraccion_textura_verde": 0.976,
+    "fraccion_verde": 0.976,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 529,
+    "fraccion_textura_verde": 0.955,
+    "fraccion_verde": 0.955,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 530,
+    "fraccion_textura_verde": 0.128,
+    "fraccion_verde": 1.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 531,
+    "fraccion_textura_verde": 0.678,
+    "fraccion_verde": 0.692,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 4,
+    "fraccion_textura_verde": 0.983,
+    "fraccion_verde": 0.983,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 9,
+    "fraccion_textura_verde": 0.869,
+    "fraccion_verde": 0.869,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 27,
+    "fraccion_textura_verde": 0.055,
+    "fraccion_verde": 0.055,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 35,
+    "fraccion_textura_verde": 0.934,
+    "fraccion_verde": 0.934,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 257,
+    "fraccion_textura_verde": 0.972,
+    "fraccion_verde": 0.99,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 287,
+    "fraccion_textura_verde": 0.737,
+    "fraccion_verde": 0.737,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 288,
+    "fraccion_textura_verde": 0.007,
+    "fraccion_verde": 0.007,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 289,
+    "fraccion_textura_verde": 0.322,
+    "fraccion_verde": 0.322,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 366,
+    "fraccion_textura_verde": 0.249,
+    "fraccion_verde": 0.249,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 405,
+    "fraccion_textura_verde": 0.678,
+    "fraccion_verde": 0.678,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 406,
+    "fraccion_textura_verde": 0.737,
+    "fraccion_verde": 0.737,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 407,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 408,
+    "fraccion_textura_verde": 0.934,
+    "fraccion_verde": 0.934,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 409,
+    "fraccion_textura_verde": 0.055,
+    "fraccion_verde": 0.644,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 410,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 411,
+    "fraccion_textura_verde": 0.882,
+    "fraccion_verde": 0.882,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 412,
+    "fraccion_textura_verde": 0.429,
+    "fraccion_verde": 0.429,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 413,
+    "fraccion_textura_verde": 0.007,
+    "fraccion_verde": 0.007,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 414,
+    "fraccion_textura_verde": 0.46,
+    "fraccion_verde": 0.637,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 415,
+    "fraccion_textura_verde": 0.087,
+    "fraccion_verde": 0.087,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 416,
+    "fraccion_textura_verde": 0.253,
+    "fraccion_verde": 0.253,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 417,
+    "fraccion_textura_verde": 0.042,
+    "fraccion_verde": 0.042,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 418,
+    "fraccion_textura_verde": 1.0,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 419,
+    "fraccion_textura_verde": 0.844,
+    "fraccion_verde": 0.844,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 420,
+    "fraccion_textura_verde": 0.021,
+    "fraccion_verde": 0.021,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 421,
+    "fraccion_textura_verde": 0.035,
+    "fraccion_verde": 0.035,
+    "resultado": "Ajuste local propuesto por contraste satelital"
+  },
+  {
+    "id": 422,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 423,
+    "fraccion_textura_verde": 0.785,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 424,
+    "fraccion_textura_verde": 0.806,
+    "fraccion_verde": 0.806,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 425,
+    "fraccion_textura_verde": 0.848,
+    "fraccion_verde": 0.848,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 426,
+    "fraccion_textura_verde": 0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 427,
+    "fraccion_textura_verde": 0.976,
+    "fraccion_verde": 0.976,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 428,
+    "fraccion_textura_verde": 0.567,
+    "fraccion_verde": 0.567,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 429,
+    "fraccion_textura_verde": 0.796,
+    "fraccion_verde": 0.796,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 430,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": 0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 431,
+    "fraccion_textura_verde": 0.516,
+    "fraccion_verde": 0.516,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 432,
+    "fraccion_textura_verde": -0.0,
+    "fraccion_verde": -0.0,
+    "resultado": "Cobertura baja o no resuelta; no confirma ausencia de árbol"
+  },
+  {
+    "id": 433,
+    "fraccion_textura_verde": 0.952,
+    "fraccion_verde": 1.0,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  },
+  {
+    "id": 258,
+    "fraccion_textura_verde": 0.99,
+    "fraccion_verde": 0.99,
+    "resultado": "Copa o vegetación visible cerca del punto"
+  }
+]

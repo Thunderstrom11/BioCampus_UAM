@@ -15,7 +15,7 @@ def copa(g,x,y,z,rx,ry,rz,color,semilla,n=8):
     for i in range(n):
         k=(i+1)%n;g.cara((aros[-1][i],aros[-1][k],(x+.12*rx,y,z+rz)),tono(color,azar.uniform(.98,1.10)))
         g.cara((aros[0][k],aros[0][i],(x,y,z-rz)),tono(color,.72))
-TIPOS=['Frondosa','Aparasolada','Frutal','Columnar','Pino','FlorRosada','FlorDorada','Pionera','Palmera']
+TIPOS=['Frondosa','Aparasolada','Frutal','Columnar','Pino','FlorRosada','FlorDorada','Pionera','Palmera','Monje','PalmeraEsbelta']
 def tipo_arbol(nombre):
     if nombre=='Pino':return 'Pino'
     if nombre in ('Genízaro','Guanacaste negro','Guanacaste blanco','Ceiba','Ceibón'):return 'Aparasolada'
@@ -27,6 +27,39 @@ def tipo_arbol(nombre):
     return 'Frondosa'
 def arbol(g,tipo,x,y,h,semilla,contexto=False):
     rng=random.Random(semilla);fase=rng.uniform(0,6.28);tronco='#887158'
+    if tipo=='Monje':
+        # Silueta ornamental estrecha, ramillas péndulas y follaje persistente.
+        # Referencia morfológica: NParks, Monoon longifolium; no identifica el registro.
+        cilindro(g,(x,y,0),(x,y,h*.97),h*.014,h*.0025,'#817a64',9)
+        for j in range(10):
+            z=h*(.23+j*.072)
+            radio=h*(.055+.048*math.sin(math.pi*j/11))*(1-.29*j/10)
+            for k in range(6):
+                a=fase+k*2*pi/6+j*.47;r=radio*rng.uniform(.82,1.08)
+                p=(x+cos(a)*r*.85,y+sin(a)*r*.85,z-h*.035)
+                cilindro(g,(x,y,z+h*.024),p,h*.0036,h*.0014,'#716a50',5)
+                copa(g,p[0],p[1],p[2]-h*.028,h*.033,h*.033,h*.10,
+                     tono('#426f3c',rng.uniform(.88,1.12)),semilla+j*31+k*7,5)
+        copa(g,x,y,h*.925,h*.038,h*.038,h*.075,'#508044',semilla+991,6)
+        return
+    if tipo=='PalmeraEsbelta':
+        cilindro(g,(x,y,0),(x,y,h*.86),h*.014,h*.009,'#a59475',10)
+        for j in range(17):
+            z=h*(.05+j*.044)
+            cilindro(g,(x,y,z),(x,y,z+h*.006),h*.0144,h*.014,'#8c806a',10)
+        cilindro(g,(x,y,h*.80),(x,y,h*.90),h*.017,h*.012,'#6c9a55',9)
+        for j in range(11):
+            a=fase+2*pi*j/11;u,v=cos(a),sin(a);l=h*rng.uniform(.23,.28)
+            def punto_fronda(t):return(x+u*l*t,y+v*l*t,h*(.89+.12*sin(pi*t)-.13*t))
+            for k in range(7):
+                t=k/7;s=(k+1)/7;pa,pb=punto_fronda(t),punto_fronda(s)
+                cilindro(g,pa,pb,h*.0025,h*.0017,'#779559',5)
+                if k:
+                    ancho=h*.065*sin(pi*t)**.65
+                    for signo in [-1,1]:
+                        q=(pa[0]-v*ancho*signo+u*l*.12,pa[1]+u*ancho*signo+v*l*.12,pa[2]-h*.035)
+                        g.cara((pa,q,pb),'#4e803e' if signo>0 else '#396b38')
+        return
     if tipo=='Palmera':
         cilindro(g,(x,y,0),(x+.035*h,y,h*.87),h*.031,h*.02,'#9b8661',7)
         for j in range(10):

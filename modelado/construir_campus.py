@@ -9,7 +9,7 @@ for modulo in ('geometria.py','arbolado.py','apoyos.py','hitos.py','galerias.py'
     exec(compile((MOD/modulo).read_text(encoding='utf-8'),str(MOD/modulo),'exec'),globals())
 geo=json.loads((MOD/'base_cartografica.json').read_text(encoding='utf-8'))
 geo['arboles']=[{'id':a['id'],'numero':a['numero'],'nombre':a['nombreComun'],
-    'altura':a.get('alturaM') or 7,'latitud':a['latitud'],'longitud':a['longitud'],'punto':[(a['longitud']+86.26)*850/.0056,
+    'altura':a.get('alturaM'),'latitud':a['latitud'],'longitud':a['longitud'],'punto':[(a['longitud']+86.26)*850/.0056,
     (12.1111-a['latitud'])*850/.0056],'zona':'Inventario con ubicación guardada'}
     for a in cargar_inventario_real(MOD)]
 dest=RAIZ/'frontend'/'public'/'modelos';dest.mkdir(parents=True,exist_ok=True)
@@ -59,7 +59,7 @@ guardar(g,'Calles, franjas peatonales y estacionamientos',ct,'Circulacion')
 for ed in geo['edificios']:
     id=ed['id'];ps=contorno([plano(i) for i in ed['puntos']]);xs=[v[0] for v in ps];ys=[v[1] for v in ps];an=max(xs)-min(xs);fo=max(ys)-min(ys);x=(max(xs)+min(xs))/2;y=(max(ys)+min(ys))/2
     # No se levantan dos huellas cartográficas que coinciden con terreno arbolado en la imagen de contraste.
-    if id in {'1553720157','1553720158','1333922794','1554812658'}:continue
+    if id in {'1553720157','1553720158','1333922794','1554812658','1553720162'}:continue
     g=Lote();nombre=ed['nombre'] or 'Pabellón '+id[-4:]
     if id=='730964038':
         h=8.3;pabellon_deportivo(g,x,y,an,fo,h);nombre='Jaguar Center · cubierta de bóveda'
@@ -86,7 +86,7 @@ for ed in geo['edificios']:
     elif id=='1333922793':
         pabellon_deportivo_un_nivel(g,ps);nombre='Pabellón deportivo 2793 · un nivel'
     else:
-        grande=max(an,fo)>24; pisos=2 if grande or id in {'730964040','527270735','527270723'} else 1
+        grande=max(an,fo)>24; pisos=3 if id=='730964040' else 2 if grande or id in {'527270735','527270723'} else 1
         h=pisos*3.38 + (.4 if grande else 0);fachada(g,ps,h,pisos);prisma(g,ps,h,h+.31,'#b7bcac','#e1e0cf')
         for a,b in pares(ps):tira(g,a,b,.30,h+.48,'#f3efdc',.18)
         if id=='730964040':frente_principal(g,ps,h)

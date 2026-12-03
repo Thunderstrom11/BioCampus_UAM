@@ -151,3 +151,8 @@ body {
 .marker-arbol--compacto{width:18px;height:18px}
 .marker-arbol--compacto .marker-arbol__pin{width:16px;height:16px;border-width:1px;box-shadow:0 1px 3px #102c3550}
 .marker-arbol--compacto .marker-arbol__icono svg{width:9px;height:9px}
+.perfil-botanico{margin-top:10px;border-top:1px solid #50705c33;padding-top:8px;font-size:11px;line-height:1.5}
+.perfil-botanico summary{cursor:pointer;font-weight:700;color:#28533d}
+.perfil-botanico__datos{display:grid;gap:7px;margin-top:8px}
+.perfil-botanico__datos p{margin:0}
+.perfil-botanico__datos a{color:#285f43;text-decoration:underline;text-underline-offset:2px}

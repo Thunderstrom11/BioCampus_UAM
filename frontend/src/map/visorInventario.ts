@@ -28,6 +28,7 @@ import {coordenadasLocales, posicionLocal, referencias, tipoPorte} from './geogr
 import {posicionPermitida} from './limitesCampus'
 import {referenciaVideo} from './ubicacionesVideo'
 import {referenciaPlano} from './ubicacionesPlano'
+import {alturaRepresentada,escalaHorizontal} from './perfilesVegetales'
 
 export interface Anclaje3D {x:number; y:number; minX:number; maxX:number; visible:boolean; derecha:boolean; ancho:number; alto:number}
 export interface Cambio3D {id:number; latitud:number; longitud:number; valido:boolean; nuevo:boolean; cambiado:boolean}
@@ -45,9 +46,9 @@ export interface OpcionesVisor {
 type Ejemplar={dato:ArbolMapa; raiz:TransformNode; mallas:Mesh[]; version:number; firma:string}
 type Borrador={id:number; inicio:Vector3; nuevo:boolean; libre:boolean; eje:'x'|'z'|null}
 const amarillo=Color3.FromHexString('#f1cc54')
-const altura=(a:ArbolMapa)=>{const h=Number(a.alturaM);return Number.isFinite(h)&&h>0?h:7}
+const altura=alturaRepresentada
 const porteRegistro=(a:ArbolMapa)=>referenciaPlano(a.id)?.porteObservado??referenciaVideo(a.id)?.porteObservado??tipoPorte(a.nombreComun)
-const firmaGeometria=(a:ArbolMapa)=>JSON.stringify([altura(a),porteRegistro(a),a.modelo3dUrl??'',a.numero,a.nombreComun])
+const firmaGeometria=(a:ArbolMapa)=>JSON.stringify([altura(a),escalaHorizontal(a.id),porteRegistro(a),a.modelo3dUrl??'',a.numero,a.nombreComun])
 
 export function iniciarVisor(canvas:HTMLCanvasElement, iniciales:ArbolMapa[], objetos:ObjetoCampus[], opciones:OpcionesVisor) {
   MeshoptCompression.Configuration={decoder:{url:decodificador}}
@@ -161,7 +162,7 @@ export function iniciarVisor(canvas:HTMLCanvasElement, iniciales:ArbolMapa[], ob
     if(!m){raiz.dispose();return null}
     m.isVisible=true;m.setEnabled(true);m.isPickable=true;m.visibility=1;m.rotationQuaternion=null
     const limites=plantilla.getBoundingInfo().boundingBox,s=altura(a)/Math.max(.001,limites.maximum.y-limites.minimum.y)
-    m.scaling.setAll(s);m.position.set(0,-limites.minimum.y*s,0);m.rotation.y=(a.numero*2.39996)%(Math.PI*2)
+    m.scaling.set(s*escalaHorizontal(a.id),s,s*escalaHorizontal(a.id));m.position.set(0,-limites.minimum.y*s,0);m.rotation.y=(a.numero*2.39996)%(Math.PI*2)
     m.metadata={arbol:a.id,numeroInventario:a.numero};m.receiveShadows=true;sombra.addShadowCaster(m,false)
     const e:Ejemplar={dato:{...a},raiz,mallas:[m],version:++version,firma:firmaGeometria(a)}
     ejemplares.set(a.id,e)
@@ -176,7 +177,8 @@ export function iniciarVisor(canvas:HTMLCanvasElement, iniciales:ArbolMapa[], ob
         const b=grupo.getHierarchyBoundingVectors(),h=b.max.y-b.min.y
         if(h<.001){grupo.dispose();return}
         const s=altura(a)/h
-        grupo.scaling.setAll(s);grupo.position.set(-(b.min.x+b.max.x)*.5*s,-b.min.y*s,-(b.min.z+b.max.z)*.5*s)
+        const sx=s*escalaHorizontal(a.id)
+        grupo.scaling.set(sx,s,sx);grupo.position.set(-(b.min.x+b.max.x)*.5*sx,-b.min.y*s,-(b.min.z+b.max.z)*.5*sx)
         grupo.parent=raiz
         const nuevas=grupo.getChildMeshes().filter((m):m is Mesh=>m instanceof Mesh&&m.getTotalVertices()>0)
         for(const hijo of nuevas){hijo.metadata={arbol:a.id,numeroInventario:a.numero};hijo.isPickable=true;hijo.receiveShadows=true;sombra.addShadowCaster(hijo,false)}
@@ -350,7 +352,7 @@ export function iniciarVisor(canvas:HTMLCanvasElement, iniciales:ArbolMapa[], ob
     opciones.anclar({x,y,minX,maxX,visible,derecha:x<canvas.clientWidth*.58,ancho:canvas.clientWidth,alto:canvas.clientHeight})
   }
   async function cargar(){
-    const [base,bosque]=await Promise.all([ImportMeshAsync('/modelos/campus.glb',escena),ImportMeshAsync('/modelos/portes.glb',escena)])
+    const [base,bosque]=await Promise.all([ImportMeshAsync('/modelos/campus.glb?v=20261202-administracion',escena),ImportMeshAsync('/modelos/portes.glb?v=20261202-monjes',escena)])
     if(!vivo)return
     for(const m of base.meshes){
       // Compatibilidad con copias anteriores: nunca representar el dosel decorativo.

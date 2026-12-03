@@ -1,0 +1,19 @@
+{
+  "registros": 553,
+  "censo_original": 532,
+  "observaciones_previas": 12,
+  "nuevas_propuestas": 9,
+  "ubicaciones_corregidas": 52,
+  "campos_no_espaciales_originales_conservados": true,
+  "ids_nuevos": [
+    545,
+    546,
+    547,
+    548,
+    549,
+    550,
+    551,
+    552,
+    553
+  ]
+}

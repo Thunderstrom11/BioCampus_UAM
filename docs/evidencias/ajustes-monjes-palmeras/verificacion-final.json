@@ -1,0 +1,14 @@
+{
+  "registros": 553,
+  "censo_original": 532,
+  "observaciones_previas": 12,
+  "propuestas_sin_censar": 9,
+  "api_manifiestos_blender_coinciden": true,
+  "campos_no_espaciales_originales_conservados": true,
+  "build_correcto": true,
+  "glb_reabiertos_comprimidos": true,
+  "troncos_revisados": 553,
+  "sin_cruces_verticales_primeros_5m": true,
+  "separacion_minima_m": 3.773330053149343,
+  "dump": "biocampus_ajustes_2026-12-02.dump"
+}

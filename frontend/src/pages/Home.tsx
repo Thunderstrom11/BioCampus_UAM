@@ -1,4 +1,6 @@
 import {referenciaPlano,nombreEnPlano,colorEnPlano} from '../map/ubicacionesPlano'
+import {perfilVegetal} from '../map/perfilesVegetales'
+import PerfilBotanico from '../components/PerfilBotanico'
 import { CONTROLES_ES } from '../map/campus'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
@@ -233,12 +235,12 @@ export default function Home() {
               <p className="text-[10px] text-stone-500">Ubicaciones existentes pendientes de verificación de campo.</p>
             </div>
             <span className="rounded-full bg-lima-300/40 px-2 py-1 text-[10px] font-semibold text-bosque-900">
-              {estadisticas?.ubicados ?? 0} en el mapa
+              {estadisticas?.ubicados ?? 0} registros en el mapa
             </span>
           </div>
 
           <div className="mt-3 grid grid-cols-2 gap-2">
-            <Tarjeta icono={<TreePine size={16} />} etiqueta="Árboles" valor={estadisticas ? String(estadisticas.totalArboles) : '—'} />
+            <Tarjeta icono={<TreePine size={16} />} etiqueta="Registros y propuestas" valor={estadisticas ? String(estadisticas.totalArboles) : '—'} />
             <Tarjeta icono={<Sprout size={16} />} etiqueta="Especies" valor={estadisticas ? String(estadisticas.totalEspecies) : '—'} />
             <Tarjeta icono={<Wind size={16} />} etiqueta="CO₂ capturado/año" valor={estadisticas ? kgAToneladas(estadisticas.co2AnualKg) : '—'} />
             <Tarjeta icono={<BookOpen size={16} />} etiqueta="CO₂ almacenado" valor={estadisticas ? kgAToneladas(estadisticas.co2TotalKg) : '—'} />
@@ -284,7 +286,7 @@ export default function Home() {
       {detalle && !modo3d && (
         <aside aria-label="Ficha del árbol" className="ficha-publica glass fade-in ficha-scroll absolute bottom-4 right-4 top-20 w-[380px] max-w-[calc(100vw-2rem)] overflow-y-auto rounded-2xl">
           <div className="relative h-40 w-full overflow-hidden rounded-t-2xl bg-gradient-to-br from-bosque-900 via-bosque-700 to-lima-300">
-            {detalle.fotoEspecie ? (
+            {!perfilVegetal(detalle.id)&&detalle.fotoEspecie ? (
               <img src={detalle.fotoEspecie.startsWith('/uploads/')?urlArchivo(detalle.fotoEspecie):detalle.fotoEspecie} alt={detalle.nombreComun} className="h-full w-full object-cover" />
             ) : (
               <div className="grid h-full w-full place-items-center text-white/70">
@@ -300,9 +302,9 @@ export default function Home() {
               <X size={16} />
             </button>
             <span className="absolute bottom-2 left-3 rounded-full bg-black/40 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white">
-              {etiquetaEstado[detalle.estado] || detalle.estado}
+              {referenciaPlano(detalle.id)?.esPropuesta?'HILERA PROPUESTA':detalle.estado==='SIN_UBICAR'&&detalle.latitud!=null&&detalle.longitud!=null?'UBICACIÓN PROPUESTA':etiquetaEstado[detalle.estado] || detalle.estado}
             </span>
-            {detalle.fotoCredito && (
+            {!perfilVegetal(detalle.id)&&detalle.fotoCredito && (
               <span className="absolute bottom-2 right-3 rounded-full bg-black/40 px-2 py-0.5 text-[9px] text-white/90">
                 {detalle.fotoFuenteUrl ? (
                   <a href={detalle.fotoFuenteUrl} target="_blank" rel="noreferrer" className="hover:underline">
@@ -318,7 +320,10 @@ export default function Home() {
             <h3 className="font-display text-lg font-bold leading-tight text-bosque-950">
               {nombreEnPlano(detalle)} <span className="text-stone-400">#{detalle.numero}</span>
             </h3>
-            <p className="font-serif text-[13px] italic text-bosque-700">
+            {perfilVegetal(detalle.id)?<>
+              <p className="mt-2 text-[11px] text-stone-500">Ubicación propuesta; correspondencia individual con el censo pendiente de cotejo.</p>
+              <PerfilBotanico arbol={detalle}/>
+            </>:<><p className="font-serif text-[13px] italic text-bosque-700">
               {detalle.nombreComun} · {detalle.nombreCientifico}
               {referenciaPlano(detalle.id)&&<small className="block mt-2 not-italic">Ubicación propuesta por tu plano. Asociación al censo pendiente de cotejo.</small>}
             </p>
@@ -398,7 +403,7 @@ export default function Home() {
                 </div>
               </div>
             )}
-            {detalle.notas && <p className="mt-2 text-[11px] italic text-stone-500">{detalle.notas}</p>}
+            {detalle.notas && <p className="mt-2 text-[11px] italic text-stone-500">{detalle.notas}</p>}</>}
           </div>
         </aside>
       )}

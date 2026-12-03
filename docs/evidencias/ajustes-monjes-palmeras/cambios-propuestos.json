@@ -1,0 +1,886 @@
+[
+  {
+    "id": 309,
+    "antes": {
+      "x": 8.369,
+      "y": 37.742,
+      "latitud": 12.108404,
+      "longitud": -86.257301
+    },
+    "despues": {
+      "x": 8.369,
+      "y": 37.4101,
+      "latitud": 12.108401,
+      "longitud": -86.257301
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 0.332
+  },
+  {
+    "id": 347,
+    "antes": {
+      "x": 15.5535,
+      "y": 37.742,
+      "latitud": 12.108404,
+      "longitud": -86.257235
+    },
+    "despues": {
+      "x": 16.3154,
+      "y": 37.5207,
+      "latitud": 12.108402,
+      "longitud": -86.257228
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 0.793
+  },
+  {
+    "id": 336,
+    "antes": {
+      "x": 23.2822,
+      "y": 41.6138,
+      "latitud": 12.108439,
+      "longitud": -86.257164
+    },
+    "despues": {
+      "x": 24.3707,
+      "y": 37.742,
+      "latitud": 12.108404,
+      "longitud": -86.257154
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 4.022
+  },
+  {
+    "id": 501,
+    "antes": {
+      "x": 31.7729,
+      "y": 41.6138,
+      "latitud": 12.108439,
+      "longitud": -86.257086
+    },
+    "despues": {
+      "x": 32.3171,
+      "y": 37.9632,
+      "latitud": 12.108406,
+      "longitud": -86.257081
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 3.691
+  },
+  {
+    "id": 17,
+    "antes": {
+      "x": 38.9573,
+      "y": 38.4057,
+      "latitud": 12.10841,
+      "longitud": -86.25702
+    },
+    "despues": {
+      "x": 40.3724,
+      "y": 38.1845,
+      "latitud": 12.108408,
+      "longitud": -86.257007
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 1.432
+  },
+  {
+    "id": 443,
+    "antes": {
+      "x": 46.0329,
+      "y": 41.6138,
+      "latitud": 12.108439,
+      "longitud": -86.256955
+    },
+    "despues": {
+      "x": 48.3188,
+      "y": 38.2951,
+      "latitud": 12.108409,
+      "longitud": -86.256934
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 4.03
+  },
+  {
+    "id": 334,
+    "antes": {
+      "x": 57.1361,
+      "y": 42.2775,
+      "latitud": 12.108445,
+      "longitud": -86.256853
+    },
+    "despues": {
+      "x": 56.3741,
+      "y": 38.5163,
+      "latitud": 12.108411,
+      "longitud": -86.25686
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 3.838
+  },
+  {
+    "id": 346,
+    "antes": {
+      "x": 66.171,
+      "y": 42.2775,
+      "latitud": 12.108445,
+      "longitud": -86.25677
+    },
+    "despues": {
+      "x": 64.3205,
+      "y": 38.7376,
+      "latitud": 12.108413,
+      "longitud": -86.256787
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 3.994
+  },
+  {
+    "id": 18,
+    "antes": {
+      "x": 75.3149,
+      "y": 41.6138,
+      "latitud": 12.108439,
+      "longitud": -86.256686
+    },
+    "despues": {
+      "x": 72.2669,
+      "y": 38.9588,
+      "latitud": 12.108415,
+      "longitud": -86.256714
+    },
+    "motivo": "Hilera de Monje alineada al sur del sendero; contraste con la imagen satelital y solicitud del usuario.",
+    "desplazamientoM": 4.042
+  },
+  {
+    "id": 332,
+    "antes": {
+      "x": 92.8405,
+      "y": 61.0834,
+      "latitud": 12.108615,
+      "longitud": -86.256525
+    },
+    "despues": {
+      "x": 93.2759,
+      "y": 61.3047,
+      "latitud": 12.108617,
+      "longitud": -86.256521
+    },
+    "motivo": "Monje alineado en la franja verde al oeste del camino oriental.",
+    "desplazamientoM": 0.488
+  },
+  {
+    "id": 475,
+    "antes": {
+      "x": 101.3312,
+      "y": 65.7296,
+      "latitud": 12.108657,
+      "longitud": -86.256447
+    },
+    "despues": {
+      "x": 93.2759,
+      "y": 68.9377,
+      "latitud": 12.108686,
+      "longitud": -86.256521
+    },
+    "motivo": "Monje alineado en la franja verde al oeste del camino oriental.",
+    "desplazamientoM": 8.671
+  },
+  {
+    "id": 445,
+    "antes": {
+      "x": 92.1874,
+      "y": 72.1457,
+      "latitud": 12.108715,
+      "longitud": -86.256531
+    },
+    "despues": {
+      "x": 91.5342,
+      "y": 75.7963,
+      "latitud": 12.108748,
+      "longitud": -86.256537
+    },
+    "motivo": "Monje alineado en la franja verde al oeste del camino oriental.",
+    "desplazamientoM": 3.709
+  },
+  {
+    "id": 16,
+    "antes": {
+      "x": 103.2906,
+      "y": 85.1992,
+      "latitud": 12.108833,
+      "longitud": -86.256429
+    },
+    "despues": {
+      "x": 90.99,
+      "y": 84.093,
+      "latitud": 12.108823,
+      "longitud": -86.256542
+    },
+    "motivo": "Monje alineado en la franja verde al oeste del camino oriental.",
+    "desplazamientoM": 12.35
+  },
+  {
+    "id": 340,
+    "antes": {
+      "x": -160.6828,
+      "y": 126.7935,
+      "latitud": 12.109209,
+      "longitud": -86.258854
+    },
+    "despues": {
+      "x": 88.2686,
+      "y": -30.623,
+      "latitud": 12.107786,
+      "longitud": -86.256567
+    },
+    "motivo": "Ubicación aproximada indicada por el usuario (marca roja al este del conjunto central); copa cotejada en World Imagery, sin identificación individual remota.",
+    "desplazamientoM": 294.545
+  },
+  {
+    "id": 57,
+    "antes": {
+      "x": 185.1495,
+      "y": -10.379,
+      "latitud": 12.107969,
+      "longitud": -86.255677
+    },
+    "despues": {
+      "x": 179.2714,
+      "y": -11.9278,
+      "latitud": 12.107955,
+      "longitud": -86.255731
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 6.079
+  },
+  {
+    "id": 327,
+    "antes": {
+      "x": -29.9479,
+      "y": -126.7544,
+      "latitud": 12.106917,
+      "longitud": -86.257653
+    },
+    "despues": {
+      "x": -32.7782,
+      "y": -133.9449,
+      "latitud": 12.106852,
+      "longitud": -86.257679
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 7.727
+  },
+  {
+    "id": 474,
+    "antes": {
+      "x": -128.1351,
+      "y": 144.9357,
+      "latitud": 12.109373,
+      "longitud": -86.258555
+    },
+    "despues": {
+      "x": -126.72,
+      "y": 133.5415,
+      "latitud": 12.10927,
+      "longitud": -86.258542
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 11.482
+  },
+  {
+    "id": 500,
+    "antes": {
+      "x": 33.0791,
+      "y": 148.9181,
+      "latitud": 12.109409,
+      "longitud": -86.257074
+    },
+    "despues": {
+      "x": 25.2416,
+      "y": 157.5467,
+      "latitud": 12.109487,
+      "longitud": -86.257146
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 11.657
+  },
+  {
+    "id": 65,
+    "antes": {
+      "x": 88.9217,
+      "y": 109.2044,
+      "latitud": 12.10905,
+      "longitud": -86.256561
+    },
+    "despues": {
+      "x": 86.2004,
+      "y": 104.0051,
+      "latitud": 12.109003,
+      "longitud": -86.256586
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 5.868
+  },
+  {
+    "id": 296,
+    "antes": {
+      "x": -108.6501,
+      "y": 152.7899,
+      "latitud": 12.109444,
+      "longitud": -86.258376
+    },
+    "despues": {
+      "x": -112.7866,
+      "y": 147.48,
+      "latitud": 12.109396,
+      "longitud": -86.258414
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 6.731
+  },
+  {
+    "id": 201,
+    "antes": {
+      "x": -70.8774,
+      "y": 74.1369,
+      "latitud": 12.108733,
+      "longitud": -86.258029
+    },
+    "despues": {
+      "x": -68.2649,
+      "y": 83.5399,
+      "latitud": 12.108818,
+      "longitud": -86.258005
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 9.759
+  },
+  {
+    "id": 311,
+    "antes": {
+      "x": 170.2364,
+      "y": 0.0195,
+      "latitud": 12.108063,
+      "longitud": -86.255814
+    },
+    "despues": {
+      "x": 173.2844,
+      "y": -5.9541,
+      "latitud": 12.108009,
+      "longitud": -86.255786
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 6.706
+  },
+  {
+    "id": 6,
+    "antes": {
+      "x": -145.0077,
+      "y": 143.7188,
+      "latitud": 12.109362,
+      "longitud": -86.25871
+    },
+    "despues": {
+      "x": -143.266,
+      "y": 139.0726,
+      "latitud": 12.10932,
+      "longitud": -86.258694
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 4.962
+  },
+  {
+    "id": 294,
+    "antes": {
+      "x": -29.2948,
+      "y": -16.2421,
+      "latitud": 12.107916,
+      "longitud": -86.257647
+    },
+    "despues": {
+      "x": -27.7708,
+      "y": -14.0296,
+      "latitud": 12.107936,
+      "longitud": -86.257633
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 2.687
+  },
+  {
+    "id": 375,
+    "antes": {
+      "x": -65.1081,
+      "y": 89.071,
+      "latitud": 12.108868,
+      "longitud": -86.257976
+    },
+    "despues": {
+      "x": -69.2446,
+      "y": 90.5091,
+      "latitud": 12.108881,
+      "longitud": -86.258014
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 4.379
+  },
+  {
+    "id": 458,
+    "antes": {
+      "x": 69.4367,
+      "y": 158.6529,
+      "latitud": 12.109497,
+      "longitud": -86.25674
+    },
+    "despues": {
+      "x": 69.7632,
+      "y": 162.9672,
+      "latitud": 12.109536,
+      "longitud": -86.256737
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 4.327
+  },
+  {
+    "id": 459,
+    "antes": {
+      "x": -137.279,
+      "y": 156.6617,
+      "latitud": 12.109479,
+      "longitud": -86.258639
+    },
+    "despues": {
+      "x": -131.7274,
+      "y": 159.5379,
+      "latitud": 12.109505,
+      "longitud": -86.258588
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 6.252
+  },
+  {
+    "id": 465,
+    "antes": {
+      "x": 77.2742,
+      "y": -126.7544,
+      "latitud": 12.106917,
+      "longitud": -86.256668
+    },
+    "despues": {
+      "x": 80.7576,
+      "y": -130.5156,
+      "latitud": 12.106883,
+      "longitud": -86.256636
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 5.126
+  },
+  {
+    "id": 73,
+    "antes": {
+      "x": -69.0269,
+      "y": -14.9146,
+      "latitud": 12.107928,
+      "longitud": -86.258012
+    },
+    "despues": {
+      "x": -70.2243,
+      "y": -12.4809,
+      "latitud": 12.10795,
+      "longitud": -86.258023
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 2.712
+  },
+  {
+    "id": 318,
+    "antes": {
+      "x": -79.3681,
+      "y": 169.0515,
+      "latitud": 12.109591,
+      "longitud": -86.258107
+    },
+    "despues": {
+      "x": -79.2592,
+      "y": 172.0383,
+      "latitud": 12.109618,
+      "longitud": -86.258106
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 2.989
+  },
+  {
+    "id": 161,
+    "antes": {
+      "x": 135.0762,
+      "y": -0.6442,
+      "latitud": 12.108057,
+      "longitud": -86.256137
+    },
+    "despues": {
+      "x": 128.7627,
+      "y": 1.5682,
+      "latitud": 12.108077,
+      "longitud": -86.256195
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 6.69
+  },
+  {
+    "id": 163,
+    "antes": {
+      "x": 157.8269,
+      "y": -33.1674,
+      "latitud": 12.107763,
+      "longitud": -86.255928
+    },
+    "despues": {
+      "x": 159.7863,
+      "y": -29.5168,
+      "latitud": 12.107796,
+      "longitud": -86.25591
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 4.143
+  },
+  {
+    "id": 164,
+    "antes": {
+      "x": 58.4423,
+      "y": -109.8291,
+      "latitud": 12.10707,
+      "longitud": -86.256841
+    },
+    "despues": {
+      "x": 61.708,
+      "y": -106.9529,
+      "latitud": 12.107096,
+      "longitud": -86.256811
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 4.352
+  },
+  {
+    "id": 187,
+    "antes": {
+      "x": 182.537,
+      "y": 1.347,
+      "latitud": 12.108075,
+      "longitud": -86.255701
+    },
+    "despues": {
+      "x": 182.7547,
+      "y": 6.5463,
+      "latitud": 12.108122,
+      "longitud": -86.255699
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 5.204
+  },
+  {
+    "id": 190,
+    "antes": {
+      "x": 57.1361,
+      "y": 160.5335,
+      "latitud": 12.109514,
+      "longitud": -86.256853
+    },
+    "despues": {
+      "x": 54.197,
+      "y": 160.5335,
+      "latitud": 12.109514,
+      "longitud": -86.25688
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 2.939
+  },
+  {
+    "id": 195,
+    "antes": {
+      "x": 36.9979,
+      "y": -105.9573,
+      "latitud": 12.107105,
+      "longitud": -86.257038
+    },
+    "despues": {
+      "x": 42.7672,
+      "y": -95.4481,
+      "latitud": 12.1072,
+      "longitud": -86.256985
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 11.989
+  },
+  {
+    "id": 300,
+    "antes": {
+      "x": 20.0165,
+      "y": -103.3024,
+      "latitud": 12.107129,
+      "longitud": -86.257194
+    },
+    "despues": {
+      "x": 18.7103,
+      "y": -108.9441,
+      "latitud": 12.107078,
+      "longitud": -86.257206
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 5.791
+  },
+  {
+    "id": 339,
+    "antes": {
+      "x": 89.5749,
+      "y": 98.8059,
+      "latitud": 12.108956,
+      "longitud": -86.256555
+    },
+    "despues": {
+      "x": 85.7649,
+      "y": 98.0315,
+      "latitud": 12.108949,
+      "longitud": -86.25659
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 3.888
+  },
+  {
+    "id": 468,
+    "antes": {
+      "x": 82.4993,
+      "y": 172.2595,
+      "latitud": 12.10962,
+      "longitud": -86.25662
+    },
+    "despues": {
+      "x": 78.7982,
+      "y": 174.0295,
+      "latitud": 12.109636,
+      "longitud": -86.256654
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 4.103
+  },
+  {
+    "id": 96,
+    "antes": {
+      "x": -106.0376,
+      "y": 78.0087,
+      "latitud": 12.108768,
+      "longitud": -86.258352
+    },
+    "despues": {
+      "x": -106.2553,
+      "y": 81.5487,
+      "latitud": 12.1088,
+      "longitud": -86.258354
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 3.547
+  },
+  {
+    "id": 111,
+    "antes": {
+      "x": 165.6645,
+      "y": -38.3667,
+      "latitud": 12.107716,
+      "longitud": -86.255856
+    },
+    "despues": {
+      "x": 166.2088,
+      "y": -34.4949,
+      "latitud": 12.107751,
+      "longitud": -86.255851
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 3.91
+  },
+  {
+    "id": 112,
+    "antes": {
+      "x": 18.166,
+      "y": 66.9464,
+      "latitud": 12.108668,
+      "longitud": -86.257211
+    },
+    "despues": {
+      "x": 10.2196,
+      "y": 58.9816,
+      "latitud": 12.108596,
+      "longitud": -86.257284
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 11.251
+  },
+  {
+    "id": 125,
+    "antes": {
+      "x": -55.3111,
+      "y": 87.7436,
+      "latitud": 12.108856,
+      "longitud": -86.257886
+    },
+    "despues": {
+      "x": -56.2908,
+      "y": 84.5355,
+      "latitud": 12.108827,
+      "longitud": -86.257895
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 3.354
+  },
+  {
+    "id": 364,
+    "antes": {
+      "x": 90.228,
+      "y": 85.1992,
+      "latitud": 12.108833,
+      "longitud": -86.256549
+    },
+    "despues": {
+      "x": 84.241,
+      "y": 84.5355,
+      "latitud": 12.108827,
+      "longitud": -86.256604
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 6.024
+  },
+  {
+    "id": 379,
+    "antes": {
+      "x": -134.0133,
+      "y": 138.5195,
+      "latitud": 12.109315,
+      "longitud": -86.258609
+    },
+    "despues": {
+      "x": -131.2919,
+      "y": 130.0015,
+      "latitud": 12.109238,
+      "longitud": -86.258584
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 8.942
+  },
+  {
+    "id": 397,
+    "antes": {
+      "x": 185.8027,
+      "y": -19.4501,
+      "latitud": 12.107887,
+      "longitud": -86.255671
+    },
+    "despues": {
+      "x": 183.299,
+      "y": -21.4413,
+      "latitud": 12.107869,
+      "longitud": -86.255694
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 3.199
+  },
+  {
+    "id": 11,
+    "antes": {
+      "x": 76.6211,
+      "y": 94.9341,
+      "latitud": 12.108921,
+      "longitud": -86.256674
+    },
+    "despues": {
+      "x": 80.2133,
+      "y": 95.4872,
+      "latitud": 12.108926,
+      "longitud": -86.256641
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 3.635
+  },
+  {
+    "id": 85,
+    "antes": {
+      "x": -89.1651,
+      "y": 145.5994,
+      "latitud": 12.109379,
+      "longitud": -86.258197
+    },
+    "despues": {
+      "x": -85.7905,
+      "y": 139.0726,
+      "latitud": 12.10932,
+      "longitud": -86.258166
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 7.348
+  },
+  {
+    "id": 89,
+    "antes": {
+      "x": 150.7514,
+      "y": -34.3842,
+      "latitud": 12.107752,
+      "longitud": -86.255993
+    },
+    "despues": {
+      "x": 151.2956,
+      "y": -30.5124,
+      "latitud": 12.107787,
+      "longitud": -86.255988
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 3.91
+  },
+  {
+    "id": 413,
+    "antes": {
+      "x": -102.1188,
+      "y": 152.7899,
+      "latitud": 12.109444,
+      "longitud": -86.258316
+    },
+    "despues": {
+      "x": -102.7719,
+      "y": 142.0595,
+      "latitud": 12.109347,
+      "longitud": -86.258322
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 10.75
+  },
+  {
+    "id": 417,
+    "antes": {
+      "x": 15.5535,
+      "y": -131.29,
+      "latitud": 12.106876,
+      "longitud": -86.257235
+    },
+    "despues": {
+      "x": 15.7712,
+      "y": -137.4849,
+      "latitud": 12.10682,
+      "longitud": -86.257233
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 6.199
+  },
+  {
+    "id": 421,
+    "antes": {
+      "x": 179.9245,
+      "y": -5.8435,
+      "latitud": 12.10801,
+      "longitud": -86.255725
+    },
+    "despues": {
+      "x": 173.7198,
+      "y": -14.0296,
+      "latitud": 12.107936,
+      "longitud": -86.255782
+    },
+    "motivo": "Ajuste local hacia copa/vegetación visible en satélite, ≤12 m; identidad de campo pendiente.",
+    "desplazamientoM": 10.272
+  }
+]
